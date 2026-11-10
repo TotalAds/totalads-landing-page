@@ -10,7 +10,7 @@ export default function InstantlyVsLeadSnipperPage() {
       competitor="Instantly"
       eyebrow="Instantly vs LeadSnipper"
       headline="Instantly vs LeadSnipper"
-      subheadline="Instantly is easy to start with and includes unlimited email accounts and warm-up. LeadSnipper is built around mailbox caps, pre-send verification and auto-pause, with published INR pricing. Here is how they compare on pricing and features."
+      subheadline="Instantly is easy to start with and includes unlimited email accounts and warm-up. LeadSnipper is email-only, with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, and published INR pricing. Here is how they compare on pricing and features."
       competitorPrice="From $47/mo"
       competitorSummary="Instantly is quick to launch, with unlimited email accounts and warm-up on every plan. For agencies, the main trade-off is billing: each client workspace needs its own subscription."
       alternativesLink={{
@@ -37,13 +37,18 @@ export default function InstantlyVsLeadSnipperPage() {
         {
           feature: "Mailboxes",
           competitor: "Unlimited email accounts on every plan",
-          leadsnipper: "10 / 50 / unlimited mailboxes by plan",
+          leadsnipper: "10 / 50 / unlimited mailboxes by plan; 3 / 10 / unlimited custom domains",
         },
         {
           feature: "Client workspaces",
           competitor: "Isolated workspaces, one subscription each",
           leadsnipper:
-            "One account, many mailboxes/campaigns; no published white-label client portal",
+            "Workspace management: a separate workspace per client on one account",
+        },
+        {
+          feature: "White-label",
+          competitor: "Agency portal on Hypergrowth and Light Speed",
+          leadsnipper: "Not offered",
         },
         {
           feature: "Email verification",
@@ -65,6 +70,11 @@ export default function InstantlyVsLeadSnipperPage() {
           competitor: "Check Instantly's site",
           leadsnipper: "14 days: 1,000 emails, 2 mailboxes, 1 custom domain, no card",
         },
+        {
+          feature: "Channels",
+          competitor: "Check Instantly's current plans",
+          leadsnipper: "Email only (no LinkedIn)",
+        },
       ]}
       faqs={[
         {
@@ -76,6 +86,11 @@ export default function InstantlyVsLeadSnipperPage() {
           question: "Does LeadSnipper include warm-up like Instantly?",
           answer:
             "No. LeadSnipper does not use artificial warm-up pools. It protects sender reputation with Reoon verification before send (bring your own Reoon key), mailbox-level daily caps, pacing, and automatic pause on bounce or complaint spikes. If included warm-up is a must-have, Instantly offers it on every plan.",
+        },
+        {
+          question: "Does LeadSnipper have client workspaces or white-label like Instantly?",
+          answer:
+            "LeadSnipper has workspace management, so each client gets a separate workspace under one LeadSnipper account instead of a separate subscription per workspace. It does not offer white-label. If you need a branded client portal, Instantly's agency portal on Hypergrowth or Light Speed is the closer fit.",
         },
         {
           question: "How do I switch from Instantly to LeadSnipper?",

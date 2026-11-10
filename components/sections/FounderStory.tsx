@@ -43,8 +43,8 @@ export default function FounderStory() {
 
               <p>
                 So we built LeadSnipper — where you own your sending, your
-                domains, and your reputation. No shared pools. No black-box
-                deliverability. No duct-taping 4 tools together just to send one
+                domains, and your reputation. Separate workspaces for every
+                client. No black-box deliverability. No duct-taping 4 tools together just to send one
                 campaign.
               </p>
 

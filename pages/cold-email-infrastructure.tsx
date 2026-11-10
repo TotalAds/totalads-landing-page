@@ -2,107 +2,93 @@ import React from "react";
 
 import FeatureLandingPage from "@/components/FeatureLandingPage";
 
+// Facts confirmed by the founder (1 Nov 2026): connecting your own AWS SES account is NOT
+// self-serve; LeadSnipper sets up a custom SES connection on request. Managed AWS SES is a
+// ₹4,999/month add-on. Growth includes 10 custom domains. No claims about competitors' IPs.
 export default function ColdEmailInfrastructurePage() {
   return (
     <FeatureLandingPage
       pageKey="coldEmailInfrastructure"
       eyebrow="Cold Email Infrastructure"
-      headline="Cold email infrastructure built on AWS SES you control"
-      subheadline="Stop renting shared sending pools. LeadSnipper lets you bring your own AWS SES account for full control over sender reputation, daily limits, and per-email costs."
-      problemTitle="Shared email infrastructure puts your reputation at risk"
-      problemDescription="When your cold email tool owns the sending layer, their problems become your problems. Shared IP pools, opaque warmup networks, and platform-imposed send caps limit your ability to scale outbound safely."
+      headline="Cold email infrastructure you control: domains, mailboxes and managed SES"
+      subheadline="Send from your own domains and mailboxes (Google Workspace, Microsoft 365, Zoho or SMTP). Need Amazon SES? Add Managed AWS SES, or ask us to set up a custom SES connection on request."
+      problemTitle="Your sender reputation is only as safe as your setup"
+      problemDescription="Cold email reputation lives on your domains, mailboxes and sending IPs. Unverified lists, mailboxes pushed past safe daily volumes and campaigns that keep sending through a bounce spike are what usually damage it. LeadSnipper is built to stop those three things."
       outcomes={[
-        "Connect your own AWS SES account in minutes",
-        "Send as AWS allows — no artificial monthly caps below SES limits",
-        "Own your sender reputation completely — no shared pool risk",
-        "Pay AWS directly (~$0.10 per 1,000 emails) plus low platform fee",
-        "Full campaign builder, verification, pacing, and analytics on top",
+        "Send from your own domains and connected mailboxes",
+        "Keep each client in a separate workspace with its own domains",
+        "Verify leads with your own Reoon key before every send",
+        "Cap and pace volume per mailbox, and auto-pause on bounce or complaint spikes",
+        "Add Managed AWS SES (₹4,999/month), or a custom SES connection on request",
       ]}
       features={[
         {
-          title: "BYO AWS SES Integration",
+          title: "Connected mailboxes",
           description:
-            "Connect your AWS account with IAM credentials. LeadSnipper handles campaigns, verification, and monitoring — you control the sending layer.",
+            "Connect Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP mailboxes. Mailbox-level daily limits, sending delays and sender rotation apply to each one.",
           badge: "Core",
         },
         {
-          title: "Managed SES Option",
+          title: "Managed AWS SES add-on",
           description:
-            "Don't want to configure AWS? Use LeadSnipper's managed sending for a simpler start, then migrate to BYO SES when ready.",
-          badge: "Flexible",
+            "Don't want to run AWS yourself? Our Managed SES add-on covers dedicated sending IP setup, SPF/DKIM/DMARC hardening, inbox placement monitoring and a monthly deliverability audit. Add it to any paid plan.",
+          badge: "Service",
         },
         {
-          title: "Unlimited Domains on BYO SES Pro",
+          title: "Custom SES connection on request",
           description:
-            "Add as many sending domains as your AWS account supports. Each domain gets independent health monitoring and send pacing.",
+            "Connecting your own AWS SES account is not self-serve. If your team needs it, we can set up a custom connection on request. Talk to us first.",
+          badge: "On request",
+        },
+        {
+          title: "Domains by plan",
+          description:
+            "Starter includes 3 custom domains, Growth 10 and Scale unlimited. Each domain gets health checks and send pacing.",
           badge: "Scale",
-        },
-        {
-          title: "Infrastructure Safeguards",
-          description:
-            "Fair use monitoring and abuse detection protect the platform without capping your legitimate AWS send quotas.",
-          badge: "Safety",
-        },
-      ]}
-      comparisonRows={[
-        {
-          feature: "Sending ownership",
-          traditional: "Platform owns infrastructure",
-          leadsnipper: "You own AWS SES account",
-        },
-        {
-          feature: "Per-email cost",
-          traditional: "Bundled in SaaS pricing",
-          leadsnipper: "~$0.10/1K via AWS directly",
-        },
-        {
-          feature: "Send limits",
-          traditional: "Platform-imposed caps",
-          leadsnipper: "AWS SES quotas (scalable)",
-        },
-        {
-          feature: "Reputation risk",
-          traditional: "Shared with all users",
-          leadsnipper: "Isolated to your account",
         },
       ]}
       faqs={[
         {
           question: "What is cold email infrastructure?",
           answer:
-            "Cold email infrastructure is the sending layer — email service provider (like AWS SES), domains, DNS records, IP addresses, and reputation management — that delivers your outbound emails to inboxes.",
+            "Cold email infrastructure is the sending layer: your domains, DNS records (SPF, DKIM, DMARC), mailboxes or an email service such as Amazon SES, sending IPs, and the controls that protect their reputation.",
         },
         {
-          question: "Why use BYO AWS SES for cold email?",
+          question: "Can I connect my own AWS SES account to LeadSnipper?",
           answer:
-            "BYO SES gives you direct control over sending reputation, lower per-email costs, and no shared pool risk. You pay AWS for sending and LeadSnipper for the platform layer (verification, pacing, campaigns, analytics).",
+            "Not self-serve. LeadSnipper sends through your connected mailboxes by default. If you need Amazon SES, you can add the Managed AWS SES service (₹4,999 a month on any paid plan), or we can set up a custom connection to your own SES account on request.",
         },
         {
-          question: "Do I need AWS experience to use BYO SES?",
+          question: "Do I need AWS experience to use LeadSnipper?",
           answer:
-            "Basic AWS setup is required for BYO SES, but LeadSnipper provides step-by-step guides. Alternatively, use managed sending if you want to start without AWS configuration.",
+            "No. Most teams connect Google Workspace, Microsoft 365, Zoho or SMTP mailboxes and never touch AWS. If you want SES, the Managed AWS SES add-on is run by our team.",
+        },
+        {
+          question: "How many domains can I use?",
+          answer:
+            "Starter includes 3 custom domains, Growth includes 10 and Scale has unlimited custom domains. Agencies can keep each client's domains in a separate workspace.",
         },
       ]}
       relatedLinks={[
         {
           href: "/cold-email-software",
           label: "Cold email software",
-          description: "Full platform built on AWS SES infrastructure.",
+          description: "Mailbox caps, verification, sequences and auto-pause.",
         },
         {
           href: "/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach",
-          label: "BYO SES vs shared infrastructure",
-          description: "Why owning your sending layer matters for cold outreach.",
+          label: "Own vs shared sending infrastructure",
+          description: "What controlling your own sending layer means for cold outreach.",
         },
         {
-          href: "/blog/amazon-ses-cold-email-setup-2026",
-          label: "Amazon SES setup guide",
-          description: "Step-by-step AWS SES configuration for cold email.",
+          href: "/blog/amazon-ses-pricing-2026",
+          label: "Amazon SES pricing 2026",
+          description: "What SES costs per 1,000 emails, and its rules for cold email.",
         },
         {
           href: "/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step",
-          label: "AWS SES tutorial",
-          description: "Original step-by-step SES setup walkthrough.",
+          label: "AWS SES setup guide",
+          description: "Step-by-step SES configuration walkthrough.",
         },
       ]}
     />

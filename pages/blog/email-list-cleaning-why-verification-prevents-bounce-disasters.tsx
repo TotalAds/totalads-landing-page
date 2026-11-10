@@ -405,8 +405,8 @@ export default function EmailListCleaning() {
       </p>
       <p className="text-[#475569] leading-relaxed">
         LeadSnipper makes verification non-negotiable by building Reoon
-        verification directly into the lead upload flow. Combined with BYO
-        AWS SES for infrastructure ownership, domain health monitoring, and
+        verification directly into the lead upload flow. Combined with
+        bounce/complaint auto-pause, domain health monitoring, and
         deliverability pacing, it&apos;s the deliverability stack that protects
         your campaigns from bounce disasters.{" "}
         <Link

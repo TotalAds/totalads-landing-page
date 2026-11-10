@@ -257,8 +257,8 @@ export default function ColdEmailsInSpam() {
       <p className="text-[#475569] leading-relaxed">
         LeadSnipper was built specifically to prevent these problems. Built-in
         verification keeps bounce rates low. Domain health monitoring catches
-        DNS issues. Intelligent warmup paces your sending. And BYO AWS SES means
-        you own your reputation, not share it with random senders.{" "}
+        DNS issues. Daily caps and pacing keep volume in a safe range, and
+        bounce/complaint auto-pause stops a mailbox before the damage spreads.{" "}
         <Link
           href="https://app.leadsnipper.com/signup?product=leadsnipper"
           className="text-[#3b82f6] font-semibold hover:underline"

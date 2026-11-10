@@ -2,11 +2,14 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import React from "react";
 
+import LastUpdated from "@/components/LastUpdated";
+import SpeakableAnswer from "@/components/SpeakableAnswer";
 import CTASection from "@/components/sections/CTASection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/sections/Footer";
 import SEO from "@/components/SEO";
 import { Navbar } from "@/components/ui/navbar";
+import { ORGANIZATION_ID } from "@/lib/seo";
 
 interface ServiceFAQ {
   q: string;
@@ -78,16 +81,37 @@ export default function ServicePageLayout({
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `${seo.canonical}#service`,
     name: badge,
     description: seo.description,
     url: seo.canonical,
-    provider: {
-      "@type": "Organization",
-      name: "LeadSnipper",
-      url: "https://leadsnipper.com",
-    },
+    image: "https://leadsnipper.com/og-image.jpg",
+    provider: { "@id": ORGANIZATION_ID },
     areaServed: "Worldwide",
     serviceType: badge,
+    audience: {
+      "@type": "Audience",
+      audienceType: "B2B founders, sales teams, growth teams, and outbound agencies",
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: badge,
+      itemListElement: features.map((f) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: f.title, description: f.desc },
+      })),
+    },
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: seo.title,
+    description: seo.description,
+    url: seo.canonical,
+    dateModified: "2026-11-09",
+    isPartOf: { "@id": "https://leadsnipper.com/#website" },
+    publisher: { "@id": ORGANIZATION_ID },
   };
 
   return (
@@ -96,7 +120,8 @@ export default function ServicePageLayout({
         title={seo.title}
         description={seo.description}
         canonical={seo.canonical}
-        additionalStructuredData={[breadcrumbSchema, serviceSchema]}
+        structuredDataTypes={["organization"]}
+        additionalStructuredData={[breadcrumbSchema, serviceSchema, webPageSchema]}
       />
       <Navbar />
 
@@ -140,9 +165,10 @@ export default function ServicePageLayout({
                 {headlineAccent}
               </span>
             </h1>
-            <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto leading-relaxed">
-              {subtitle}
-            </p>
+            <div className="max-w-2xl mx-auto text-left">
+              <SpeakableAnswer>{subtitle}</SpeakableAnswer>
+              <LastUpdated className="mt-4 text-center" />
+            </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
               <Link href="/contact" className="btn-amber btn-hero">
                 Book free audit →

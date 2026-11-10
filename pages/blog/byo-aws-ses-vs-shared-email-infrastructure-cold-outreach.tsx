@@ -1,399 +1,172 @@
-import Link from "next/link";
 import React from "react";
 
 import BlogCalculatorCTA from "@/components/BlogCalculatorCTA";
 import BlogLayout from "@/components/BlogLayout";
+import { A, DirectAnswer, H2, P } from "@/components/blog/AlternativesKit";
 import { getBlogPost } from "@/lib/blog";
 
 const post = getBlogPost(
   "byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
 )!;
 
-export default function BlogPost2() {
+// Rewritten 1 Nov 2026. Rules: no claims about which IPs other cold email tools use.
+// LeadSnipper facts (founder-confirmed): sends through connected mailboxes; connecting your own
+// AWS SES account is NOT self-serve (custom connection on request); Managed AWS SES add-on is
+// ₹4,999/month; separate workspace per client; no white-label; email only; no warm-up.
+// AWS figures: aws.amazon.com/ses/pricing and SES docs, checked 1 Nov 2026.
+
+const thCls = "px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b] text-left";
+const tdCls = "px-4 py-2 border border-[#e2e8f0] align-top";
+
+const KEY_FACTS: Array<[string, string]> = [
+  ["Shared IPs (Amazon SES default)", "AWS-managed pool; no extra fee; reputation shared with other SES senders on the pool"],
+  ["Dedicated IP, standard (SES)", "$24.95 per IP per month; you manage IP warm-up"],
+  ["Dedicated IPs, managed (SES)", "$15 per account per month + $0.08 per 1,000 emails"],
+  ["Connected mailboxes", "Google Workspace / Microsoft 365 / Zoho / SMTP; the mailbox provider runs the IPs"],
+  ["Amazon SES review thresholds", "AWS may review an account at 5% bounce or 0.1% complaint rate"],
+  ["Gmail spam-rate guidance", "Keep below 0.1%; never reach 0.3%"],
+  ["LeadSnipper default", "Sends through your connected mailboxes"],
+  ["Your own SES account in LeadSnipper", "Not self-serve; custom connection on request"],
+  ["Managed AWS SES (LeadSnipper)", "Add-on to any paid plan, ₹4,999 a month"],
+];
+
+export default function OwnVsSharedInfrastructurePost() {
   return (
     <BlogLayout post={post}>
-      <p className="text-lg text-[#475569] leading-relaxed mb-8">
-        If you&apos;re sending cold email through Instantly, Smartlead, or most
-        other outreach platforms, here&apos;s what you probably don&apos;t
-        realize: you don&apos;t own your sending infrastructure. You&apos;re
-        sharing IPs with every other user on the platform. When they mess up,
-        your{" "}
-        <Link href="/blog/domain-reputation-management-protect-sender-score" className="text-[#3b82f6] font-medium hover:underline">domain reputation</Link>{" "}
-        takes the hit. This article — part of our{" "}
-        <Link href="/blog/how-to-send-cold-emails-at-scale-without-getting-blacklisted" className="text-[#3b82f6] font-medium hover:underline">cold email at scale guide</Link>
-        {" "}— explains why bringing
-        your own AWS SES (BYO SES) is the single biggest upgrade you can make
-        for cold email deliverability.
-      </p>
+      <DirectAnswer>
+        &quot;Shared&quot; sending infrastructure means your mail leaves from IP addresses that
+        other senders also use, so part of your reputation depends on them. &quot;Owned&quot;
+        infrastructure means your own domains, mailboxes and, at high volume, dedicated IPs. For
+        most cold outreach, your own domains and mailboxes matter more than dedicated IPs, and
+        list quality and daily caps matter most.
+      </DirectAnswer>
 
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        How Shared Email Infrastructure Works (and Why It&apos;s a Problem)
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        Most cold email platforms work like this: you sign up, add your domain,
-        and start sending. Behind the scenes, your emails go out through the
-        platform&apos;s shared pool of IP addresses and sending servers.
-      </p>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        This means:
-      </p>
-      <ul className="list-disc pl-6 text-[#475569] space-y-2 mb-6">
-        <li>
-          You share IPs with hundreds or thousands of other senders — including
-          people with bad list hygiene and aggressive sending patterns
-        </li>
-        <li>
-          When other senders on the same IP pool get flagged for spam, the
-          IP&apos;s reputation drops — and your deliverability drops with it
-        </li>
-        <li>
-          You have zero visibility into the health of the shared infrastructure
-        </li>
-        <li>
-          The platform can change IPs, rotate pools, or migrate infrastructure
-          without telling you
-        </li>
-        <li>
-          If the platform has a bad day, every customer has a bad day
-        </li>
-      </ul>
-      <p className="text-[#475569] leading-relaxed mb-6">
-        This is exactly what happened to one of the teams that later built
-        LeadSnipper. A popular cold email tool&apos;s shared infrastructure got
-        flagged. Open rates went from 45% to 6% overnight. They hadn&apos;t
-        changed anything. The platform&apos;s shared infrastructure problem
-        became their domain reputation problem.
-      </p>
-
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        What Is BYO AWS SES?
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        <strong>BYO SES</strong> means &quot;Bring Your Own&quot; Amazon Simple
-        Email Service. Instead of sending emails through a platform&apos;s
-        shared infrastructure, you connect your own AWS SES account. Your emails
-        go out through your dedicated IPs, under your control.
-      </p>
-      <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-6 mb-6">
-        <h3 className="font-bold text-[#1e293b] mb-3">
-          Amazon SES by the numbers:
-        </h3>
-        <ul className="space-y-2 text-[#475569]">
-          <li>
-            <strong>$0.10 per 1,000 emails</strong> — compared to $47-97/month (Instantly, billed monthly)
-            for platforms that own your infrastructure
-          </li>
-          <li>
-            <strong>Dedicated IP addresses</strong> — your reputation is yours
-            alone, not shared with anyone
-          </li>
-          <li>
-            <strong>Built-in deliverability metrics</strong> — bounce rates,
-            complaint rates, send quotas directly from AWS
-          </li>
-          <li>
-            <strong>Production-grade reliability</strong> — AWS infrastructure
-            with 99.9% uptime SLA
-          </li>
-          <li>
-            <strong>Global sending regions</strong> — choose US, EU, or Asia
-            sending regions based on your recipient geography
-          </li>
-        </ul>
-      </div>
-
-      <BlogCalculatorCTA />
-
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        BYO AWS SES vs Shared Infrastructure: Side-by-Side Comparison
-      </h2>
-      <div className="overflow-x-auto mb-6">
-        <table className="w-full text-sm text-[#475569] border border-[#e2e8f0] rounded-xl overflow-hidden">
-          <thead className="bg-[#f8fafc]">
-            <tr>
-              <th className="text-left p-4 font-bold text-[#1e293b] border-b border-[#e2e8f0]">
-                Factor
-              </th>
-              <th className="text-left p-4 font-bold text-[#1e293b] border-b border-[#e2e8f0]">
-                Shared Infrastructure
-              </th>
-              <th className="text-left p-4 font-bold text-[#3b82f6] border-b border-[#e2e8f0]">
-                BYO AWS SES
-              </th>
-            </tr>
-          </thead>
+      <div className="overflow-x-auto mb-8">
+        <table className="w-full text-sm text-[#475569] border-collapse">
+          <caption className="text-left text-xs text-[#64748b] mb-2">
+            Key facts (AWS figures checked 1 November 2026)
+          </caption>
           <tbody>
-            <tr className="border-b border-[#f0f0f0]">
-              <td className="p-4 font-medium">Sender reputation</td>
-              <td className="p-4">Shared with all platform users</td>
-              <td className="p-4">100% yours — isolated from everyone</td>
-            </tr>
-            <tr className="border-b border-[#f0f0f0] bg-[#fafafa]">
-              <td className="p-4 font-medium">IP control</td>
-              <td className="p-4">No control over IP pool or rotation</td>
-              <td className="p-4">Dedicated IPs you manage</td>
-            </tr>
-            <tr className="border-b border-[#f0f0f0]">
-              <td className="p-4 font-medium">Cost per 1,000 emails</td>
-              <td className="p-4">$5-15+ (baked into subscription)</td>
-              <td className="p-4">$0.10 on AWS SES</td>
-            </tr>
-            <tr className="border-b border-[#f0f0f0] bg-[#fafafa]">
-              <td className="p-4 font-medium">Impact of other users</td>
-              <td className="p-4">High — their bad behavior affects you</td>
-              <td className="p-4">Zero — completely isolated</td>
-            </tr>
-            <tr className="border-b border-[#f0f0f0]">
-              <td className="p-4 font-medium">Deliverability visibility</td>
-              <td className="p-4">Limited — platform controls the data</td>
-              <td className="p-4">Full AWS dashboard + LeadSnipper analytics</td>
-            </tr>
-            <tr className="bg-[#fafafa]">
-              <td className="p-4 font-medium">Infrastructure changes</td>
-              <td className="p-4">Platform can change without notice</td>
-              <td className="p-4">You control every change</td>
-            </tr>
+            {KEY_FACTS.map(([k, v]) => (
+              <tr key={k}>
+                <th scope="row" className={thCls}>{k}</th>
+                <td className={tdCls}>{v}</td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
 
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Who Should Use BYO AWS SES?
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        BYO SES is the right choice if you match any of these:
-      </p>
+      <H2 id="what-is-shared">What does &quot;shared sending infrastructure&quot; mean?</H2>
+      <P>
+        Every email leaves from an IP address. Mailbox providers such as Gmail and Outlook judge
+        mail by the reputation of the sending domain and of that IP. On a shared IP, several
+        senders use the same addresses, so the IP&apos;s reputation reflects all of them. Amazon
+        SES, for example, sends from AWS-managed shared IP pools unless you pay for dedicated IPs.
+      </P>
+      <P>
+        Shared IPs are not automatically bad. A well-run shared pool can have a good reputation,
+        and a dedicated IP with too little volume can perform worse. What you lose on a shared IP
+        is control: you can&apos;t see or change what the other senders do.
+      </P>
+
+      <H2 id="what-do-you-own">What parts of your sending setup can you actually own?</H2>
       <ul className="list-disc pl-6 text-[#475569] space-y-2 mb-6">
         <li>
-          <strong>You send 5,000+ cold emails per month</strong> — at this
-          volume, the cost savings alone justify BYO SES
+          <strong>Domains.</strong> Your sending domains and their SPF, DKIM and DMARC records.
+          Domain reputation follows you whatever tool you use. See our{" "}
+          <A href="/blog/spf-dkim-dmarc-cold-email-guide">SPF, DKIM and DMARC guide</A>.
         </li>
         <li>
-          <strong>You&apos;ve been burned by shared infrastructure</strong> —
-          mysterious deliverability drops, sudden blacklisting, or open rate
-          crashes you couldn&apos;t explain
+          <strong>Mailboxes.</strong> Google Workspace, Microsoft 365, Zoho or SMTP accounts on
+          those domains. The mailbox provider runs the IPs; you control volume and content.
         </li>
         <li>
-          <strong>You run an agency</strong> managing multiple client domains —
-          each client needs isolated sending reputation
+          <strong>An email service account.</strong> For example your own Amazon SES account,
+          with its own quotas, suppression list and bounce/complaint metrics.
         </li>
         <li>
-          <strong>You&apos;re an SDR team lead</strong> who needs to protect
-          company domains while scaling outbound
-        </li>
-        <li>
-          <strong>You want predictable deliverability</strong> that doesn&apos;t
-          depend on what thousands of other users are doing
+          <strong>Dedicated IPs.</strong> On SES, $24.95 per IP per month (standard) or managed
+          dedicated IPs at $15 a month plus $0.08 per 1,000 emails. You need steady volume to
+          build and keep their reputation.
         </li>
       </ul>
 
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        &quot;But I Don&apos;t Know AWS&quot; — That&apos;s Fine
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        A common objection: &quot;I&apos;m not technical enough for AWS.&quot;
-        Totally valid. That&apos;s why LeadSnipper offers two modes:
-      </p>
-      <div className="grid md:grid-cols-2 gap-4 mb-6">
-        <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-6">
-          <h3 className="font-bold text-[#1e293b] mb-2">Managed Mode</h3>
-          <p className="text-[#475569] text-sm">
-            We handle the infrastructure. You don&apos;t touch AWS. You still
-            get better deliverability than shared platforms because your sending
-            is isolated, but we manage the technical setup.
-          </p>
-        </div>
-        <div className="bg-gradient-to-br from-[#3b82f6]/5 to-[#22c55e]/5 border border-[#3b82f6]/20 rounded-xl p-6">
-          <h3 className="font-bold text-[#3b82f6] mb-2">BYO SES Mode</h3>
-          <p className="text-[#475569] text-sm">
-            You connect your own AWS SES account. You choose regions, identities,
-            and quotas in AWS; LeadSnipper is the campaign, analytics, and
-            operations layer on top. We don&apos;t cap sends below what your AWS
-            account allows — compliance, reputation, and limits stay with SES.
-          </p>
-        </div>
-      </div>
-      <p className="text-[#475569] leading-relaxed mb-6">
-        Start with Managed mode. When you&apos;re ready for full control, BYO
-        SES is one configuration step away. No migration, no data loss, no
-        downtime. Our{" "}
-        <Link href="/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step" className="text-[#3b82f6] font-medium hover:underline">step-by-step AWS SES setup guide</Link>{" "}
-        walks you through the entire process.
-      </p>
-
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        BYO SES pricing: try free, then Pro
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        Bring Your Own SES uses its own plan line so you&apos;re not paying for
-        managed sending capacity you don&apos;t need. You pay AWS for mail; you
-        pay LeadSnipper for the product.
-      </p>
-      <div className="grid md:grid-cols-2 gap-4 mb-4">
-        <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-6">
-          <h3 className="font-bold text-[#1e293b] mb-1">Try BYO SES (Free)</h3>
-          <p className="text-[#64748b] text-sm mb-3">
-            Enough to validate the workflow — not enough to abuse at scale.
-          </p>
-          <ul className="space-y-2 text-[#475569] text-sm list-disc pl-5">
-            <li>
-              <strong>1,000 contacts</strong> and <strong>2,000 emails/month</strong>
-            </li>
-            <li>
-              <strong>Up to 2 verified domains</strong>
-            </li>
-            <li>
-              <strong>Limited active campaigns</strong> (full builder, capped
-              concurrency for testing)
-            </li>
-          </ul>
-        </div>
-        <div className="bg-gradient-to-br from-[#3b82f6]/5 to-[#22c55e]/5 border border-[#3b82f6]/20 rounded-xl p-6">
-          <h3 className="font-bold text-[#1e293b] mb-1">
-            Growth plan with BYO SES — ₹2,499/month
-          </h3>
-          <p className="text-[#64748b] text-sm mb-3">
-            Full control. Your AWS. Your responsibility.
-          </p>
-          <ul className="space-y-2 text-[#475569] text-sm list-disc pl-5">
-            <li>
-              <strong>Connect your own AWS SES</strong> — send through your
-              account; no artificial monthly send cap from us (your SES quotas
-              apply)
-            </li>
-            <li>
-              <strong>Unlimited domains</strong> in LeadSnipper (you still pay
-              AWS for sending)
-            </li>
-            <li>
-              <strong>Full campaign builder</strong>, scheduling, and core
-              analytics
-            </li>
-            <li>
-              <strong>Platform safeguards:</strong> fair use policy, basic abuse
-              monitoring, and account action for extreme misuse — so the product
-              stays viable for serious teams without pretending we enforce SES
-              deliverability for you
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div className="bg-[#fefce8] border border-[#facc15]/40 rounded-xl p-5 mb-6">
-        <p className="text-[#713f12] text-sm leading-relaxed">
-          <strong className="text-[#854d0e]">Important:</strong> LeadSnipper
-          provides sending infrastructure and campaign tools.{" "}
-          <strong>
-            Sending reputation, compliance, bounces/complaints handling, and
-            deliverability limits are governed by your AWS SES account and
-            policies
-          </strong>
-          — not by LeadSnipper as your mail provider. We give you complete
-          control: you own your infrastructure, your AWS bill, and your
-          outcomes in SES.
-        </p>
+      <H2 id="comparison">How do shared IPs and dedicated IPs compare?</H2>
+      <div className="overflow-x-auto mb-6">
+        <table className="w-full text-sm text-[#475569] border-collapse">
+          <thead>
+            <tr>
+              <th className={thCls}>Factor</th>
+              <th className={thCls}>Shared IPs</th>
+              <th className={thCls}>Dedicated IPs</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[
+              ["IP reputation", "Pooled across the senders on those IPs", "Yours alone, good or bad"],
+              ["Extra cost (SES)", "None", "$24.95/IP/month standard, or $15/month + $0.08 per 1,000 managed"],
+              ["Volume needed", "Works at low volume", "Needs steady volume and an IP warm-up period"],
+              ["Control", "Provider manages the pool", "You (or a managed service) manage it"],
+              ["Domain reputation", "Still yours", "Still yours"],
+            ].map(([f, a, b]) => (
+              <tr key={f}>
+                <td className={`${tdCls} font-medium`}>{f}</td>
+                <td className={tdCls}>{a}</td>
+                <td className={tdCls}>{b}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
 
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Real-World Cost Comparison
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        Let&apos;s say you send 15,000 cold emails per month:
-      </p>
-      <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-6 mb-6">
-        <ul className="space-y-3 text-[#475569]">
-          <li>
-            {/* instantly.ai/pricing, checked 2026-10-26. Re-verify before publish. */}
-            <strong>Instantly Hypergrowth:</strong> $97/month (Growth is capped
-            at 5,000 emails) + separate verification tool ($30/month) ={" "}
-            <strong>$127/month</strong>.
-          </li>
-          <li>
-            <strong>Smartlead Pro:</strong> $94/month + verification add-on =
-            ~<strong>$120/month</strong>.
-          </li>
-          <li>
-            <strong>LeadSnipper Growth (BYO SES included):</strong> ₹2,499/month
-            (~$50/month) + AWS SES costs (~$1.50 for 15k emails) ={" "}
-            <strong>~$51.50/month</strong>. Your SES, your quotas; platform
-            tools on top, plus your own Reoon plan for verification. For lower volume, Starter is ₹999/month
-            ($19/month) and includes 10,000 emails.
-          </li>
-        </ul>
-      </div>
-      <p className="text-[#475569] leading-relaxed mb-6">
-        That&apos;s a meaningful difference before you add your verifier, plus
-        full ownership of the sending account.
-      </p>
+      <H2 id="cold-email-ses">Can you use Amazon SES for cold email?</H2>
+      <P>
+        Check AWS&apos;s rules first. The AWS Acceptable Use Policy restricts unsolicited mass
+        email, and the SES production-access request asks you to confirm you only send to people
+        who have asked for your email. AWS can review an account at a 5% bounce rate or a 0.1%
+        complaint rate, and pause sending at higher levels. Our{" "}
+        <A href="/blog/amazon-ses-pricing-2026">Amazon SES pricing and policy guide</A> covers the
+        details.
+      </P>
 
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        The LeadSnipper Approach to Sending Infrastructure
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper was built around the idea that{" "}
-        <strong>
-          other tools rent you sending infrastructure — you should own it
-        </strong>
-        . Every feature in the platform supports this:
-      </p>
+      <H2 id="which-to-choose">Which setup should a cold email team choose?</H2>
       <ul className="list-disc pl-6 text-[#475569] space-y-2 mb-6">
         <li>
-          <strong>Domain verification</strong> — check DKIM, SPF, and DMARC
-          status directly in the dashboard
+          <strong>Most teams and agencies:</strong> separate sending domains and mailboxes per
+          client, verified lists, 30–50 emails per mailbox per day, and automatic pause on bounce
+          or complaint spikes. See{" "}
+          <A href="/blog/how-many-emails-per-day-cold-outreach">how many emails per day to send</A>.
         </li>
         <li>
-          <strong>Domain health monitoring</strong> — bounce rates, complaint
-          rates, and reputation signals in one screen
+          <strong>Teams with high, steady volume:</strong> consider dedicated IPs, and budget for
+          their cost and IP warm-up.
         </li>
         <li>
-          <strong>Reoon verification before send</strong> (bring your own Reoon key) — clean your lists before
-          sending, protecting your infrastructure
-        </li>
-        <li>
-          <strong>Daily caps and pacing</strong> — build your domain
-          reputation gradually and safely, without a warm-up pool
-        </li>
-        <li>
-          <strong>Multi-day campaign spreading</strong> — automatically paces
-          large campaigns to protect sending limits
-        </li>
-        <li>
-          <strong>Full analytics with PDF export</strong> — prove campaign
-          performance to clients and leadership
+          <strong>Teams without AWS skills:</strong> use a managed service rather than running SES
+          yourself.
         </li>
       </ul>
-
-      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Bottom Line
-      </h2>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        If you&apos;re serious about cold email at scale, the question
-        isn&apos;t whether to own your sending infrastructure — it&apos;s when.
-        Shared infrastructure is a convenience that costs you control,
-        deliverability, and money.
-      </p>
-      <p className="text-[#475569] leading-relaxed">
-        BYO AWS SES with LeadSnipper gives you the sending control of an
-        enterprise setup at a fraction of the cost, plus the campaign management,
-        warmup, verification, and analytics you need to actually run outbound at
-        scale.{" "}
-        <Link
-          href="/savings-calculator"
-          className="text-[#3b82f6] font-semibold hover:underline"
-        >
-          See how much you save vs shared tools →
-        </Link>{" "}
-        or{" "}
-        <Link
-          href="https://app.leadsnipper.com/signup?product=leadsnipper"
-          className="text-[#3b82f6] font-semibold hover:underline"
-        >
-          start your free trial
-        </Link>
-        .
-      </p>
 
       <BlogCalculatorCTA />
 
+      <H2 id="leadsnipper">How does LeadSnipper handle sending infrastructure?</H2>
+      <P>
+        LeadSnipper sends through the mailboxes you connect (Google Workspace, Microsoft 365,
+        Zoho or SMTP/IMAP). Agencies keep each client in a separate workspace with its own domains
+        and mailboxes. On top of that, LeadSnipper applies mailbox-level daily limits, sending
+        delays and rotation, Reoon verification before send (with your own Reoon key), and
+        bounce/complaint monitoring that pauses a campaign automatically. It does not include
+        warm-up, and it is email only.
+      </P>
+      <P>
+        Connecting your own Amazon SES account is not self-serve. If you need it, we can set up a
+        custom connection on request. If you&apos;d rather not run AWS at all, the Managed AWS SES
+        add-on (₹4,999 a month on any paid plan) covers dedicated sending IP setup, SPF/DKIM/DMARC
+        hardening, inbox placement monitoring and a monthly deliverability audit. See{" "}
+        <A href="/pricing">pricing</A> and{" "}
+        <A href="/cold-email-infrastructure">cold email infrastructure</A>.
+      </P>
     </BlogLayout>
   );
 }

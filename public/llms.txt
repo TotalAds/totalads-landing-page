@@ -1,88 +1,78 @@
 # LeadSnipper
 
-> LeadSnipper is a cold email and outbound infrastructure platform for SaaS teams and agencies, built on AWS SES, with tools for deliverability, campaign automation, and lead sourcing.
+> LeadSnipper is cold email software for B2B agencies that run outbound for multiple clients across many mailboxes, and for small outbound teams. It connects the mailboxes you already use, verifies leads before send, paces sending per mailbox, and automatically pauses campaigns when bounce or complaint rates spike. Paid plans start at $19 (₹999) a month.
 
-LeadSnipper helps teams send cold outbound email at scale without damaging sender reputation, by combining managed AWS SES infrastructure, email verification, domain/DNS setup (SPF, DKIM, DMARC), deliverability pacing, and campaign tooling in one platform. It is built for SaaS founders, growth teams, and outbound agencies who want lower per-email cost than tools like Smartlead, Instantly, Lemlist, Mailshake, or Apollo, without sacrificing deliverability.
+Last updated: 2026-11-01
+
+## Key facts
+
+- Channel: email only. No LinkedIn, SMS or call steps.
+- What it does: connects Google Workspace, Microsoft 365, Zoho and SMTP/IMAP mailboxes; mailbox-level daily limits, sending delays and sender rotation; multi-step sequences with spintax; bounce and complaint monitoring with automatic campaign pause (a paused campaign stays paused until you acknowledge it); campaign analytics.
+- Agencies: workspace management, with a separate workspace per client. White-label is not offered.
+- Amazon SES: available as the Managed AWS SES add-on. Connecting your own SES account is not self-serve; LeadSnipper can set up a custom connection on request.
+- Lead verification: Reoon verification before send. You bring your own Reoon account and API key; verification credits are not built in.
+- Warm-up: not included. LeadSnipper has no warm-up feature or warm-up pool.
+- Lead data: not included. You bring your own leads.
+- Pricing (monthly): Starter $19 / ₹999 (10 sending mailboxes, 3 custom domains, 10,000 emails); Growth $49 / ₹2,499 (50 mailboxes, 10 custom domains, 100,000 emails); Scale $119 / ₹5,999 (unlimited mailboxes, unlimited custom domains, 500,000 emails). INR billing in India, USD elsewhere.
+- Free plan: no. Trial: 14 days, 1,000 emails, 2 sending mailboxes, 1 custom domain, no card.
+- Lifetime deal: on AppSumo (Starter $39, Growth $79, Scale $159 one-time; AppSumo 60-day refund window).
+- Done-for-you services: Google Workspace setup (domain, DNS, SPF/DKIM/DMARC, mailboxes), inbox connection troubleshooting, Microsoft 365 / Outlook block support, and Managed AWS SES (add-on to any paid plan, ₹4,999 a month).
+- Inbox placement is not guaranteed.
 
 ## Product
 
-- [LeadSnipper Product Overview](https://leadsnipper.com/products/leadsnipper): Core cold email and outbound platform, features and capabilities.
-- [Pricing](https://leadsnipper.com/pricing): Current LeadSnipper pricing tiers — Starter ₹999/$19, Growth ₹2,499/$49, Scale ₹5,999/$119 per month.
-- [Cold Email Software](https://leadsnipper.com/cold-email-software): Overview of the cold email sending and campaign product.
-- [Cold Email Infrastructure](https://leadsnipper.com/cold-email-infrastructure): Managed AWS SES-based sending infrastructure, setup, and scaling.
-- [Domain Reputation & Pacing](https://leadsnipper.com/email-warmup): How LeadSnipper protects reputation without artificial warmup pools.
-- [Email Deliverability](https://leadsnipper.com/email-deliverability): Deliverability monitoring and domain reputation tools.
-- [AI Cold Email Generator](https://leadsnipper.com/ai-cold-email-generator): AI-assisted cold email copywriting tool.
-- [Savings Calculator](https://leadsnipper.com/savings-calculator): Calculator comparing LeadSnipper cost vs AWS SES direct and other cold email tools.
-- [SocialSnipper](https://leadsnipper.com/products/socialsnipper): Companion product for LinkedIn scheduling and AI content.
-
-## Comparisons
-
-- [Instantly vs LeadSnipper](https://leadsnipper.com/vs/instantly): Pricing and features side by side — mailbox limits, verification, auto-pause, and who each fits.
-- [Smartlead vs LeadSnipper](https://leadsnipper.com/vs/smartlead): Pricing and features side by side — client workspaces, mailbox limits, verification and auto-pause.
-- [Lemlist vs LeadSnipper](https://leadsnipper.com/vs/lemlist): Pricing and features side by side — channels, mailbox limits, verification and auto-pause.
-- [LeadSnipper vs Mailshake](https://leadsnipper.com/vs/mailshake): Feature and pricing comparison — no per-seat fees vs Mailshake pricing.
-- [LeadSnipper vs Apollo](https://leadsnipper.com/vs/apollo): Feature and pricing comparison, including data quality and bounce-rate differences.
-
-## Use Cases
-
-- [Cold Email for SaaS](https://leadsnipper.com/cold-email-for/saas): Strategy, sequences, and deliverability for SaaS outbound.
-- [Cold Email for B2B Startups](https://leadsnipper.com/cold-email-for/b2b-startups): First outbound motion for early-stage startups.
-- [Cold Email for Agencies](https://leadsnipper.com/cold-email-for/agencies): Multi-client campaign management and domain isolation.
-- [Cold Email for Recruiters](https://leadsnipper.com/cold-email-for/recruiters): Candidate outreach with inbox placement focus.
-- [Cold Email for Consultants](https://leadsnipper.com/cold-email-for/consultants): Affordable outbound for independent consultants.
-- [Cold Email for Healthcare](https://leadsnipper.com/cold-email-for/healthcare): Compliance-aware outreach for healthtech teams.
-- [Cold Email for Fintech](https://leadsnipper.com/cold-email-for/fintech): Regulated industry outbound with infrastructure control.
-- [Cold Email for Real Estate](https://leadsnipper.com/cold-email-for/real-estate): Property owner and investor cold outreach.
-
-## Guides
-
-- [Amazon SES Pricing 2026](https://leadsnipper.com/blog/amazon-ses-pricing-2026): Official AWS SES cost breakdown — $0.10 per 1,000 emails.
-- [How to Set Up AWS SES for Cold Email](https://leadsnipper.com/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step): Step-by-step AWS SES configuration guide.
-- [Best Cold Email Software 2026 Comparison](https://leadsnipper.com/blog/best-cold-email-software-2026-comparison): Comparison of 9 leading cold email tools.
-- [How Many Emails Per Day Per Domain](https://leadsnipper.com/blog/how-many-emails-per-day-cold-outreach): Sending limits and domain warmup guidance.
-- [How to Scale Cold Email Without Getting Blacklisted](https://leadsnipper.com/blog/how-to-send-cold-emails-at-scale-without-getting-blacklisted): Domain warmup, list verification, and reputation monitoring.
-- [Domain Reputation Management](https://leadsnipper.com/blog/domain-reputation-management-protect-sender-score): Sender score monitoring, bounce rate management, recovery strategies.
-- [SPF, DKIM, DMARC Guide](https://leadsnipper.com/blog/spf-dkim-dmarc-cold-email-guide): DNS authentication records explained for cold email.
-- [BYO AWS SES vs Shared Infrastructure](https://leadsnipper.com/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach): Why infrastructure ownership matters for cold outreach.
-- [Cold Email Deliverability Checklist](https://leadsnipper.com/blog/cold-email-deliverability-checklist): 15 steps before hitting send.
-- [Email Warmup, Verification & Domain Health](https://leadsnipper.com/blog/email-warmup-verification-domain-health-complete-guide): Complete deliverability guide covering all three pillars.
-- [Email List Cleaning Guide](https://leadsnipper.com/blog/email-list-cleaning-why-verification-prevents-bounce-disasters): Why verification prevents bounce disasters.
-- [Apollo Alternative for Cold Email](https://leadsnipper.com/blog/apollo-alternative-cold-email): Data quality and bounce-rate concerns with Apollo, and alternatives.
-- [Mailshake Alternatives](https://leadsnipper.com/blog/mailshake-alternatives): Best Mailshake alternatives for cold email in 2026.
-- [Lemlist Alternatives for Agencies](https://leadsnipper.com/blog/lemlist-alternatives): 8 Lemlist alternatives for agencies compared on 2026 pricing (USD + INR), mailboxes, client workspaces and safeguards.
-- [Instantly Alternatives for Agencies](https://leadsnipper.com/blog/instantly-alternatives): 8 Instantly alternatives for agencies compared on per-workspace pricing, client workspaces and safeguards.
-- [Smartlead Alternatives for Agencies](https://leadsnipper.com/blog/smartlead-alternatives): 8 Smartlead alternatives for agencies with many clients, compared on price, workspaces and safeguards.
-- [The Outbound Stack for 20+ Meetings/Month](https://leadsnipper.com/blog/outbound-stack-20-meetings-per-month): Complete outbound stack breakdown with real numbers.
-- [Why Cold Emails Land in Spam](https://leadsnipper.com/blog/why-cold-emails-land-in-spam-fix-today): 5 real reasons and actionable fixes.
-- [Cold Email vs Newsletter Tools](https://leadsnipper.com/blog/cold-email-vs-newsletter-tools-why-mailchimp-wont-work): Why Mailchimp and Mailerlite fail for outbound.
-- [Apollo.io Data Quality & Bounce Rate](https://leadsnipper.com/blog/apollo-io-data-quality-bounce-rate-2026): Real user reports of 8-15% bounce rates.
-- [Inbox Placement Testing / Seed Lists](https://leadsnipper.com/blog/inbox-placement-testing-seed-list-cold-email-2026): How to run seed-list inbox placement tests without mistaking them for ground truth.
-- [Google Postmaster Tools for Cold Email](https://leadsnipper.com/blog/google-postmaster-tools-cold-email-setup-guide): Setup guide and Gmail metrics that matter.
-- [Microsoft SNDS for Outlook Deliverability](https://leadsnipper.com/blog/microsoft-snds-cold-email-outlook-deliverability-2026): Claim IPs, read Outlook reputation, use JMRP.
-- [Yahoo Sender Hub for Cold Email](https://leadsnipper.com/blog/yahoo-sender-hub-cold-email-cfl-insights-2026): Insights + Complaint Feedback Loop for Yahoo/AOL.
-- [Catch-All / Accept-All Emails for Cold Outreach](https://leadsnipper.com/blog/catch-all-accept-all-email-cold-email-2026): Segment, risk-score, and send without torching bounce rate.
-- [BIMI for Cold Email](https://leadsnipper.com/blog/bimi-cold-email-dmarc-logo-worth-it-2026): Honest ROI — DMARC first, logo second; Outlook gaps.
-- [List-Unsubscribe & One-Click Opt-Out for Cold Email](https://leadsnipper.com/blog/list-unsubscribe-one-click-cold-email-2026): RFC 8058 headers, Gmail bulk rules, and how opt-outs protect spam rate.
-- [Amazon SES Bounce & Complaint Configuration Sets](https://leadsnipper.com/blog/aws-ses-bounce-complaint-configuration-sets-cold-email-2026): Handle SES bounces, complaints, event destinations, and suppression for cold email.
-- [Custom Tracking Domain for Cold Email](https://leadsnipper.com/blog/custom-tracking-domain-cold-email-2026): Branded CNAME trackers, shared-domain risks, and when to disable open pixels.
+- [Home](https://leadsnipper.com/): Cold email software for agencies, features, services and FAQ.
+- [Pricing](https://leadsnipper.com/pricing): Plans, trial, AppSumo deal, Managed AWS SES add-on and pricing FAQ.
+- [LeadSnipper product page](https://leadsnipper.com/products/leadsnipper): Sending accounts, verification, caps, auto-pause and campaigns.
+- [Cold Email Software](https://leadsnipper.com/cold-email-software): Campaign and sending features.
+- [Cold Email Infrastructure](https://leadsnipper.com/cold-email-infrastructure): Mailboxes, domains by plan, Managed AWS SES and custom SES connections on request.
+- [Email Deliverability](https://leadsnipper.com/email-deliverability): Domain health, bounce and complaint monitoring.
+- [Reputation without warm-up](https://leadsnipper.com/email-warmup): Why LeadSnipper uses caps, pacing and auto-pause instead of warm-up.
+- [Sending Limit Calculator](https://leadsnipper.com/tools/cold-email-sending-limit-calculator): Safe daily volume by domain age.
+- [Email Deliverability Checker](https://leadsnipper.com/tools/email-deliverability-checker): Check SPF, DKIM and DMARC.
+- [Savings Calculator](https://leadsnipper.com/savings-calculator): Compare monthly cost at your volume.
 
 ## Services
 
-- [Services Overview](https://leadsnipper.com/services): Managed services and consulting.
-- [Lead Generation](https://leadsnipper.com/services/lead-generation): Done-for-you lead sourcing and list building.
-- [AI Automation](https://leadsnipper.com/services/ai-automation): AI-powered workflow automation for outbound.
-- [CRM Automation](https://leadsnipper.com/services/crm-automation): CRM integration and pipeline automation.
-- [Analytics](https://leadsnipper.com/services/analytics): Campaign analytics and reporting services.
-- [AI SEO](https://leadsnipper.com/services/ai-seo): SEO and content optimization services.
-- [Consulting](https://leadsnipper.com/services/consulting): Outbound strategy consulting.
+- [Done-for-you setup services](https://leadsnipper.com/#managed-services): Google Workspace setup, inbox troubleshooting, Microsoft 365 block support and Managed AWS SES.
+- [Managed AWS SES pricing](https://leadsnipper.com/pricing): ₹4,999 a month add-on.
+
+## Comparisons and alternatives
+
+- [Instantly vs LeadSnipper](https://leadsnipper.com/vs/instantly): Pricing and features side by side.
+- [Smartlead vs LeadSnipper](https://leadsnipper.com/vs/smartlead): Pricing and features side by side.
+- [Lemlist vs LeadSnipper](https://leadsnipper.com/vs/lemlist): Pricing and features side by side.
+- [LeadSnipper vs Mailshake](https://leadsnipper.com/vs/mailshake): Pricing and features side by side.
+- [LeadSnipper vs Apollo](https://leadsnipper.com/vs/apollo): Sending vs prospecting database.
+- [Instantly Alternatives for Agencies](https://leadsnipper.com/blog/instantly-alternatives): 8 tools compared on price per workspace and safeguards.
+- [Smartlead Alternatives for Agencies](https://leadsnipper.com/blog/smartlead-alternatives): 8 tools compared for agencies with many clients.
+- [Lemlist Alternatives for Agencies](https://leadsnipper.com/blog/lemlist-alternatives): 8 tools compared on USD and INR pricing.
+- [Mailshake Alternatives](https://leadsnipper.com/blog/mailshake-alternatives)
+- [Best Cold Email Software 2026](https://leadsnipper.com/blog/best-cold-email-software-2026-comparison): 9 tools compared on price, warm-up, verification, channels and client workspaces.
+- [Instantly vs LeadSnipper for Indian agencies](https://leadsnipper.com/blog/instantly-vs-leadsnipper-indian-agencies-comparison): INR pricing comparison.
+
+## Key guides
+
+- [Amazon SES Pricing 2026](https://leadsnipper.com/blog/amazon-ses-pricing-2026): $0.10 per 1,000 emails à la carte vs $0.16 on the Essentials plan (default for new accounts since 21 July 2026), free tier credits, dedicated IPs, cost tables.
+- [How to Set Up AWS SES for Cold Email](https://leadsnipper.com/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step): Domain verification, sandbox limits, production access, bounce handling.
+- [SES Bounce and Complaint Handling](https://leadsnipper.com/blog/aws-ses-bounce-complaint-configuration-sets-cold-email-2026): Review thresholds (5% bounce, 0.1% complaint) and configuration sets.
+- [How Many Emails Per Day Per Inbox and Domain](https://leadsnipper.com/blog/how-many-emails-per-day-cold-outreach): Daily limits by domain age.
+- [How to Scale Cold Email Without Getting Blacklisted](https://leadsnipper.com/blog/how-to-send-cold-emails-at-scale-without-getting-blacklisted)
+- [SPF, DKIM, DMARC for Cold Email](https://leadsnipper.com/blog/spf-dkim-dmarc-cold-email-guide)
+- [Cold Email Deliverability Checklist](https://leadsnipper.com/blog/cold-email-deliverability-checklist)
+- [Why Cold Emails Land in Spam](https://leadsnipper.com/blog/why-cold-emails-land-in-spam-fix-today)
+- [Apollo.io Data Quality and Bounce Rate](https://leadsnipper.com/blog/apollo-io-data-quality-bounce-rate-2026)
+- [Google Postmaster Tools for Cold Email](https://leadsnipper.com/blog/google-postmaster-tools-cold-email-setup-guide)
+- [Microsoft SNDS for Outlook Deliverability](https://leadsnipper.com/blog/microsoft-snds-cold-email-outlook-deliverability-2026)
+- [Catch-All Emails for Cold Outreach](https://leadsnipper.com/blog/catch-all-accept-all-email-cold-email-2026)
+- [One-Click Unsubscribe for Cold Email](https://leadsnipper.com/blog/list-unsubscribe-one-click-cold-email-2026)
+- [All articles](https://leadsnipper.com/blog)
 
 ## Optional
 
-- [About](https://leadsnipper.com/about): Company story and team.
-- [Contact](https://leadsnipper.com/contact): Sales, support, and partnership inquiries.
+- [About](https://leadsnipper.com/about): Company and founder (Rehan Qureshi).
+- [Contact](https://leadsnipper.com/contact)
+- [Full content reference](https://leadsnipper.com/llms-full.txt)
 - [Terms of Service](https://leadsnipper.com/terms-of-service)
 - [Privacy Policy](https://leadsnipper.com/privacy-policy)
 - [Refund Policy](https://leadsnipper.com/refund-policy)
-- [Data Use Policy](https://leadsnipper.com/legal/data-use)
-- [G2 Reviews](https://www.g2.com/products/leadsnipper/reviews)

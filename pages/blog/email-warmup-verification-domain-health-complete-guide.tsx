@@ -342,8 +342,8 @@ export default function BlogPost3() {
         LeadSnipper was built because all three pillars belong in one product.
         Daily caps, pacing and bounce/complaint auto-pause instead of a warm-up
         pool. Reoon verification before send with your own Reoon key. Domain
-        health monitoring in one screen. Plus BYO AWS
-        SES so you own the infrastructure underneath it all.
+        health monitoring in one screen. Plus a separate workspace per client
+        for agencies.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">

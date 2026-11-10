@@ -123,9 +123,10 @@ export default function DomainReputationManagement() {
         nothing wrong.
       </p>
       <p className="text-[#475569] leading-relaxed mb-6">
-        <strong>Fix:</strong> Use dedicated infrastructure. BYO AWS SES gives
-        you isolated IPs and sending reputation that&apos;s entirely yours.
-        Nobody else&apos;s campaigns can impact your deliverability.
+        <strong>Fix:</strong> Use sending infrastructure you control: your own
+        domains and mailboxes, or a sending account with dedicated IPs (for
+        example Amazon SES with dedicated IPs), so other senders&apos; campaigns
+        cannot drag down your IP reputation.
       </p>
 
       <h3 className="text-xl font-bold text-[#1e293b] mt-8 mb-3">
@@ -297,7 +298,7 @@ export default function DomainReputationManagement() {
           </li>
           <li className="flex items-start gap-2">
             <span className="text-[#22c55e] mt-0.5">&#10003;</span>
-            Dedicated sending infrastructure (BYO AWS SES, not shared pools)
+            Sending from domains and mailboxes you own, with dedicated IPs where volume justifies them
           </li>
           <li className="flex items-start gap-2">
             <span className="text-[#22c55e] mt-0.5">&#10003;</span>
@@ -334,8 +335,8 @@ export default function DomainReputationManagement() {
       </p>
       <p className="text-[#475569] leading-relaxed">
         LeadSnipper was built for this exact workflow: verify your lists before
-        sending, warm up your domains properly, monitor health in one dashboard,
-        and own your infrastructure with BYO AWS SES.{" "}
+        sending, cap and pace volume per mailbox, auto-pause on bounce or
+        complaint spikes, and monitor health in one dashboard.{" "}
         <Link
           href="https://app.leadsnipper.com/signup?product=leadsnipper"
           className="text-[#3b82f6] font-semibold hover:underline"

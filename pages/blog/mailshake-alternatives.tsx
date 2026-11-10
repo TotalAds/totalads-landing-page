@@ -83,14 +83,14 @@ export default function MailshakeAlternatives() {
         <div className="bg-[#0058be] px-5 py-3 text-white flex items-center gap-3">
           <span className="font-bold text-lg">1. LeadSnipper</span>
           <span className="text-xs font-mono bg-white/20 px-2 py-0.5 rounded">
-            BEST VALUE (BYO AWS SES)
+            BEST VALUE (EMAIL-ONLY AGENCIES)
           </span>
         </div>
         <div className="p-5 bg-white">
           <p className="text-[#475569] text-sm mb-4">
             <Link href="/cold-email-software" className="text-[#0058be] font-semibold hover:underline">LeadSnipper</Link> is the most cost-effective Mailshake alternative for
-            teams that care about deliverability. BYO AWS SES gives you full
-            infrastructure ownership. Reoon verification before send (bring
+            email-only teams that care about deliverability. Each client gets a
+            separate workspace (no white-label). Reoon verification before send (bring
             your own Reoon key) catches bad emails before they generate
             bounces. <Link href="/email-deliverability" className="text-[#0058be] hover:underline">Domain health monitoring</Link> shows DKIM, SPF, bounce
             rate, and open rate per domain. And INR pricing (₹999/mo, $19) makes it
@@ -99,7 +99,7 @@ export default function MailshakeAlternatives() {
           <div className="grid md:grid-cols-3 gap-3 mb-4 text-sm">
             {[
               { label: "Monthly cost", val: "₹999 / $19 a month" },
-              { label: "Infrastructure", val: "Your AWS SES" },
+              { label: "Clients", val: "Separate workspaces" },
               { label: "Verification", val: "Reoon (BYO key)" },
             ].map((item) => (
               <div
@@ -118,9 +118,9 @@ export default function MailshakeAlternatives() {
               </h4>
               <ul className="space-y-1 text-sm text-[#475569]">
                 {[
-                  "BYO AWS SES option",
-                  "Reoon verification before send, with your own Reoon key (Mailshake: none built in)",
-                  "Domain health monitoring (Mailshake: none)",
+                  "Separate workspace per client on one account",
+                  "Reoon verification before send, with your own Reoon key",
+                  "Mailbox caps and automatic pause on bounce or complaint spikes",
                   "Flat plans from $19/mo vs about $29–$99 per user/mo",
                   "INR pricing — no forex overhead",
                 ].map((item) => (
@@ -293,16 +293,17 @@ export default function MailshakeAlternatives() {
           <tbody className="text-[#475569] text-center text-xs">
             {[
               [
-                "BYO AWS SES",
-                "✗",
-                "✓",
-                "✗",
-                "✗",
-                "✗",
+                "Client workspaces / white-label",
+                "Agency plan via sales",
+                "Separate workspaces; no white-label",
+                "Per-workspace subscription",
+                "$29/client white-label from Pro",
+                "Check vendor",
               ],
-              ["Pre-send verification", "✗", "✓ (BYO Reoon)", "Check vendor", "Paid add-on", "Check vendor"],
+              ["LinkedIn steps", "Check vendor", "✗ (email only)", "Check vendor", "Check vendor", "✓ (Multichannel)"],
+              ["Pre-send verification", "✓ Included", "✓ (your Reoon key)", "Check vendor", "Paid add-on", "Check vendor"],
               ["Deliverability pacing", "Partial", "✓", "Partial", "✓", "✓"],
-              ["Domain health monitoring", "✗", "✓", "Partial", "✗", "✗"],
+              ["Domain health monitoring", "Check vendor", "✓", "Check vendor", "Check vendor", "✓ (Deliverability Hub)"],
               ["Phone dialer", "✓ (add-on)", "✗", "✗", "✗", "✗"],
               ["CRM integration", "✓ Deep", "Partial", "Partial", "Partial", "✓"],
               ["Dynamic personalization", "Basic", "Basic", "Basic", "Basic", "✓ Advanced"],

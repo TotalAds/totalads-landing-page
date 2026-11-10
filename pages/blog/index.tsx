@@ -229,10 +229,10 @@ export default function BlogIndex() {
                   className="block p-4 rounded-xl border border-[#c2c6d6]/15 bg-white hover:border-[#0058be]/25 hover:shadow-sm transition-all"
                 >
                   <span className="text-sm font-heading font-semibold text-[#131b2e] block mb-1">
-                    BYO AWS SES
+                    Cold email infrastructure
                   </span>
                   <span className="text-xs text-[#727785]">
-                    Own your cold email infrastructure
+                    Domains, mailboxes and managed SES
                   </span>
                 </Link>
                 <Link
@@ -271,8 +271,8 @@ export default function BlogIndex() {
                   </span>
                 </h2>
                 <p className="text-sm text-[#727785] mb-6 max-w-lg mx-auto">
-                  LeadSnipper gives you BYO AWS SES, Reoon verification before send, domain
-                  health monitoring, and deliverability pacing — all in one platform.
+                  LeadSnipper gives you client workspaces, Reoon verification before send, domain
+                  health monitoring, mailbox caps and auto-pause — all in one email-only platform.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Link

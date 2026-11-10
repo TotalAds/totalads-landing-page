@@ -31,9 +31,9 @@ function emailHtml(name: string) {
       While you're here - see what LeadSnipper does
     </h3>
     <ul style="font-family:system-ui,Segoe UI,Roboto,sans-serif;color:#334155;padding-left:18px;line-height:1.8;margin:8px 0 18px;">
-      <li>Own your AWS SES sending infrastructure - no shared IPs</li>
+      <li>Separate workspace per client, with mailbox-level daily caps and rotation</li>
       <li>Daily caps, pacing, and bounce/complaint auto-pause (no warm-up pool)</li>
-      <li>Bounce & complaint alerts before AWS suspends you</li>
+      <li>Bounce & complaint monitoring with automatic campaign pause</li>
       <li>Pay for what you send - not a per-seat subscription</li>
     </ul>
     <div style="margin:8px 0 26px;">
@@ -59,9 +59,9 @@ function emailText(name: string) {
 		`Download Your Checklist PDF: ${DOWNLOAD_URL}`,
 		"",
 		"While you're here - see what LeadSnipper does",
-		"- Own your AWS SES sending infrastructure - no shared IPs",
+		"- Separate workspace per client, with mailbox-level daily caps and rotation",
 		"- Daily caps, pacing, and bounce/complaint auto-pause (no warm-up pool)",
-		"- Bounce & complaint alerts before AWS suspends you",
+		"- Bounce & complaint monitoring with automatic campaign pause",
 		"- Pay for what you send - not a per-seat subscription",
 		"",
 		"Try LeadSnipper Free: https://app.leadsnipper.com",

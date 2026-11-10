@@ -52,8 +52,8 @@ export default function ApolloAlternativeColdEmail() {
             body: 'Apollo marks catch-all domain emails as "verified" in many cases. Catch-all servers accept all email regardless of whether the specific address exists. Sending to catch-alls without secondary verification causes hard bounces.',
           },
           {
-            title: "Apollo's sequences aren't built around your own SES",
-            body: "Apollo has native cold email sequences, but it is a data-first, all-in-one tool. There's no BYO AWS SES option, so you get fewer controls over the sending layer than a dedicated sending platform gives you.",
+            title: "Apollo is data-first, not sending-first",
+            body: "Apollo has native cold email sequences, but it is a data-first, all-in-one tool. A dedicated sending platform focuses on the sending layer: mailbox caps, pacing, pre-send verification and auto-pause when bounces climb.",
           },
         ].map((item) => (
           <div
@@ -201,7 +201,7 @@ export default function ApolloAlternativeColdEmail() {
                 Tool
               </th>
               <th className="px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b]">
-                Infrastructure
+                Client workspaces
               </th>
               <th className="px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b]">
                 Verification
@@ -217,17 +217,17 @@ export default function ApolloAlternativeColdEmail() {
           <tbody className="text-[#475569]">
             {[
               // Third-party prices checked Oct 2026. Re-verify before publish.
-              ["LeadSnipper", "BYO AWS SES or managed", "✓ Reoon (BYO key)", "✗ No warm-up pool (caps, pacing, auto-pause)", "14-day trial, then $19 (₹999)/mo"],
-              ["Instantly", "Managed", "Check vendor", "✓ Included", "$47–$358/mo"],
-              ["Smartlead", "Managed", "Paid add-on", "✓ Included", "$39–$379/mo"],
-              ["Mailshake", "Managed", "✗ Separate", "Partial", "~$29–$99/user"],
-              ["Apollo Sequences", "Managed", "Partial", "✗ None", "Included w/ Apollo"],
+              ["LeadSnipper", "Separate workspace per client (no white-label)", "✓ Reoon (BYO key)", "✗ No warm-up pool (caps, pacing, auto-pause)", "14-day trial, then $19 (₹999)/mo"],
+              ["Instantly", "Per-workspace subscription", "Check vendor", "✓ Included", "$47–$358/mo"],
+              ["Smartlead", "White-label $29/client from Pro", "Paid add-on", "✓ Included", "$39–$379/mo"],
+              ["Mailshake", "Agency plan via sales", "✓ Included", "✓ Included", "$29–$99/user"],
+              ["Apollo Sequences", "Check vendor", "Partial", "Check vendor", "Included w/ Apollo"],
             ].map(([tool, infra, ver, warm, price], i) => (
               <tr key={tool} className={i % 2 === 1 ? "bg-[#f8fafc]" : ""}>
                 <td className="px-4 py-2 border border-[#e2e8f0] font-medium text-[#1e293b]">
                   {tool}
                 </td>
-                <td className={`px-4 py-2 border border-[#e2e8f0] ${infra === "BYO AWS SES" ? "text-[#16a34a] font-medium" : ""}`}>
+                <td className={`px-4 py-2 border border-[#e2e8f0] ${tool === "LeadSnipper" ? "text-[#16a34a] font-medium" : ""}`}>
                   {infra}
                 </td>
                 <td className={`px-4 py-2 border border-[#e2e8f0] ${ver.startsWith("✓") ? "text-[#16a34a]" : "text-[#dc2626]"}`}>
@@ -259,8 +259,8 @@ export default function ApolloAlternativeColdEmail() {
           clean the list before any email goes out
         </li>
         <li>
-          <strong>BYO AWS SES</strong> for sending — so bounces from data
-          issues don&apos;t damage a shared infrastructure pool
+          <strong>Dedicated sending domains and mailboxes</strong> — so bounces
+          from data issues stay on domains you can retire or rest
         </li>
         <li>
           <strong>Domain health monitoring</strong> to catch any bounce spike
@@ -275,15 +275,15 @@ export default function ApolloAlternativeColdEmail() {
           LeadSnipper
         </Link>{" "}
         is built for this exact stack: import Apollo leads, verify them
-        in-platform, send via your own AWS SES account, and monitor{" "}
+        in-platform, send from your own mailboxes with daily caps, and monitor{" "}
         <Link
           href="/email-deliverability"
           className="text-[#0058be] font-medium hover:underline"
         >
           domain health
         </Link>{" "}
-        for each sending domain. If Apollo data causes bounce spikes, your
-        domain reputation stays isolated — not pooled with other customers.
+        for each sending domain. If Apollo data causes a bounce spike,
+        auto-pause stops that mailbox before the damage compounds.
         Also check out other{" "}
         <Link
           href="/blog/lemlist-alternatives"

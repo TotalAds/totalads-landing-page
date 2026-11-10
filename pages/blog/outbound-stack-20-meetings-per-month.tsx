@@ -101,12 +101,13 @@ export default function OutboundStack20Meetings() {
         Sending Infrastructure
       </h3>
       <p className="text-[#475569] leading-relaxed mb-4">
-        We use LeadSnipper with BYO AWS SES. Why? Control and cost. Our SES
-        costs roughly $0.80 per month for 8,000 emails. Shared infrastructure
-        tools charge 20-50x that amount baked into their subscription. Follow
-        our{" "}
+        We send from Google Workspace and Microsoft 365 mailboxes on dedicated
+        outreach domains, connected to LeadSnipper. Why? Control: each domain&apos;s
+        reputation is ours, and daily caps keep every mailbox in a safe range.
+        If you would rather send through Amazon SES, our{" "}
         <Link href="/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step" className="text-[#3b82f6] font-medium hover:underline">step-by-step AWS SES setup guide</Link>{" "}
-        to get started.
+        covers the setup; LeadSnipper offers it as a Managed AWS SES add-on or a
+        custom connection on request.
       </p>
       <p className="text-[#475569] leading-relaxed mb-6">
         Domains need 2-4 weeks of gradual volume ramp before they can send
@@ -430,8 +431,8 @@ export default function OutboundStack20Meetings() {
         stack matters, but consistency matters more.
       </p>
       <p className="text-[#475569] leading-relaxed">
-        LeadSnipper is the infrastructure layer we built to run this stack. BYO
-        SES for cost control. Reoon verification before send (bring your own key) for list quality. Domain
+        LeadSnipper is the email-only platform we built to run this stack.
+        Separate workspaces per client. Reoon verification before send (bring your own key) for list quality. Domain
         health monitoring for deliverability. Multi-day sending for sustainable
         volume.{" "}
         <Link

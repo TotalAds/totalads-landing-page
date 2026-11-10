@@ -70,7 +70,7 @@ export default function ColdEmailVsNewsletter() {
               [
                 "Infrastructure",
                 "Shared, optimized for newsletters",
-                "Dedicated (BYO SES) or managed cold email infra",
+                "Your own mailboxes and outreach domains",
               ],
               [
                 "Warmup",
@@ -188,10 +188,10 @@ export default function ColdEmailVsNewsletter() {
           </li>
           <li>
             <strong>Infrastructure ownership</strong> — cold email platforms
-            like LeadSnipper let you{" "}
-            <Link href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach" className="text-[#3b82f6] font-medium hover:underline">bring your own sending infrastructure</Link>,
-            {" "}so your reputation
-            is isolated. Newsletter tools use shared infrastructure designed for
+            like LeadSnipper send from{" "}
+            <Link href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach" className="text-[#3b82f6] font-medium hover:underline">mailboxes and domains you own</Link>,
+            {" "}so your domain reputation
+            stays yours. Newsletter tools use shared infrastructure designed for
             a different use case. Follow our{" "}
             <Link href="/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step" className="text-[#3b82f6] font-medium hover:underline">AWS SES setup guide</Link>{" "}
             to get started.
@@ -263,8 +263,8 @@ export default function ColdEmailVsNewsletter() {
         <ul className="space-y-3 text-[#475569]">
           <li className="flex items-start gap-2">
             <span className="text-[#22c55e] mt-0.5">&#10003;</span>
-            <strong>BYO sending infrastructure</strong> — own your reputation,
-            not share it
+            <strong>Sending from domains you own</strong> — your reputation
+            stays yours
           </li>
           <li className="flex items-start gap-2">
             <span className="text-[#22c55e] mt-0.5">&#10003;</span>
@@ -292,7 +292,7 @@ export default function ColdEmailVsNewsletter() {
         </ul>
       </div>
       <p className="text-[#475569] leading-relaxed mb-6">
-        LeadSnipper has all of these. BYO AWS SES for infrastructure ownership,
+        LeadSnipper has all of these. Sending from your own mailboxes and domains,
         Reoon verification before send (bring your own Reoon key), daily caps
         and auto-pause instead of a warm-up pool, domain health monitoring in one screen, and multi-day campaign
         pacing. It&apos;s what a cold email tool should be — built entirely for

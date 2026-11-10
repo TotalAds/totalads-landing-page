@@ -34,6 +34,7 @@ export const sitemapConfig: { baseUrl: string; staticPages: StaticPage[] } = {
       path: "/",
       changefreq: "weekly" as const,
       priority: 1.0,
+      lastmod: "2026-11-09",
     },
     {
       path: "/blog",
@@ -64,13 +65,13 @@ export const sitemapConfig: { baseUrl: string; staticPages: StaticPage[] } = {
       path: "/vs/instantly",
       changefreq: "monthly" as const,
       priority: 0.9,
-      lastmod: "2026-10-31",
+      lastmod: "2026-11-09",
     },
     {
       path: "/vs/smartlead",
       changefreq: "monthly" as const,
       priority: 0.9,
-      lastmod: "2026-10-31",
+      lastmod: "2026-11-09",
     },
     {
       path: "/privacy-policy",
@@ -101,16 +102,19 @@ export const sitemapConfig: { baseUrl: string; staticPages: StaticPage[] } = {
       path: "/about",
       changefreq: "monthly" as const,
       priority: 0.7,
+      lastmod: "2026-11-09",
     },
     {
       path: "/pricing",
       changefreq: "monthly" as const,
       priority: 0.8,
+      lastmod: "2026-11-09",
     },
     {
       path: "/products/leadsnipper",
       changefreq: "monthly" as const,
       priority: 0.8,
+      lastmod: "2026-11-09",
     },
     /*
     {
@@ -168,44 +172,49 @@ export const sitemapConfig: { baseUrl: string; staticPages: StaticPage[] } = {
       path: "/cold-email-software",
       changefreq: "monthly" as const,
       priority: 0.9,
+      lastmod: "2026-11-09",
     },
     {
       path: "/email-warmup",
       changefreq: "monthly" as const,
       priority: 0.6,
+      lastmod: "2026-11-09",
     },
     {
       path: "/email-deliverability",
       changefreq: "monthly" as const,
       priority: 0.9,
+      lastmod: "2026-11-09",
     },
     {
       path: "/cold-email-infrastructure",
       changefreq: "monthly" as const,
       priority: 0.9,
+      lastmod: "2026-11-09",
     },
     {
       path: "/ai-cold-email-generator",
       changefreq: "monthly" as const,
       priority: 0.9,
+      lastmod: "2026-11-09",
     },
     {
       path: "/vs/apollo",
       changefreq: "monthly" as const,
       priority: 0.9,
-      lastmod: "2026-10-31",
+      lastmod: "2026-11-09",
     },
     {
       path: "/vs/lemlist",
       changefreq: "monthly" as const,
       priority: 0.9,
-      lastmod: "2026-10-31",
+      lastmod: "2026-11-09",
     },
     {
       path: "/vs/mailshake",
       changefreq: "monthly" as const,
       priority: 0.9,
-      lastmod: "2026-10-31",
+      lastmod: "2026-11-09",
     },
     {
       path: "/services/web-apps",
@@ -234,7 +243,7 @@ export function generateSitemapUrls(): SitemapUrl[] {
 
   const industryUrls: SitemapUrl[] = getAllIndustrySlugs().map((slug) => ({
     loc: `${sitemapConfig.baseUrl}/cold-email-for/${slug}`,
-    lastmod: currentDate,
+    lastmod: new Date("2026-11-09").toISOString(),
     changefreq: "monthly" as const,
     priority: 0.8,
   }));

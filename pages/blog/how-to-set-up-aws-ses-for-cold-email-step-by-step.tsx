@@ -2,6 +2,7 @@ import Link from "next/link";
 import React from "react";
 
 import BlogLayout from "@/components/BlogLayout";
+import { DirectAnswer } from "@/components/blog/AlternativesKit";
 import { getBlogPost } from "@/lib/blog";
 
 const post = getBlogPost(
@@ -11,6 +12,36 @@ const post = getBlogPost(
 export default function AwsSesSetupGuide() {
   return (
     <BlogLayout post={post}>
+      <DirectAnswer>
+        To set up Amazon SES for cold email: create an AWS account, verify your sending domain
+        with DKIM, SPF and DMARC records, request production access (AWS replies within 96
+        hours), create SMTP or API credentials, then set up bounce and complaint notifications
+        before connecting SES to your sending tool. Sandbox accounts can send only 200 emails a
+        day.
+      </DirectAnswer>
+      <div className="overflow-x-auto mb-8">
+        <table className="w-full text-sm text-left border-collapse">
+          <caption className="text-left text-xs text-[#727785] mb-2">
+            Amazon SES setup key facts (AWS docs, checked 1 November 2026)
+          </caption>
+          <tbody className="text-[#475569]">
+            {[
+              ["Sandbox limits", "Verified recipients only, 200 messages per 24 hours, 1 message per second"],
+              ["Production access response", "Initial response from AWS Support within 96 hours"],
+              ["Production access acknowledgement", "Send only to people who explicitly requested email; handle bounces and complaints"],
+              ["Account review thresholds", "5% bounce rate or 0.1% complaint rate (pause possible at 10% / 0.5%)"],
+              ["Sending price", "$0.10 per 1,000 emails à la carte; $0.16 on the Essentials plan new accounts start on"],
+            ].map(([k, v]) => (
+              <tr key={k} className="border-b border-[#e2e8f0]">
+                <th scope="row" className="py-2 pr-4 font-semibold text-[#1e293b] align-top">
+                  {k}
+                </th>
+                <td className="py-2">{v}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       <p className="text-lg text-[#475569] leading-relaxed mb-8">
         Amazon SES (Simple Email Service) costs $0.10 per 1,000 emails and
         gives you full control over your sending reputation. For cold email
@@ -31,7 +62,7 @@ export default function AwsSesSetupGuide() {
           <li>A verified domain with DKIM and SPF configured</li>
           <li>SES moved out of sandbox mode (production sending enabled)</li>
           <li>
-            SES connected to LeadSnipper (or your cold email platform of choice)
+            SES ready to connect to the sending tool you use
           </li>
           <li>Sending reputation that you fully own and control</li>
         </ul>
@@ -50,10 +81,12 @@ export default function AwsSesSetupGuide() {
         <li>Phone number for verification</li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-6">
-        AWS offers a free tier that includes 62,000 outbound emails per month
-        if you&apos;re sending from an EC2 instance, or $0.10 per 1,000 emails
-        otherwise. For most cold email campaigns, your monthly SES bill will be
-        under $5.
+        SES costs $0.10 per 1,000 emails on à la carte pricing. Since 21 July
+        2026, new SES accounts start on the Essentials plan at $0.16 per 1,000
+        (you can switch to à la carte). New AWS customers also get up to $200 in
+        AWS Free Tier credits. See{" "}
+        <Link href="/blog/amazon-ses-pricing-2026" className="text-[#3b82f6] font-medium hover:underline">Amazon SES pricing 2026</Link>{" "}
+        for the full breakdown.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -201,18 +234,21 @@ export default function AwsSesSetupGuide() {
         </ol>
       </div>
       <p className="text-[#475569] leading-relaxed mb-6">
-        AWS typically reviews production access requests within 24-48 hours.
-        Approval isn&apos;t guaranteed — AWS is strict about who they let send
-        at scale. Be professional, detailed, and honest in your request. Once
-        approved, you&apos;ll start with a daily sending quota (usually 50,000
-        emails/day) that increases as you build reputation.
+        AWS Support gives an initial response within 96 hours, and it can take
+        longer if they need more information. Approval isn&apos;t guaranteed.
+        The form also asks you to acknowledge that you only send email to
+        people who explicitly requested it and that you handle bounces and
+        complaints, so read the{" "}
+        <a href="https://aws.amazon.com/aup/" target="_blank" rel="noopener noreferrer" className="text-[#3b82f6] font-medium hover:underline">AWS Acceptable Use Policy</a>{" "}
+        before you apply. Once approved, your daily sending quota is shown on
+        the SES Account dashboard.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
         Step 5: Create SMTP Credentials
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        To connect SES to LeadSnipper (or any cold email tool), you need SMTP
+        To connect SES to a sending tool, you usually need SMTP
         credentials:
       </p>
       <div className="bg-[#1e293b] rounded-xl p-5 mb-6">
@@ -249,44 +285,23 @@ export default function AwsSesSetupGuide() {
       </div>
       <p className="text-[#475569] leading-relaxed mb-6">
         Alternatively, you can create API credentials (access key + secret key)
-        in IAM if your cold email tool uses the SES API instead of SMTP.
-        LeadSnipper supports both connection methods.
+        in IAM if your sending tool uses the SES API instead of SMTP.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Step 6: Connect SES to LeadSnipper
+        Step 6: How Do You Connect SES to Your Sending Tool?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        With your SES account set up and credentials ready, connecting to
-        LeadSnipper takes about 2 minutes:
+        Most sending tools that support SES ask for your SES region, the SMTP
+        endpoint and the SMTP credentials from Step 5 (or API keys), then send a
+        test message to confirm the connection. Check your tool&apos;s docs for
+        the exact steps.
       </p>
-      <div className="bg-gradient-to-br from-[#3b82f6]/5 to-[#22c55e]/5 border border-[#3b82f6]/20 rounded-xl p-6 mb-6">
-        <ol className="space-y-3 text-[#475569]">
-          <li>
-            <strong>1.</strong> Log into LeadSnipper → go to{" "}
-            <strong>Settings → Sending Infrastructure</strong>
-          </li>
-          <li>
-            <strong>2.</strong> Choose <strong>&quot;BYO SES&quot;</strong> mode
-          </li>
-          <li>
-            <strong>3.</strong> Enter your SES region, SMTP endpoint, and
-            credentials
-          </li>
-          <li>
-            <strong>4.</strong> LeadSnipper validates the connection and
-            confirms your sending domain matches
-          </li>
-          <li>
-            <strong>5.</strong> Your domain appears in the domain health
-            dashboard with real-time monitoring
-          </li>
-        </ol>
-      </div>
       <p className="text-[#475569] leading-relaxed mb-6">
-        Once connected, LeadSnipper handles campaign sending, verification,
-        pacing, and analytics on top of your SES infrastructure. You own the
-        sending layer; LeadSnipper provides the campaign management layer.
+        In LeadSnipper, connecting your own SES account is not self-serve: we can
+        set up a custom connection on request. Most LeadSnipper customers send
+        through connected Google Workspace, Microsoft 365, Zoho or SMTP
+        mailboxes, or use the Managed AWS SES add-on instead.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -301,9 +316,7 @@ export default function AwsSesSetupGuide() {
           <li>
             <strong>Set up SNS notifications</strong> — configure Amazon SNS
             (Simple Notification Service) topics for bounces and complaints.
-            LeadSnipper automatically subscribes to these when you connect BYO
-            SES.
-          </li>
+              </li>
           <li>
             <strong>Automatic suppression</strong> — when a bounce or complaint
             occurs, the email address should be automatically added to a
@@ -320,16 +333,17 @@ export default function AwsSesSetupGuide() {
       </div>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Optional: Set Up Dedicated IPs
+        Do You Need a Dedicated IP on SES?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        By default, SES sends from a pool of shared IPs managed by Amazon.
-        For high-volume senders (50,000+ emails/month), dedicated IPs give
-        you complete reputation isolation:
+        By default, SES sends from IP addresses that Amazon manages. For
+        steady, high-volume senders, dedicated IPs isolate your IP reputation:
       </p>
       <ul className="list-disc pl-6 text-[#475569] space-y-2 mb-6">
         <li>
-          <strong>Cost:</strong> $24.95/month per dedicated IP
+          <strong>Cost:</strong> $24.95/month per standard dedicated IP, or
+          managed dedicated IPs at $15/month per account plus $0.08 per 1,000
+          emails (SES handles warm-up)
         </li>
         <li>
           <strong>Best for:</strong> Senders doing 50,000+ emails/month who
@@ -341,19 +355,19 @@ export default function AwsSesSetupGuide() {
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-6">
-        For most cold email senders doing 5,000-30,000 emails/month,
-        Amazon&apos;s default shared pool is fine. AWS manages these IPs
-        aggressively, and they have much better reputation than the shared
-        pools used by cold email platforms.
+        At lower volumes, a dedicated IP is hard to keep warm, so most small
+        senders start on the default SES IPs and revisit dedicated IPs once
+        volume is steady.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        AWS SES Costs: What You&apos;ll Actually Pay
+        How Much Will AWS SES Cost You?
       </h2>
       <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-6 mb-6">
         <ul className="space-y-2 text-[#475569]">
           <li>
-            <strong>Email sending:</strong> $0.10 per 1,000 emails
+            <strong>Email sending:</strong> $0.10 per 1,000 emails à la carte
+            ($0.16 on the Essentials plan); figures below use $0.10
           </li>
           <li>
             <strong>5,000 emails/month:</strong> ~$0.50
@@ -375,33 +389,33 @@ export default function AwsSesSetupGuide() {
       <p className="text-[#475569] leading-relaxed mb-6">
         {/* Competitor prices checked 2026-10-26 on vendor pricing pages. Re-verify before publish. */}
         Compare this to Instantly at $47-97/month (billed monthly) or Smartlead
-        at $39-94/month. With LeadSnipper Starter (₹999/month,
-        $19) or Growth (₹2,499/month, ~$50) plus AWS SES, you get dedicated
-        infrastructure at a fraction of the cost. See our full breakdown of{" "}
-        <Link href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach" className="text-[#3b82f6] font-medium hover:underline">BYO AWS SES vs shared infrastructure</Link>.
+        at $39-94/month. LeadSnipper Starter is ₹999/month ($19) and Growth is
+        ₹2,499/month ($49); it sends through connected mailboxes, and an SES
+        connection is set up on request. See our guide to{" "}
+        <Link href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach" className="text-[#3b82f6] font-medium hover:underline">own vs shared sending infrastructure</Link>.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
         Bottom Line
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        Setting up AWS SES for cold email takes about 30-60 minutes, plus 24-48
-        hours waiting for production access approval. Once it&apos;s done, you
-        own your sending infrastructure permanently. No more shared IPs, no
-        more depending on a platform&apos;s infrastructure health, no more
-        overpaying for email delivery.
+        Setting up AWS SES takes about 30-60 minutes of work, plus up to 96
+        hours for AWS&apos;s first response on production access. Once
+        it&apos;s done, the SES account, its sending reputation and its
+        bounce and complaint data are yours.
       </p>
       <p className="text-[#475569] leading-relaxed">
-        If you want to skip the AWS complexity, LeadSnipper also offers Managed
-        mode — we set up and manage the infrastructure for you. Either way, you
-        get dedicated sending that&apos;s isolated from everyone else.{" "}
+        If you want to skip the AWS work, LeadSnipper&apos;s Managed AWS SES
+        add-on (₹4,999/month on any paid plan) covers the setup and ongoing
+        monitoring for you.{" "}
         <Link
           href="https://app.leadsnipper.com/signup?product=leadsnipper"
           className="text-[#3b82f6] font-semibold hover:underline"
         >
-          Start your free trial
+          Start the 14-day trial
         </Link>{" "}
-        and choose the mode that fits your comfort level.
+        to connect your existing mailboxes, or ask us about a custom SES
+        connection.
       </p>
     </BlogLayout>
   );

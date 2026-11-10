@@ -99,8 +99,8 @@ export default function HowToAvoidSpamFolder() {
         Build on{" "}
         <Link href="/cold-email-infrastructure" className="text-[#0058be] font-medium hover:underline">
           cold email infrastructure you own
-        </Link>{" "}
-        with BYO AWS SES for isolated sender reputation and lower per-email costs.
+        </Link>
+        : dedicated outreach domains and mailboxes, so your sender reputation stays yours.
       </p>
     </BlogLayout>
   );

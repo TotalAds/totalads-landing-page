@@ -28,14 +28,14 @@ export default function ColdEmailForSaas() {
       <p className="text-[#475569] leading-relaxed mb-4">
         Use{" "}
         <Link href="/cold-email-infrastructure" className="text-[#0058be] font-medium hover:underline">
-          BYO AWS SES infrastructure
-        </Link>{" "}
-        for cost control at scale. At 10,000 emails/month, SES costs ~$1 vs
-        $30-97 on shared-pool tools. Connect to{" "}
+          cold email infrastructure you own
+        </Link>
+        : dedicated outreach domains and mailboxes, kept separate from your
+        product and transactional email. Connect them to{" "}
         <Link href="/cold-email-software" className="text-[#0058be] font-medium hover:underline">
           LeadSnipper&apos;s cold email software
         </Link>{" "}
-        for verification, warmup, and campaigns.
+        for verification before send, daily caps, auto-pause, and campaigns.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Sample SaaS Cold Email Sequence</h2>

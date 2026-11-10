@@ -15,6 +15,8 @@ import {
 import Link from "next/link";
 import React from "react";
 
+import LastUpdated from "@/components/LastUpdated";
+import SpeakableAnswer from "@/components/SpeakableAnswer";
 import CTASection from "@/components/sections/CTASection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/sections/Footer";
@@ -31,8 +33,8 @@ const features = [
   {
     icon: <Building2 className="w-5 h-5" />,
     color: "#0058be",
-    title: "Infrastructure Ownership",
-    desc: "Run on your own AWS SES. Your IP addresses, your sending reputation. No shared pools, no overnight blacklists from someone else's bad campaign.",
+    title: "Client Workspaces",
+    desc: "Keep each client in a separate workspace with its own mailboxes and domains. Send from your own Google Workspace, Microsoft 365, Zoho or SMTP mailboxes. No white-label.",
     badge: "Core",
   },
   {
@@ -98,7 +100,7 @@ const outcomes = [
 ];
 
 const reasons = [
-  ["Your sending identity", "Connect your own Google Workspace, Microsoft 365, SMTP, or AWS SES setup. Your sending reputation stays under your control."],
+  ["Your sending identity", "Connect your own Google Workspace, Microsoft 365, Zoho or SMTP mailboxes. Need Amazon SES? Add Managed AWS SES, or ask us for a custom SES connection on request."],
   ["Guardrails before damage", "Verification, daily caps, inbox rotation, and auto-pause work together to protect the domains your business depends on."],
   ["One operational view", "Campaign activity and domain health live alongside each other, so you can spot risk and adjust before you lose momentum."],
 ];
@@ -151,7 +153,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
       "50 sending mailboxes",
       "100,000 emails / month",
       "Everything in Starter",
-      "Unlimited custom domains",
+      "10 custom domains",
       "Advanced analytics + PDF export",
       "Smart send-time scheduling",
       "Priority support",
@@ -170,6 +172,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
       "Unlimited sending mailboxes",
       "500,000 emails / month",
       "Everything in Growth",
+      "Unlimited custom domains",
       "Dedicated SES setup",
       "Dedicated CSM + onboarding",
       "SLA-backed deliverability",
@@ -201,7 +204,7 @@ function LeadSnipperPricing() {
             <span className="font-display italic text-[#0058be]">Built for deliverability.</span>
           </h2>
           <p className="text-body-md text-[#727785] max-w-xl mx-auto mt-4">
-            Three plans. Mailbox-aware limits. Run on your AWS SES, or let us manage it for you.
+            Three plans. Mailbox-aware limits. Email only, with a separate workspace per client.
           </p>
         </motion.div>
 
@@ -277,8 +280,8 @@ function LeadSnipperPricing() {
         </motion.div>
 
         <p className="text-center text-[10px] font-mono text-[#727785] max-w-2xl mx-auto mt-10 leading-relaxed">
-          All plans include your own AWS SES sending — pay AWS directly for email sending
-          (~$0.10 per 1,000 emails). LeadSnipper only charges for platform access.
+          LeadSnipper sends through your connected mailboxes. Managed AWS SES is an optional
+          ₹4,999/month add-on; a custom connection to your own SES account is set up on request.
         </p>
 
         <div className="flex justify-center mt-6 gap-6 flex-wrap">
@@ -303,7 +306,7 @@ function LeadSnipperPricing() {
 export default function LeadSnipperProduct() {
   return (
     <>
-      <SEO pageKey="leadsnipper" structuredDataTypes={["softwareApplication", "product"]} />
+      <SEO pageKey="leadsnipper" structuredDataTypes={["organization", "softwareApplication", "product"]} />
       <Navbar />
 
       {/* Hero */}
@@ -317,17 +320,22 @@ export default function LeadSnipperProduct() {
             <span className="badge-live mb-6">LIVE</span>
             <h1 className="font-heading font-extrabold text-[#131b2e] mt-6">
               <span className="block text-3xl md:text-display-lg leading-[1.1] tracking-tight">
-                Cold email built on
+                Cold email that protects
               </span>
               <span className="block font-display italic text-[#0058be] text-3xl md:text-display-hero mt-2">
-                infrastructure you own.
+                the domains you own.
               </span>
             </h1>
-            <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto leading-relaxed">
-              Send 10,000+ cold emails without killing your domain reputation.
-              Domain health, verification, pacing, and campaigns — one platform,
-              your AWS SES.
-            </p>
+            <div className="max-w-2xl mx-auto text-left">
+              <SpeakableAnswer>
+                LeadSnipper is email-only cold email software for B2B agencies and
+                outbound teams, built around per-mailbox daily caps, Reoon verification
+                before send, and automatic pause on bounce or complaint spikes.
+                LeadSnipper keeps each client in a separate workspace and starts at
+                $19 (₹999) a month with a 14-day trial.
+              </SpeakableAnswer>
+              <LastUpdated className="mt-4 text-center" />
+            </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
               <Link
                 href="https://app.leadsnipper.com/signup?product=leadsnipper"
@@ -459,6 +467,52 @@ export default function LeadSnipperProduct() {
               ))}
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* What's included / not for / sources */}
+      <section className="py-20 section-warm border-t border-[#c2c6d6]/20">
+        <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
+          <h2 id="whats-included" className="font-heading font-bold text-headline-md text-[#131b2e] mb-4">
+            What is included in LeadSnipper, and who is it not for?
+          </h2>
+          <p className="text-body-md text-[#424754] leading-relaxed mb-6">
+            LeadSnipper includes every item below on paid plans from $19 (₹999) a month.
+            LeadSnipper is not for teams that need LinkedIn, calling or SMS steps, a
+            built-in contact database, or white-label client portals — LeadSnipper is
+            email-only and brings no lead data.
+          </p>
+          <ul className="space-y-3 mb-8">
+            {[
+              "Google Workspace, Microsoft 365, Zoho and SMTP/IMAP mailbox connection",
+              "Separate workspace per client, with its own mailboxes and domains",
+              "Reoon verification before send (bring your own Reoon key)",
+              "Per-mailbox daily caps, sender rotation and bounce/complaint auto-pause",
+              "SPF, DKIM, DMARC, bounce and complaint monitoring in one dashboard",
+            ].map((item) => (
+              <li key={item} className="flex gap-3 text-sm text-[#424754] leading-relaxed">
+                <CheckCircle2 className="w-4 h-4 text-[#10b981] shrink-0 mt-0.5" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm text-[#424754] leading-relaxed">
+            Deliverability thresholds on this page follow{" "}
+            <a href="https://support.google.com/a/answer/14229414" target="_blank" rel="noopener noreferrer" className="text-[#0058be] font-semibold hover:underline">
+              Google&apos;s email sender guidelines
+            </a>{" "}
+            and{" "}
+            <a href="https://docs.aws.amazon.com/ses/latest/dg/monitor-sending-activity.html" target="_blank" rel="noopener noreferrer" className="text-[#0058be] font-semibold hover:underline">
+              Amazon SES sending guidance
+            </a>
+            . Compare plans on{" "}
+            <Link href="/pricing" className="text-[#0058be] font-semibold hover:underline">LeadSnipper pricing</Link>
+            , estimate savings in the{" "}
+            <Link href="/savings-calculator" className="text-[#0058be] font-semibold hover:underline">cost calculator</Link>
+            , or read the{" "}
+            <Link href="/blog/best-cold-email-software-2026-comparison" className="text-[#0058be] font-semibold hover:underline">cold email software comparison</Link>
+            .
+          </p>
         </div>
       </section>
 

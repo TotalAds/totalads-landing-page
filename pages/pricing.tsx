@@ -9,6 +9,7 @@ import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/sections/Footer";
 import SEO from "@/components/SEO";
 import { Navbar } from "@/components/ui/navbar";
+import { generateFaqPageSchema, pricingFaqs } from "@/lib/faqs";
 import {
   displayPlanPrice,
   displayPlanSecondaryPrice,
@@ -68,7 +69,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
       "50 sending mailboxes",
       "100,000 emails / month",
       "Everything in Starter",
-      "Unlimited custom domains",
+      "10 custom domains",
       "Advanced analytics + PDF export",
       "Smart send-time scheduling",
       "Priority support",
@@ -87,6 +88,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
       "Unlimited sending mailboxes",
       "500,000 emails / month",
       "Everything in Growth",
+      "Unlimited custom domains",
       "Developer REST API + custom webhooks",
       "Continuous Google Sheets sync",
       "Dedicated SES setup",
@@ -165,6 +167,26 @@ const MANAGED_SES = {
   ],
 };
 
+// Visible "Last updated" date for the pricing facts below. Bump when prices or plan limits change.
+const PRICING_LAST_UPDATED = { iso: "2026-11-01", label: "1 November 2026" };
+
+// Key facts table. Values mirror PRODUCT_PLANS, lib/currency.ts PLANS and the AppSumo section.
+const KEY_FACTS: Array<{ label: string; value: string }> = [
+  { label: "Starter", value: "$19 (₹999) / month · 10 sending mailboxes · 3 custom domains · 10,000 emails / month" },
+  { label: "Growth", value: "$49 (₹2,499) / month · 50 sending mailboxes · 10 custom domains · 100,000 emails / month" },
+  { label: "Scale", value: "$119 (₹5,999) / month · unlimited sending mailboxes · unlimited custom domains · 500,000 emails / month" },
+  { label: "Free plan", value: "No" },
+  { label: "Trial", value: "14 days · 1,000 emails · 2 mailboxes · 1 custom domain · no card" },
+  { label: "Lifetime deal", value: "AppSumo: $39 / $79 / $159 one-time, 60-day refund window" },
+  { label: "Channels", value: "Email only (no LinkedIn steps)" },
+  { label: "Client workspaces", value: "Workspace management: a separate workspace per client" },
+  { label: "White-label", value: "Not offered" },
+  { label: "Email verification", value: "Reoon before send, using your own Reoon API key" },
+  { label: "Warm-up", value: "Not included (daily caps, pacing and auto-pause instead)" },
+  { label: "Managed AWS SES", value: "Add-on to any paid plan, ₹4,999 / month" },
+  { label: "Your own AWS SES account", value: "Not self-serve; we set up a custom SES connection on request" },
+];
+
 const NOT_FOR = [
   "Beginners sending 50 emails / day who don't care about deliverability",
   "Newsletter marketing teams (use Mailchimp for that)",
@@ -178,7 +200,11 @@ export default function PricingPage() {
 
   return (
     <>
-      <SEO pageKey="pricing" structuredDataTypes={["softwareApplication"]} />
+      <SEO
+        pageKey="pricing"
+        structuredDataTypes={["organization", "softwareApplication"]}
+        additionalStructuredData={[generateFaqPageSchema(pricingFaqs)]}
+      />
       <Navbar />
 
       {/* Hero */}
@@ -224,6 +250,49 @@ export default function PricingPage() {
               </button>
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Direct answer + key facts (always rendered, independent of the toggle) */}
+      <section
+        aria-labelledby="pricing-answer-heading"
+        className="py-12 border-t border-[#c2c6d6]/20"
+      >
+        <div className="max-w-3xl mx-auto px-5 sm:px-6">
+          <h2
+            id="pricing-answer-heading"
+            className="font-heading font-bold text-2xl text-[#131b2e] mb-3"
+          >
+            How much does LeadSnipper cost?
+          </h2>
+          <p data-speakable className="text-[16px] text-[#1e293b] leading-relaxed mb-2">
+            LeadSnipper starts at $19 (₹999) a month for Starter: 10 sending mailboxes and
+            10,000 emails a month. Growth is $49 (₹2,499) for 50 mailboxes, 10 custom domains and 100,000 emails;
+            Scale is $119 (₹5,999) for unlimited mailboxes and 500,000 emails. There is no free
+            plan, but there is a 14-day trial with 1,000 emails and no card.
+          </p>
+          <p className="text-xs text-[#727785] mb-6">
+            Last updated{" "}
+            <time dateTime={PRICING_LAST_UPDATED.iso}>{PRICING_LAST_UPDATED.label}</time>
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm text-left border-collapse">
+              <caption className="sr-only">LeadSnipper pricing key facts</caption>
+              <tbody>
+                {KEY_FACTS.map((row) => (
+                  <tr key={row.label} className="border-b border-[#e2e8f0]">
+                    <th
+                      scope="row"
+                      className="py-2.5 pr-4 font-semibold text-[#131b2e] whitespace-nowrap align-top"
+                    >
+                      {row.label}
+                    </th>
+                    <td className="py-2.5 text-[#424754]">{row.value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -470,8 +539,12 @@ export default function PricingPage() {
         </section>
       )}
 
-      {/* FAQ */}
-      <FAQSection />
+      {/* FAQ (mirrors the FAQPage JSON-LD above) */}
+      <FAQSection
+        faqs={pricingFaqs}
+        heading="LeadSnipper pricing FAQ"
+        intro="Plans, trial, verification, warm-up, the AppSumo deal and Managed SES."
+      />
 
       <Footer />
     </>

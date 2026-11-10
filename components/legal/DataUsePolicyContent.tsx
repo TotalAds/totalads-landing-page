@@ -51,7 +51,7 @@ export default function DataUsePolicyContent() {
       <ul>
         <li>
           Campaign content and recipient addresses are transmitted to AWS SES (or
-          your connected BYO-SES account) solely to deliver mail you authorize.
+          your own AWS SES account, where connected on request) solely to deliver mail you authorize.
         </li>
         <li>
           Delivery events (sent, bounce, complaint, open/click where enabled)

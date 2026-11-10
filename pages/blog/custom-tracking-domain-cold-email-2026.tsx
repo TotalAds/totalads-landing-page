@@ -30,9 +30,9 @@ export default function CustomTrackingDomainColdEmail2026() {
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO AWS SES
+          own vs shared sending infrastructure
         </Link>{" "}
-        stacks, and how to verify the setup without trusting vanity open rates.
+        decisions, and how to verify the setup without trusting vanity open rates.
         Pair it with your{" "}
         <Link
           href="/blog/cold-email-deliverability-checklist"
@@ -253,11 +253,11 @@ export default function CustomTrackingDomainColdEmail2026() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Custom tracking with Amazon SES and BYO infrastructure
+        How Does Custom Tracking Work With Amazon SES?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper&apos;s model is{" "}
-        <strong>bring your own Amazon SES</strong>: you own the sending account,
+        If you send through your own{" "}
+        <strong>Amazon SES</strong> account, you own the sending account,
         domains, and reputation. SES can publish open and click events through
         configuration sets, and it rewrites links when click tracking is enabled
         (
@@ -301,16 +301,16 @@ export default function CustomTrackingDomainColdEmail2026() {
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-8">
-        Compared with tools that force shared sending pools, BYO SES already
-        isolates IP and complaint fate. Custom tracking is the link-layer version
-        of that idea: stop sharing the redirect hop. See also{" "}
+        Sending from domains you own already keeps domain reputation yours.
+        Custom tracking is the link-layer version of that idea: stop sharing the
+        redirect hop. See also{" "}
         <Link
           href="/vs/instantly"
           className="text-[#0058be] font-medium hover:underline"
         >
           LeadSnipper vs Instantly
         </Link>{" "}
-        if you are comparing infrastructure ownership, not just sequence UI.
+        if you are comparing deliverability controls, not just sequence UI.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -556,10 +556,12 @@ export default function CustomTrackingDomainColdEmail2026() {
         Where LeadSnipper fits
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper is built for teams that want outbound on infrastructure they
-        own. With BYO SES you keep the AWS account, domains, and suppression
-        story — while the product handles sequences, warmup, and campaign ops.
-        That same ownership mindset applies to links: prefer branded destinations
+        LeadSnipper is an email-only cold outreach platform that sends from
+        mailboxes and domains you own, with daily caps, pacing, pre-send
+        verification and bounce/complaint auto-pause. It does not include a
+        warm-up feature. Amazon SES is available as a Managed AWS SES add-on or
+        as a custom connection on request. The same ownership mindset applies
+        to links: prefer branded destinations
         and, when your stack wraps clicks, a CTD per sending domain instead of a
         shared default.
       </p>
@@ -573,22 +575,21 @@ export default function CustomTrackingDomainColdEmail2026() {
         >
           Pricing
         </Link>{" "}
-        stays predictable because you pay SES near{" "}
+        stays predictable: flat plans from $19 (₹999) a month. If you run your
+        own SES account, see{" "}
         <Link
           href="/blog/amazon-ses-pricing-2026"
           className="text-[#0058be] font-medium hover:underline"
         >
-          $0.10 per 1,000 emails
+          Amazon SES pricing
         </Link>{" "}
-        plus the platform plan — not mystery shared-pool fees when someone
-        else&apos;s tracking host gets noisy.
+        for what AWS bills on top.
       </p>
       <p className="text-[#475569] leading-relaxed mb-8">
-        If you are migrating from a shared-infrastructure sequencer, export
+        If you are migrating from another sequencer, export
         suppressions, map each sending domain to a CTD, and re-verify links the
-        same day DNS flips. Starting &quot;clean&quot; on SES with leftover shared
-        trackers is how you keep one foot in the reputation commons you meant to
-        leave.
+        same day DNS flips. Starting &quot;clean&quot; with leftover shared
+        trackers keeps one foot in a reputation commons you meant to leave.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -598,13 +599,13 @@ export default function CustomTrackingDomainColdEmail2026() {
         A custom tracking domain will not save a bad list — but a shared tracker
         can quietly tax a good one. Point a dedicated CNAME per sending domain at
         your ESP&apos;s tracking host (DNS only on Cloudflare), verify SSL, test
-        real clicks, and be skeptical of open rates after Apple MPP. On BYO SES,
+        real clicks, and be skeptical of open rates after Apple MPP. On SES,
         skip vanity pixels when you can, keep links on properties you own, and
         treat branded tracking as part of the same hygiene stack as Postmaster,
         SNDS, and configuration-set bounce handling.
       </p>
       <p className="text-[#475569] leading-relaxed mb-8">
-        Ready to run cold sequences on SES you control?{" "}
+        Ready to run cold sequences on domains you control?{" "}
         <Link
           href="/pricing"
           className="text-[#0058be] font-medium hover:underline"

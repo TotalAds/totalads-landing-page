@@ -28,7 +28,7 @@ export default function Footer() {
     "Cold Email": [
       { label: "Cold Email Software", href: "/cold-email-software" },
       { label: "Email Deliverability", href: "/email-deliverability" },
-      { label: "BYO AWS SES", href: "/cold-email-infrastructure" },
+      { label: "Cold Email Infrastructure", href: "/cold-email-infrastructure" },
       { label: "AI Email Generator", href: "/ai-cold-email-generator" },
     ],
     "Compare": [

@@ -320,28 +320,31 @@ export const tools: Record<ToolKey, ToolProfile> = {
     anchor: "leadsnipper",
     website: "https://leadsnipper.com/pricing",
     thirdParty: false,
-    // Facts from leadsnipper.com/pricing only. Do not add warm-up, free plan, built-in Reoon,
-    // lead database, white-label or separate client-workspace claims.
+    // Facts from leadsnipper.com/pricing and the founder (confirmed 1 Nov 2026). Do not add warm-up,
+    // free plan, built-in Reoon, lead database, LinkedIn or white-label claims. Workspaces: say only
+    // "separate workspaces per client"; do not invent limits or permissions.
+    // TODO(aeo): verify how many client workspaces each monthly plan includes before publishing a number.
     priceLines: [
       "Starter ₹999 / $19 a month: 10 mailboxes, 10,000 emails/month, 3 custom domains, AI email writer.",
-      "Growth ₹2,499 / $49 a month: 50 mailboxes, 100,000 emails/month, unlimited domains, advanced analytics with PDF export, smart send-time.",
+      "Growth ₹2,499 / $49 a month: 50 mailboxes, 100,000 emails/month, 10 custom domains, advanced analytics with PDF export, smart send-time.",
       "Scale ₹5,999 / $119 a month: unlimited mailboxes, 500,000 emails/month, REST API and webhooks, Google Sheets sync, dedicated SES setup.",
       "Managed SES add-on: ₹4,999 / $99.98 a month.",
       "14-day trial: 1,000 emails, 2 mailboxes, 1 custom domain, no card. There is no free plan.",
     ],
     agencyFeatures:
-      "Connect Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP mailboxes. One account can run many client mailboxes and campaigns (Growth includes 50 mailboxes; Scale is unlimited). Campaign analytics and PDF campaign export on eligible plans; Sheets sync, REST API and webhooks on Scale. Separate white-label client portals are not a published plan feature — ask us how workspace and permission features fit your agency setup.",
+      "Connect Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP mailboxes. Workspace management keeps each client in a separate workspace (Growth includes 50 mailboxes and 10 custom domains; Scale has unlimited mailboxes). Campaign analytics and PDF campaign export on eligible plans; Sheets sync, REST API and webhooks on Scale. White-label is not offered.",
     safeguards:
       "Mailbox-level daily limits and sending delays, sender rotation and ESP matching, Reoon verification before send (bring your own Reoon key), and bounce and complaint monitoring with automatic campaign pause. A paused campaign stays paused until you acknowledge it. No artificial warm-up pool.",
     pros: [
       "Hard per-mailbox caps, pacing and auto-pause on every plan",
       "Published INR pricing from ₹999 a month",
+      "Workspace management: a separate workspace per client",
       "Pre-send verification with your own Reoon account",
     ],
     cons: [
-      "No LinkedIn steps and no lead database (you bring your own leads)",
+      "Email only: no LinkedIn steps and no lead database (you bring your own leads)",
       "No warm-up pool; verification needs your own Reoon account",
-      "No published white-label client portal; newer platform with a smaller community",
+      "No white-label; newer platform with a smaller community",
     ],
     sources: [
       { label: "LeadSnipper pricing", url: "https://leadsnipper.com/pricing", note: "our own published prices" },
@@ -352,8 +355,8 @@ export const tools: Record<ToolKey, ToolProfile> = {
       inr: "₹999 (published)",
       mailboxes: "10 / 50 / unlimited",
       emailCap: "10k / 100k / 500k",
-      workspaces: "One account, many mailboxes/campaigns (ask us)",
-      whiteLabel: "PDF campaign export (eligible plans)",
+      workspaces: "Yes, separate workspace per client",
+      whiteLabel: "Not offered",
       verification: "BYO Reoon key, before send",
       safeguards: "Mailbox caps, pacing, bounce/complaint auto-pause; no warm-up pool",
       linkedin: "No",

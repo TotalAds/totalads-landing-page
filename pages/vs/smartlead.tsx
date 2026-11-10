@@ -10,7 +10,7 @@ export default function SmartleadVsLeadSnipperPage() {
       competitor="Smartlead"
       eyebrow="Smartlead vs LeadSnipper"
       headline="Smartlead vs LeadSnipper"
-      subheadline="Smartlead is a strong agency platform with unlimited email accounts and white-label client workspaces. LeadSnipper is simpler and lower-priced, built around mailbox caps, pre-send verification and auto-pause. Here is how they compare on pricing and features."
+      subheadline="Smartlead is a strong agency platform with unlimited email accounts and white-label client workspaces. LeadSnipper is simpler, email-only and lower-priced, with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, but no white-label. Here is how they compare on pricing and features."
       competitorPrice="From $39/mo"
       competitorSummary="Smartlead is many agencies' default: unlimited email accounts on every plan and white-label client workspaces at $29 each from Pro. The trade-offs are per-client fees and paid add-ons such as verification."
       alternativesLink={{
@@ -37,13 +37,18 @@ export default function SmartleadVsLeadSnipperPage() {
         {
           feature: "Mailboxes",
           competitor: "Unlimited email accounts on every plan",
-          leadsnipper: "10 / 50 / unlimited mailboxes by plan",
+          leadsnipper: "10 / 50 / unlimited mailboxes by plan; 3 / 10 / unlimited custom domains",
         },
         {
           feature: "Client workspaces",
           competitor: "White-label, $29 per client from Pro",
           leadsnipper:
-            "One account, many mailboxes/campaigns; no published white-label client portal",
+            "Workspace management: a separate workspace per client on one account",
+        },
+        {
+          feature: "White-label",
+          competitor: "Yes, white-label client workspaces",
+          leadsnipper: "Not offered",
         },
         {
           feature: "Email verification",
@@ -70,7 +75,7 @@ export default function SmartleadVsLeadSnipperPage() {
         {
           question: "Is LeadSnipper a full Smartlead replacement?",
           answer:
-            "For email-only agencies that want mailbox caps, pre-send verification and auto-pause at a lower price, it can be. If you rely on Smartlead's white-label client workspaces, master inbox or add-ons such as SmartServers, check that LeadSnipper covers your workflow first. We don't currently list white-label.",
+            "For email-only agencies that want mailbox caps, pre-send verification and auto-pause at a lower price, it can be. LeadSnipper has workspace management (a separate workspace per client), but it does not offer white-label. If you rely on Smartlead's white-label client workspaces, master inbox or add-ons such as SmartServers, check that LeadSnipper covers your workflow first.",
         },
         {
           question: "Is LeadSnipper cheaper than Smartlead?",

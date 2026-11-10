@@ -226,7 +226,9 @@ export function pickLeadSnipperPlan(
 }
 
 /**
- * LeadSnipper total monthly cost (platform + SES).
+ * LeadSnipper total monthly cost. LeadSnipper sends through the customer's connected mailboxes
+ * (connecting your own AWS SES is not self-serve; custom connection on request), so no SES usage
+ * is added. Mailbox costs are excluded for every tool. sesUsd stays in the return type for the UI.
  */
 export function getLeadSnipperMonthlyCostUsd(monthlyEmails: number): {
   plan: LeadSnipperPlan | null;
@@ -236,7 +238,7 @@ export function getLeadSnipperMonthlyCostUsd(monthlyEmails: number): {
 } {
   const plan = pickLeadSnipperPlan(monthlyEmails);
   const platformUsd = plan?.monthlyUsd ?? 0;
-  const sesUsd = monthlyEmails * SES_COST_PER_EMAIL_USD;
+  const sesUsd = 0;
   return {
     plan,
     platformUsd,

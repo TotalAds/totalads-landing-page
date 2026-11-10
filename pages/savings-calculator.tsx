@@ -48,12 +48,12 @@ const calculatorFaqs = [
   {
     question: "How is the LeadSnipper cost calculated?",
     answer:
-      "LeadSnipper costs combine a flat platform fee (Starter ₹999/$19, Growth ₹2,499/$49, or Scale ₹5,999/$119 per month) plus AWS SES usage at $0.10 per 1,000 emails. The platform fee covers campaigns, verification, domain health, and deliverability pacing. You pay AWS directly for sending.",
+      "LeadSnipper costs are a flat plan fee (Starter ₹999/$19, Growth ₹2,499/$49, or Scale ₹5,999/$119 per month), matched to your monthly volume. LeadSnipper sends through your connected mailboxes, so no per-email sending fee is added. Mailbox costs (Google Workspace, Microsoft 365 and so on) are excluded for every tool. Reoon verification credits are billed by Reoon.",
   },
   {
-    question: "What AWS SES pricing is used in this calculator?",
+    question: "What does the 'AWS SES only' column show?",
     answer:
-      "We use the standard AWS SES rate of $0.10 per 1,000 emails ($0.0001 per email). This is the publicly listed price for sending from outside EC2. If you send from EC2, the first 62,000 emails per month are free — making LeadSnipper even cheaper.",
+      "It shows raw Amazon SES sending at the à la carte rate of $0.10 per 1,000 emails, with no campaign software, for reference. New SES accounts default to the Essentials plan at $0.16 per 1,000 since July 2026. Connecting your own SES account to LeadSnipper is not self-serve; we can set up a custom connection on request.",
   },
   {
     question: "Are competitor prices up to date?",
@@ -68,7 +68,7 @@ const calculatorFaqs = [
   {
     question: "What does 'number of sending domains' affect?",
     answer:
-      "LeadSnipper plans are volume-based, not per-domain. You can connect unlimited domains on Growth and Scale plans. The input here helps illustrate how per-seat and per-inbox pricing on other tools (like Mailshake and Instantly) can balloon costs when you add domains.",
+      "LeadSnipper plans are volume-based, not per-domain. Starter includes 3 custom domains, Growth 10 and Scale unlimited. The input here helps illustrate how per-seat and per-inbox pricing on other tools (like Mailshake and Instantly) can balloon costs when you add domains.",
   },
   {
     question: "Can I share my calculator results?",
@@ -279,12 +279,12 @@ export default function SavingsCalculatorPage() {
                 Cold Email Cost Calculator
               </span>
               <span className="block font-display italic text-[#0058be] text-2xl md:text-display-lg mt-2">
-                AWS SES vs Smartlead vs Instantly vs LeadSnipper (2026)
+                Smartlead vs Instantly vs LeadSnipper (2026)
               </span>
             </h1>
             <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto">
               Enter your monthly email volume, pick your current tool, and see
-              exactly how much you save with LeadSnipper + AWS SES — in seconds.
+              exactly how much you save with LeadSnipper — in seconds.
             </p>
           </motion.div>
         </div>
@@ -467,15 +467,15 @@ export default function SavingsCalculatorPage() {
                       </tr>
                       <tr className="border-b border-[#c2c6d6]/10 bg-[#f2f3ff]/30">
                         <td className="px-5 py-3 font-heading font-semibold text-[#131b2e] text-[13px]">
-                          Sending cost (SES)
+                          Sending cost
                         </td>
                         <td className="px-5 py-3 text-center text-[13px] text-[#727785]">
                           {selectedTool === "ses-direct"
                             ? fmtExact(result.comp.monthlyCostUsd)
-                            : "Included"}
+                            : "Your mailboxes"}
                         </td>
                         <td className="px-5 py-3 text-center text-[13px] font-heading font-semibold text-[#0058be]">
-                          {fmtExact(result.ls.sesUsd)}/mo
+                          {result.ls.sesUsd > 0 ? `${fmtExact(result.ls.sesUsd)}/mo` : "Your mailboxes"}
                         </td>
                       </tr>
                       <tr className="border-b border-[#c2c6d6]/10">
@@ -652,8 +652,8 @@ export default function SavingsCalculatorPage() {
             </h2>
             <p className="text-body-md text-[#727785] mb-8 max-w-2xl">
               Monthly cost comparison across all major cold email platforms.
-              LeadSnipper combines a flat platform fee with AWS SES pay-per-send
-              — so costs grow linearly, not in pricing-tier jumps.
+              LeadSnipper charges a flat plan fee by volume and sends through your
+              connected mailboxes. Raw AWS SES is shown for reference.
             </p>
           </motion.div>
 
@@ -742,7 +742,7 @@ export default function SavingsCalculatorPage() {
             Prices are published monthly rates as of July 2026. Instantly,
             Smartlead, Lemlist, Mailshake, and Apollo tiers are matched to the
             cheapest plan that covers the volume. AWS SES is $0.10/1,000 emails.
-            LeadSnipper total = platform fee + SES usage.
+            LeadSnipper total = plan fee; mailbox costs excluded for every tool.
           </p>
         </div>
       </section>

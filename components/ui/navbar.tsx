@@ -67,8 +67,8 @@ const coldEmailItems = [
     icon: <ShieldCheck className="w-4.5 h-4.5" />,
   },
   {
-    label: "BYO AWS SES",
-    desc: "Own your cold email infrastructure",
+    label: "Cold Email Infrastructure",
+    desc: "Domains, mailboxes & managed SES",
     href: "/cold-email-infrastructure",
     icon: <Building2 className="w-4.5 h-4.5" />,
   },

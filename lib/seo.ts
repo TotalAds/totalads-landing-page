@@ -154,25 +154,23 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   savingsCalculator: {
-    title:
-      "Cold Email Cost Calculator: SES vs Instantly vs Smartlead (2026)",
+    title: "Cold Email Cost Calculator (2026)",
     description:
-      "Compare cold email costs side-by-side: AWS SES, Instantly, Smartlead, Lemlist, Mailshake, Apollo vs LeadSnipper. Enter your monthly volume and see exactly how much you save per year.",
+      "Compare cold email costs side-by-side: Instantly, Smartlead, Lemlist, Mailshake, Apollo vs LeadSnipper, with raw AWS SES for reference. Enter your monthly volume and see exactly how much you save per year.",
     keywords:
       "cold email cost calculator, cold email pricing comparison, Instantly pricing calculator, Smartlead cost comparison, Lemlist pricing, Mailshake pricing, Apollo pricing, LeadSnipper savings calculator, AWS SES pricing calculator, outbound email cost comparison 2026, cold email tool pricing, email outreach cost",
     canonical: "https://leadsnipper.com/savings-calculator",
     openGraph: {
       title:
-        "Cold Email Cost Calculator: AWS SES vs Smartlead vs Instantly vs LeadSnipper (2026)",
+        "Cold Email Cost Calculator: Smartlead vs Instantly vs LeadSnipper (2026)",
       description:
-        "Enter your monthly email volume, pick your current tool, and see your annual savings with LeadSnipper + AWS SES — side by side.",
+        "Enter your monthly email volume, pick your current tool, and see your annual savings with LeadSnipper — side by side.",
       url: "https://leadsnipper.com/savings-calculator",
     },
   },
 
   coldEmailSendingLimitCalculator: {
-    title:
-      "Cold Email Sending Limit Calculator – How Many Emails Per Day?",
+    title: "Cold Email Sending Limit Calculator",
     description:
       "Find how many cold emails you can safely send each day. Enter your domain age and warmup status to get a simple week-by-week plan.",
     keywords:
@@ -223,7 +221,7 @@ export const pageConfigs: Record<string, PageConfig> = {
     description:
       "Learn cold email best practices, compare tools like Lemlist, Smartlead, Mailshake and Apollo alternatives, and master email deliverability. Practical guides from the LeadSnipper team.",
     keywords:
-      "cold email blog, lemlist alternatives, smartlead alternatives, mailshake alternatives, apollo alternative cold email, amazon ses pricing 2026, email deliverability tips, cold outreach guide, email warmup guide, domain reputation blog, cold email best practices, outbound email strategy, BYO SES guide, email verification tips",
+      "cold email blog, lemlist alternatives, smartlead alternatives, mailshake alternatives, apollo alternative cold email, amazon ses pricing 2026, email deliverability tips, cold outreach guide, email warmup guide, domain reputation blog, cold email best practices, outbound email strategy, own vs shared sending infrastructure guide, email verification tips",
     canonical: "https://leadsnipper.com/blog",
     openGraph: {
       title: "LeadSnipper Blog — Cold Email Guides, Tool Comparisons & Deliverability",
@@ -297,7 +295,7 @@ export const pageConfigs: Record<string, PageConfig> = {
   pricing: {
     title: "Pricing — Three Paid Plans, Dual INR/USD",
     description:
-      "LeadSnipper pricing for deliverability-first cold email teams. Starter at ₹999/mo ($19), Growth at ₹2,499/mo ($49), Scale at ₹5,999/mo ($119). Built on AWS SES with mailbox-aware limits. Start a 14-day trial.",
+      "LeadSnipper pricing: Starter ₹999/mo ($19), Growth ₹2,499/mo ($49), Scale ₹5,999/mo ($119). No free plan; 14-day trial with 1,000 emails, no card. AppSumo lifetime deal available.",
     keywords:
       "LeadSnipper pricing, cold email pricing, email outreach cost, AWS SES pricing plan, cold email platform price, mailbox limits, dual currency pricing",
     canonical: "https://leadsnipper.com/pricing",
@@ -327,16 +325,16 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   leadsnipper: {
-    title: "Cold Email Infrastructure Built on AWS SES",
+    title: "Email-Only Cold Email Software for Agencies",
     description:
-      "Send 10,000+ cold emails without killing your domain reputation. Built on AWS SES with domain health, verification, pacing, and campaigns in one platform. Start a 14-day trial.",
+      "Send 10,000+ cold emails without killing your domain reputation. Connect your mailboxes, keep each client in its own workspace, verify leads with your Reoon key, set mailbox caps and auto-pause on bounces. 14-day trial.",
     keywords:
-      "LeadSnipper product, cold email platform, AWS SES email, BYO SES, domain health, email verification, cold email campaigns, deliverability pacing",
+      "LeadSnipper product, cold email platform, client workspaces, mailbox rotation, domain health, email verification, cold email campaigns, deliverability pacing",
     canonical: "https://leadsnipper.com/products/leadsnipper",
     openGraph: {
-      title: "LeadSnipper — Cold Email on Infrastructure You Own",
+      title: "LeadSnipper — Cold Email Software for Agencies",
       description:
-        "AWS SES cold email with domain health monitoring, Reoon verification before send, deliverability pacing, and campaign analytics.",
+        "Email-only cold email with client workspaces, Reoon verification before send, mailbox caps, pacing, auto-pause and campaign analytics.",
       url: "https://leadsnipper.com/products/leadsnipper",
     },
   },
@@ -357,22 +355,22 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   coldEmailSoftware: {
-    title: "Cold Email Software That Sends 10,000+ Emails Without Hitting Spam",
+    title: "Cold Email Software for Agencies",
     description:
-      "LeadSnipper is cold email software built on AWS SES. Automate outreach, verify leads, warm up domains, and track deliverability — all in one platform. Start a 14-day trial.",
+      "LeadSnipper is cold email software for agencies. Connect your mailboxes, verify leads with your own Reoon key, set per-mailbox limits, and auto-pause on bounce or complaint spikes. Start a 14-day trial.",
     keywords:
       "cold email software, cold email automation software, best cold email software 2026, cold email outreach software, bulk cold email software, cold email platform, cold email sender, cold email tool",
     canonical: "https://leadsnipper.com/cold-email-software",
     openGraph: {
       title: "Cold Email Software — Send at Scale Without Hitting Spam",
       description:
-        "Automate cold email outreach with BYO AWS SES, Reoon verification before send, deliverability pacing, and domain health monitoring.",
+        "Automate email-only cold outreach with client workspaces, Reoon verification before send, mailbox caps, pacing and bounce/complaint auto-pause.",
       url: "https://leadsnipper.com/cold-email-software",
     },
   },
 
   emailWarmup: {
-    title: "Domain Reputation & Pacing — Without Artificial Warmup Pools",
+    title: "Domain Reputation & Pacing for Cold Email",
     description:
       "LeadSnipper protects inbox placement with DNS authentication, Reoon verification, daily caps, paced sending, and auto-pause — not shared warmup networks. Start a 14-day trial.",
     keywords:
@@ -402,16 +400,16 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   coldEmailInfrastructure: {
-    title: "Cold Email Infrastructure Built on AWS SES You Control",
+    title: "Cold Email Infrastructure & Managed SES",
     description:
-      "Own your cold email infrastructure with BYO AWS SES. No shared pools, no reputation risk from other senders. LeadSnipper gives you full sending control plus verification and domain health. Start a 14-day trial.",
+      "Set up cold email infrastructure you control: your own domains and mailboxes, Google Workspace setup, and a Managed AWS SES service or custom SES connection on request. Verification, caps and auto-pause built in. 14-day trial.",
     keywords:
-      "cold email infrastructure, BYO SES cold email, AWS SES cold email, cold email sending infrastructure, dedicated email infrastructure, cold email platform infrastructure",
+      "cold email infrastructure, managed AWS SES cold email, AWS SES cold email, cold email sending infrastructure, dedicated email infrastructure, cold email platform infrastructure",
     canonical: "https://leadsnipper.com/cold-email-infrastructure",
     openGraph: {
-      title: "Cold Email Infrastructure — BYO AWS SES Control",
+      title: "Cold Email Infrastructure — Domains, Mailboxes and Managed SES",
       description:
-        "Build cold email on infrastructure you own. BYO AWS SES with verification, pacing, and domain health built in.",
+        "Your domains and mailboxes, with Managed AWS SES or a custom SES connection on request. Verification, pacing and domain health built in.",
       url: "https://leadsnipper.com/cold-email-infrastructure",
     },
   },
@@ -419,29 +417,29 @@ export const pageConfigs: Record<string, PageConfig> = {
   aiColdEmailGenerator: {
     title: "AI Cold Email Software That Writes & Sends at Scale",
     description:
-      "Generate personalized cold email drafts with AI, A/B test subject lines, and send through AWS SES infrastructure with Reoon verification before send and deliverability pacing. Start a 14-day trial.",
+      "Generate personalized cold email drafts with AI, A/B test subject lines, and send through your connected mailboxes with Reoon verification before send and deliverability pacing. Start a 14-day trial.",
     keywords:
       "AI cold email software, AI cold email generator, AI email writer cold outreach, AI cold email tool, automated cold email AI, AI email copywriting cold outreach",
     canonical: "https://leadsnipper.com/ai-cold-email-generator",
     openGraph: {
       title: "AI Cold Email Software — Write & Send at Scale",
       description:
-        "AI-powered cold email generation with deliverability-first sending on AWS SES.",
+        "AI-powered cold email generation with deliverability-first sending through your connected mailboxes.",
       url: "https://leadsnipper.com/ai-cold-email-generator",
     },
   },
 
   apolloAlternative: {
-    title: "Best Apollo Alternative for Cold Email in 2026",
+    title: "Apollo vs LeadSnipper for Cold Email (2026)",
     description:
-      "Looking for an Apollo alternative focused on cold email deliverability? LeadSnipper offers BYO AWS SES, Reoon verification before send, domain health, and campaign analytics. Start a 14-day trial.",
+      "Apollo vs LeadSnipper for cold email: Apollo is data-first; LeadSnipper is email-only sending with client workspaces, Reoon verification before send, mailbox caps and auto-pause. 14-day trial.",
     keywords:
       "Apollo alternative, Apollo.io alternative, Apollo competitor cold email, LeadSnipper vs Apollo, cold email software alternative, Apollo pricing alternative",
     canonical: "https://leadsnipper.com/vs/apollo",
     openGraph: {
-      title: "Apollo Alternative — Cold Email with Infrastructure You Own",
+      title: "Apollo vs LeadSnipper for Cold Email",
       description:
-        "Compare LeadSnipper vs Apollo for cold email deliverability, verification, and AWS SES control.",
+        "Compare LeadSnipper vs Apollo for cold email: lead data, verification, mailbox caps, client workspaces and pricing.",
       url: "https://leadsnipper.com/vs/apollo",
     },
   },
@@ -462,32 +460,65 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   mailshakeAlternative: {
-    title: "Mailshake Alternative 2026: Scale Cold Email Without Per-Seat Pricing",
+    title: "Mailshake vs LeadSnipper for Cold Email (2026)",
     description:
-      "Direct feature comparison: LeadSnipper vs Mailshake side-by-side. Compare pricing (no per-seat fees), BYO AWS SES, and verification before send in one table.",
+      "Mailshake vs LeadSnipper side by side: per-user vs per-plan pricing, channels (LeadSnipper is email-only), client workspaces, verification and safeguards.",
     keywords:
       "Mailshake alternative, Mailshake competitor, LeadSnipper vs Mailshake, cold email software alternative, Mailshake pricing alternative, bulk cold email tool",
     canonical: "https://leadsnipper.com/vs/mailshake",
     openGraph: {
       title: "Mailshake Alternative — Scale Cold Email Safely",
       description:
-        "LeadSnipper vs Mailshake: sending infrastructure, verification, and deliverability compared.",
+        "LeadSnipper vs Mailshake: pricing, channels, client workspaces, verification and deliverability compared.",
       url: "https://leadsnipper.com/vs/mailshake",
     },
   },
 };
+
+// Monthly plan offer used in SoftwareApplication JSON-LD.
+function planOffer(name: string, price: string, priceCurrency: "USD" | "INR", description: string) {
+  return {
+    "@type": "Offer",
+    name,
+    price,
+    priceCurrency,
+    url: "https://leadsnipper.com/pricing",
+    availability: "https://schema.org/InStock",
+    description,
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price,
+      priceCurrency,
+      unitCode: "MON",
+      referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
+    },
+  };
+}
+
+/** Stable entity @id — reference this from every page-level node (publisher/author/brand). */
+export const ORGANIZATION_ID = "https://leadsnipper.com/#organization";
+export const ORGANIZATION_REF = { "@id": ORGANIZATION_ID } as const;
 
 // Schema.org structured data
 export const structuredData = {
   organization: {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": ORGANIZATION_ID,
     name: "LeadSnipper",
     url: "https://leadsnipper.com",
-    logo: "https://leadsnipper.com/logo.png",
+    logo: {
+      "@type": "ImageObject",
+      "@id": "https://leadsnipper.com/#logo",
+      url: "https://leadsnipper.com/logo.png",
+    },
+    image: "https://leadsnipper.com/og-image.jpg",
     description:
       "Cold email software for B2B agencies. Connect sending accounts, verify leads, and monitor bounce and complaint signals from one workspace.",
     foundingDate: "2024",
+    // Authoritative entity profiles. Add the Wikidata QID URL and Crunchbase
+    // profile here when they exist — do not invent them. A Wikidata sameAs is
+    // the strongest cross-language entity anchor for LLMs.
     sameAs: [
       "https://www.linkedin.com/company/leadsnipper",
       "https://x.com/leadsnipper_",
@@ -507,10 +538,12 @@ export const structuredData = {
   website: {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": "https://leadsnipper.com/#website",
     name: "LeadSnipper",
     url: "https://leadsnipper.com",
+    publisher: ORGANIZATION_REF,
     description:
-      "Cold email outreach platform built on AWS SES with Reoon email verification before send, domain health monitoring, and deliverability pacing.",
+      "Email-only cold email platform for agencies with client workspaces, Reoon email verification before send, mailbox caps, pacing and bounce/complaint auto-pause.",
     potentialAction: {
       "@type": "SearchAction",
       target: {
@@ -537,13 +570,13 @@ export const structuredData = {
     softwareVersion: "1.0",
     datePublished: "2024-01-01",
     featureList: [
-      "Bring Your Own AWS SES sending infrastructure",
-      "Managed SES sending option",
-      "Reoon email verification",
-      "Domain health monitoring",
-      "Deliverability pacing and auto-pause",
-      "Cold email campaign builder",
-      "Sender rotation and daily pacing",
+      "Google Workspace, Microsoft 365, Zoho and SMTP/IMAP mailbox connections",
+      "Workspace management with a separate workspace per client",
+      "Managed AWS SES add-on service; custom SES connection on request",
+      "Reoon email verification before send (bring your own Reoon API key)",
+      "Mailbox-level daily limits, sending delays and sender rotation",
+      "Bounce and complaint monitoring with automatic campaign pause",
+      "Multi-step sequences with spintax",
       "Campaign analytics and reporting",
     ],
     audience: {
@@ -555,50 +588,38 @@ export const structuredData = {
       name: "LeadSnipper",
       url: "https://leadsnipper.com",
     },
-    author: {
-      "@type": "Organization",
-      name: "LeadSnipper",
-      url: "https://leadsnipper.com",
-    },
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: "999",
-      highPrice: "5999",
-      offerCount: "3",
-      offers: [
-        {
-          "@type": "Offer",
-          name: "Starter",
-          price: "999",
-          priceCurrency: "INR",
-          url: "https://app.leadsnipper.com/signup?product=leadsnipper",
-          availability: "https://schema.org/InStock",
-          description:
-            "Starter cold email plan with 10 sending mailboxes, 10,000 emails per month, custom domain sending, AI email writer, and use your Reoon account for verification.",
-        },
-        {
-          "@type": "Offer",
-          name: "Growth",
-          price: "2499",
-          priceCurrency: "INR",
-          url: "https://app.leadsnipper.com/signup?product=leadsnipper",
-          availability: "https://schema.org/InStock",
-          description:
-            "Growth plan for agencies: 50 sending mailboxes, 100,000 emails per month, unlimited custom domains, multi-sender volume allocation, and priority support.",
-        },
-        {
-          "@type": "Offer",
-          name: "Scale",
-          price: "5999",
-          priceCurrency: "INR",
-          url: "https://leadsnipper.com/contact",
-          availability: "https://schema.org/InStock",
-          description:
-            "Scale plan with unlimited sending mailboxes, 500,000 emails per month, PDF campaign export, developer REST API, custom webhooks, and Google Sheets sync.",
-        },
-      ],
-    },
+    author: ORGANIZATION_REF,
+    publisher: ORGANIZATION_REF,
+    // Monthly list prices from lib/currency.ts PLANS (INR billed in India, USD elsewhere).
+    // No aggregateRating: there is no verified review data in this repo.
+    offers: [
+      {
+        "@type": "AggregateOffer",
+        priceCurrency: "USD",
+        lowPrice: "19",
+        highPrice: "119",
+        offerCount: "3",
+        url: "https://leadsnipper.com/pricing",
+        offers: [
+          planOffer("Starter", "19", "USD", "10 sending mailboxes, 3 custom domains and 10,000 emails per month."),
+          planOffer("Growth", "49", "USD", "50 sending mailboxes, 10 custom domains and 100,000 emails per month."),
+          planOffer("Scale", "119", "USD", "Unlimited sending mailboxes, unlimited custom domains and 500,000 emails per month."),
+        ],
+      },
+      {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: "999",
+        highPrice: "5999",
+        offerCount: "3",
+        url: "https://leadsnipper.com/pricing",
+        offers: [
+          planOffer("Starter", "999", "INR", "10 sending mailboxes, 3 custom domains and 10,000 emails per month."),
+          planOffer("Growth", "2499", "INR", "50 sending mailboxes, 10 custom domains and 100,000 emails per month."),
+          planOffer("Scale", "5999", "INR", "Unlimited sending mailboxes, unlimited custom domains and 500,000 emails per month."),
+        ],
+      },
+    ],
   },
 
   product: {
@@ -608,25 +629,36 @@ export const structuredData = {
     name: "LeadSnipper",
     image: "https://leadsnipper.com/og-image.jpg",
     description:
-      "LeadSnipper helps agencies manage client cold email: sending accounts, lead verification, mailbox controls, and campaign monitoring.",
+      "LeadSnipper is email-only cold email software for B2B agencies and outbound teams, built around per-mailbox daily caps, Reoon verification before send, and automatic pause on bounce or complaint spikes. Plans start at $19 (₹999) a month with a 14-day trial.",
     brand: {
       "@type": "Brand",
       name: "LeadSnipper",
     },
+    manufacturer: ORGANIZATION_REF,
     category: "Cold Email Software",
-    url: "https://leadsnipper.com",
+    url: "https://leadsnipper.com/products/leadsnipper",
     audience: {
       "@type": "Audience",
       audienceType: "B2B founders, sales teams, growth teams, and outbound agencies",
     },
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: "999",
-      highPrice: "5999",
-      offerCount: "3",
-      url: "https://leadsnipper.com/#pricing",
-    },
+    offers: [
+      {
+        "@type": "AggregateOffer",
+        priceCurrency: "USD",
+        lowPrice: "19",
+        highPrice: "119",
+        offerCount: "3",
+        url: "https://leadsnipper.com/pricing",
+      },
+      {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: "999",
+        highPrice: "5999",
+        offerCount: "3",
+        url: "https://leadsnipper.com/pricing",
+      },
+    ],
   },
 
   faqPage: generateFaqPageSchema(),

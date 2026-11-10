@@ -141,12 +141,12 @@ export default function MicrosoftSndsColdEmailOutlookDeliverability2026() {
         Cold outreach already starts with low prior trust. Shared sending pools
         make that worse: one neighbor&apos;s bad list can stain the IP you
         happen to land on. That is why agencies that care about durable
-        deliverability move toward owned infrastructure — for example{" "}
+        deliverability move toward owned infrastructure — see{" "}
         <Link
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO AWS SES
+          own vs shared sending infrastructure
         </Link>{" "}
         — and then watch both Gmail and Microsoft signals instead of guessing
         from sequencer open rates alone.
@@ -330,8 +330,8 @@ export default function MicrosoftSndsColdEmailOutlookDeliverability2026() {
           enroll them in SNDS.
         </li>
         <li>
-          Move high-value client domains onto dedicated IPs or BYO SES so
-          reputation is isolatable.
+          Move high-value client domains onto dedicated IPs or their own
+          sending accounts so reputation is isolatable.
         </li>
         <li>
           Keep shared pools only for experiments — not for client domains you

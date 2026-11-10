@@ -53,12 +53,13 @@ export const blogPosts: BlogPost[] = [
     title:
       "Custom Tracking Domain for Cold Email: CNAME Setup & Deliverability (2026)",
     excerpt:
-      "Shared tracking domains can hitch your links to other senders' reputation. Here is how cold email teams set a branded CNAME, when open tracking hurts more than it helps, and how custom tracking fits AWS SES and BYO infrastructure.",
+      "Shared tracking domains can hitch your links to other senders' reputation. Here is how cold email teams set a branded CNAME, when open tracking hurts more than it helps, and how custom tracking fits Amazon SES and owned sending infrastructure.",
     description:
       "Custom tracking domain for cold email (2026): branded CNAME setup, shared vs custom trackers, open-tracking risks after Apple MPP, and deliverability tips for SES and agency stacks.",
     keywords:
       "custom tracking domain cold email, branded tracking domain cold email, CNAME tracking domain Instantly, custom tracking domain deliverability, open tracking pixel cold email, Apple Mail Privacy Protection open rates, SES click tracking custom domain, cold email link branding, shared tracking domain risks, custom tracking domain Cloudflare DNS only",
     date: "2026-09-11",
+    lastUpdated: "2026-11-01",
     readTime: "14 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -94,7 +95,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do I need a custom tracking domain on Amazon SES?",
         answer:
-          "SES open/click tracking uses SES-managed links unless you design around it. Many BYO SES cold stacks skip ESP-style open pixels entirely and use plain HTTPS links on a property you own. If your sequencer wraps links, give each sending domain its own branded tracker CNAME and keep Cloudflare proxy off (DNS only).",
+          "SES open/click tracking uses SES-managed links unless you design around it. Many SES-based cold stacks skip ESP-style open pixels entirely and use plain HTTPS links on a property you own. If your sequencer wraps links, give each sending domain its own branded tracker CNAME and keep Cloudflare proxy off (DNS only).",
       },
     ],
   },
@@ -107,8 +108,9 @@ export const blogPosts: BlogPost[] = [
     description:
       "Amazon SES bounce & complaint handling for cold email (2026): configuration sets, SNS events, suppression options, and what to do when rates spike.",
     keywords:
-      "Amazon SES bounce and complaint handling with configuration sets for cold email (2026), SES configuration sets cold email, SES bounce complaint notifications, PutConfigurationSetSuppressionOptions, SES SNS bounce complaint, AWS SES suppression list cold email, X-SES-CONFIGURATION-SET, SES reputation metrics bounce rate, SES event destinations cold email, BYO SES bounce handling",
+      "Amazon SES bounce and complaint handling with configuration sets for cold email (2026), SES configuration sets cold email, SES bounce complaint notifications, PutConfigurationSetSuppressionOptions, SES SNS bounce complaint, AWS SES suppression list cold email, X-SES-CONFIGURATION-SET, SES reputation metrics bounce rate, SES event destinations cold email, SES bounce handling for cold email",
     date: "2026-09-10",
+    lastUpdated: "2026-11-01",
     readTime: "14 min read",
     author: "LeadSnipper Team",
     category: "Infrastructure",
@@ -159,6 +161,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "list unsubscribe cold email, one-click unsubscribe cold email, RFC 8058 cold email, List-Unsubscribe header, List-Unsubscribe-Post, Gmail bulk sender unsubscribe, cold email unsubscribe header, one click opt out email, Gmail unsubscribe button cold email, Yahoo list unsubscribe 2026",
     date: "2026-09-09",
+    lastUpdated: "2026-11-01",
     readTime: "14 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -261,6 +264,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "Microsoft SNDS cold email, SNDS Outlook deliverability, Smart Network Data Services, JMRP feedback loop, Outlook.com cold email, Hotmail deliverability, Microsoft postmaster tools 2026, SNDS setup guide, cold email Outlook reputation, SNDS JMRP 2026",
     date: "2026-09-07",
+    lastUpdated: "2026-11-01",
     readTime: "13 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -297,7 +301,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can I use SNDS with AWS SES for cold email?",
         answer:
-          "Yes — but SNDS is IP-based. On shared SES IP pools you may not control or claim the IPs Microsoft sees. Dedicated IPs (or a provider that lets you claim them) make SNDS actionable. With BYO SES plus careful IP strategy, agencies can monitor reputation per sending path instead of flying blind on Outlook.",
+          "Yes — but SNDS is IP-based. On shared SES IP pools you may not control or claim the IPs Microsoft sees. Dedicated IPs (or a provider that lets you claim them) make SNDS actionable. With dedicated IPs on your own SES account, agencies can monitor reputation per sending path instead of flying blind on Outlook.",
       },
     ],
   },
@@ -412,6 +416,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "Yahoo Sender Hub cold email, Yahoo Complaint Feedback Loop, Yahoo CFL ARF, Yahoo Sender Hub Insights, Yahoo postmaster tools 2026, AOL spam complaint rate, cold email Yahoo deliverability, DKIM domain CFL enrollment, Yahoo spam rate 0.3%, email feedback loop cold outreach",
     date: "2026-09-14",
+    lastUpdated: "2026-11-01",
     readTime: "12 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -462,6 +467,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "Google Postmaster Tools cold email, Postmaster Tools setup guide, Gmail spam rate cold email, domain reputation Postmaster Tools, Google Postmaster Tools 2026, cold email deliverability Gmail, monitor domain reputation Gmail, Postmaster Tools spam rate 0.1%, Gmail sender guidelines cold email, email deliverability monitoring",
     date: "2026-09-04",
+    lastUpdated: "2026-11-01",
     readTime: "12 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -489,11 +495,11 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Indian agencies face unique challenges: INR pricing, forex fees, and multi-client deliverability. Here's a detailed comparison of Instantly vs LeadSnipper built specifically for agency owners in India.",
     description:
-      "Compare Instantly vs LeadSnipper for Indian agencies. Covers INR vs USD pricing, forex fees, BYO AWS SES, Reoon verification before send (bring your own key), and local support — from the perspective of running a lead generation agency in India.",
+      "Compare Instantly vs LeadSnipper for Indian agencies. Covers INR vs USD pricing, forex fees, client workspaces, Reoon verification before send (bring your own key), and local support — from the perspective of running a lead generation agency in India.",
     keywords:
       "Instantly vs LeadSnipper India, cold email tool for Indian agencies, Instantly alternative India, LeadSnipper vs Instantly pricing, cold email software India, best cold email tool for agencies India, INR pricing cold email, AWS SES India, lead generation agency India, cold email deliverability India",
     date: "2026-05-21",
-    lastUpdated: "2026-10-31",
+    lastUpdated: "2026-11-01",
     readTime: "12 min read",
     author: "LeadSnipper Team",
     category: "Comparison",
@@ -521,6 +527,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "cold emails landing in spam, fix cold email deliverability, why emails go to spam, cold email spam folder, improve email deliverability, email domain reputation fix, SPF DKIM DMARC setup, reduce email bounce rate, email verification importance, cold email sending best practices, spam filter triggers, inbox placement fix",
     date: "2026-05-18",
+    lastUpdated: "2026-11-01",
     readTime: "11 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -548,6 +555,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "outbound stack 20 meetings per month, cold email stack, B2B outbound system, cold email infrastructure, outbound meeting booking, cold email tools stack, Apollo LinkedIn Sales Navigator, AWS SES cold email, email sequence templates, cold email analytics, outbound sales process, lead generation stack, cold email best practices 2026",
     date: "2026-05-15",
+    lastUpdated: "2026-11-01",
     readTime: "14 min read",
     author: "LeadSnipper Team",
     category: "Strategy",
@@ -602,7 +610,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "cold email at scale, email blacklist prevention, domain reputation management, email deliverability guide, cold email best practices, avoid email blacklist, bulk email sending tips, sender reputation, DKIM SPF setup, cold email warmup, email bounce rate, cold outreach strategy 2026",
     date: "2026-04-08",
-    lastUpdated: "2026-07-28",
+    lastUpdated: "2026-11-01",
     readTime: "12 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -620,17 +628,36 @@ export const blogPosts: BlogPost[] = [
       "domain-reputation-management-protect-sender-score",
       "email-list-cleaning-why-verification-prevents-bounce-disasters",
     ],
+    faqs: [
+      {
+        question: "How do I scale cold email without getting blacklisted?",
+        answer: "Authenticate each sending domain with SPF, DKIM and DMARC, verify lists before sending, keep each inbox to a modest daily limit, and grow by adding inboxes and domains rather than sending more from one. Watch bounce and complaint rates daily and pause campaigns that cross your thresholds.",
+      },
+      {
+        question: "What bounce and spam complaint rates are safe for cold email?",
+        answer: "Most guidance says keep bounces under 2% and spam complaints under 0.1%. Google's sender guidelines ask senders to keep the spam rate in Postmaster Tools below 0.1% and never reach 0.3%, and Amazon SES reviews accounts at a 5% bounce or 0.1% complaint rate.",
+      },
+      {
+        question: "How many inboxes and domains do I need to send 1,000 cold emails a day?",
+        answer: "At 30 to 50 emails per inbox per day, 1,000 emails a day needs roughly 20 to 34 inboxes. With 2 to 3 inboxes per domain, that is about 7 to 17 sending domains. Use LeadSnipper's free sending limit calculator to plan by domain age.",
+      },
+      {
+        question: "Does LeadSnipper include email warm-up?",
+        answer: "No. LeadSnipper does not include warm-up. It protects sender reputation with mailbox-level daily limits, pacing, Reoon verification before send (with your own Reoon key), and an automatic campaign pause when bounce or complaint thresholds are reached.",
+      },
+    ],
   },
   {
     slug: "byo-aws-ses-vs-shared-email-infrastructure-cold-outreach",
     title:
-      "BYO AWS SES vs Shared Email Infrastructure: Why It Matters for Cold Outreach",
+      "Own vs Shared Email Sending Infrastructure for Cold Outreach (2026)",
+    seoTitle: "Own vs Shared Sending Infrastructure for Cold Email (2026)",
     excerpt:
-      "When your cold email tool owns your sending infrastructure, their problems become your problems. Here's why BYO AWS SES wins — plus Try BYO SES (free) vs BYO SES Pro (₹999), your responsibility in SES, and how we protect the platform without capping your AWS sends.",
+      "What shared sending infrastructure means, what parts of your setup you can own (domains, mailboxes, an SES account, dedicated IPs), what dedicated IPs cost on Amazon SES, and which setup suits a cold email team.",
     description:
-      "Compare BYO AWS SES vs shared email infrastructure for cold outreach. Covers Try BYO SES vs BYO SES Pro pricing, unlimited domains on your SES, disclaimers, and why full control beats shared pools — with safeguards for legitimate teams.",
+      "Shared vs owned email sending infrastructure for cold outreach: shared vs dedicated IPs, Amazon SES dedicated IP pricing ($24.95/IP/month), SES rules for cold email, and how to choose a setup.",
     keywords:
-      "BYO AWS SES, shared email infrastructure, Amazon SES cold email, email sending infrastructure, own sending reputation, AWS SES vs shared IP, cold email infrastructure, Instantly alternative, Smartlead alternative, email deliverability control, cold email cost comparison, dedicated IP cold email",
+      "shared vs dedicated IP cold email, email sending infrastructure, own sending reputation, Amazon SES dedicated IP cost, cold email infrastructure, managed AWS SES, shared IP pool reputation",
     date: "2026-04-04",
     readTime: "12 min read",
     author: "LeadSnipper Team",
@@ -639,7 +666,7 @@ export const blogPosts: BlogPost[] = [
     clusterRole: "spoke",
     heroImage: {
       src: "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?w=1200&q=80",
-      alt: "Cloud datacenter showing infrastructure for BYO AWS SES cold email",
+      alt: "Cloud datacenter representing shared and dedicated email sending infrastructure for cold email",
       credit: "Unsplash",
     },
     relatedSlugs: [
@@ -647,6 +674,29 @@ export const blogPosts: BlogPost[] = [
       "how-to-set-up-aws-ses-for-cold-email-step-by-step",
       "aws-ses-bounce-complaint-configuration-sets-cold-email-2026",
       "domain-reputation-management-protect-sender-score",
+    ],
+    lastUpdated: "2026-11-01",
+    faqs: [
+      {
+        question: "What is shared email sending infrastructure?",
+        answer: "It means your email leaves from IP addresses that other senders also use, so the IP reputation reflects all of them. Amazon SES, for example, sends from AWS-managed shared IP pools unless you pay for dedicated IPs. Your domain reputation is still your own.",
+      },
+      {
+        question: "Are dedicated IPs better for cold email?",
+        answer: "Only with enough steady volume. A dedicated IP's reputation is yours alone, but it needs consistent sending and an IP warm-up period. On Amazon SES a standard dedicated IP costs $24.95 a month. For most cold outreach, separate domains, verified lists and low daily caps per mailbox matter more.",
+      },
+      {
+        question: "Can I connect my own Amazon SES account to LeadSnipper?",
+        answer: "Not self-serve. LeadSnipper sends through your connected Google Workspace, Microsoft 365, Zoho or SMTP mailboxes. If you need SES, we can set up a custom connection on request, or you can add the Managed AWS SES service for ₹4,999 a month on any paid plan.",
+      },
+      {
+        question: "Can you use Amazon SES for cold email?",
+        answer: "Check AWS's rules first. The AWS Acceptable Use Policy restricts unsolicited mass email, and the SES production-access request asks you to confirm you only email people who asked for it. AWS may review an account at a 5% bounce rate or 0.1% complaint rate.",
+      },
+      {
+        question: "How should an agency separate clients' sending?",
+        answer: "Give each client its own sending domains and mailboxes and verify every list before launch. In LeadSnipper, workspace management keeps each client in a separate workspace, with mailbox caps and automatic pause on bounce or complaint spikes. LeadSnipper does not offer white-label.",
+      },
     ],
   },
   {
@@ -660,6 +710,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "email warmup guide, email verification, domain health monitoring, cold email deliverability, Reoon email verification, email list cleaning, sender reputation building, DKIM SPF DMARC setup, inbox placement, email bounce prevention, warmup schedule, domain health dashboard, cold email DNS setup, email deliverability stack",
     date: "2026-03-28",
+    lastUpdated: "2026-11-01",
     readTime: "15 min read",
     author: "LeadSnipper Team",
     category: "Guide",
@@ -681,13 +732,13 @@ export const blogPosts: BlogPost[] = [
     title:
       "9 Best Cold Email Tools in 2026, Compared (Pricing & Deliverability)",
     excerpt:
-      "Choosing the right cold email tool in 2026 means understanding what you're actually paying for — infrastructure ownership, deliverability controls, and verification. Here's an honest comparison of the top platforms.",
+      "LeadSnipper, Instantly, Smartlead, lemlist, Apollo, Mailshake, Woodpecker, Reply.io and Saleshandy compared on price, channels, warm-up, client workspaces and white-label, with prices checked on each vendor's site.",
     description:
-      "Side-by-side comparison of the 9 best cold email tools in 2026. Covers pricing, deliverability features, email warmup, BYO infrastructure, and verification — so you pick the right platform for your volume.",
+      "The 9 best cold email tools in 2026 compared: LeadSnipper, Instantly, Smartlead, lemlist, Apollo, Mailshake, Woodpecker, Reply.io and Saleshandy. Pricing checked 1 Nov 2026, plus channels, warm-up and client workspaces.",
     keywords:
-      "best cold email software 2026, cold email tool comparison, Instantly vs Smartlead, Instantly alternative, Smartlead alternative, cold email platform review, email outreach tool, cold email pricing comparison, best bulk email sender, cold email deliverability tools, email campaign software, sales email automation",
+      "best cold email software 2026, best cold email tools, cold email tool comparison, Instantly vs Smartlead, lemlist vs Reply.io, Saleshandy pricing, Woodpecker pricing, Mailshake pricing, Apollo cold email, cold email software for agencies, cold email pricing comparison",
     date: "2026-04-10",
-    lastUpdated: "2026-10-31",
+    lastUpdated: "2026-11-01",
     readTime: "14 min read",
     author: "LeadSnipper Team",
     category: "Comparison",
@@ -705,20 +756,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       {
+        question: "What is the best cold email software in 2026?",
+        answer: "It depends on what you need. Instantly is the simplest start, Smartlead and Saleshandy suit agencies with many clients, lemlist and Reply.io suit multichannel teams, Apollo suits teams that want a contact database, and LeadSnipper suits email-only teams that want client workspaces and safeguards from $19 (₹999) a month.",
+      },
+      {
         question: "What is the cheapest cold email tool in 2026?",
-        answer: "LeadSnipper with BYO AWS SES is the cheapest for volume senders — AWS charges $0.10 per 1,000 emails, so 100K emails = $10 to AWS plus LeadSnipper's platform fee. Instantly Growth is $47/month billed monthly ($37.60 billed yearly) with a 5,000-email cap. For low volume (<10K/month), an entry plan on any tool may be cheaper; compare your real volume.",
+        answer: "Of the nine tools compared, LeadSnipper has the lowest published paid entry price at $19 (₹999) a month for 10 mailboxes and 10,000 emails, with no free plan. Mailshake Starter is $29 per user, Saleshandy Starter $34 billed yearly, Smartlead Base $39 and Instantly Growth $47. Apollo has a free plan with limited credits. Compare at your real volume.",
       },
       {
-        question: "Which cold email software has the best deliverability?",
-        answer: "Deliverability depends more on your setup (DNS, warmup, verification, list quality) than the tool. That said, tools that let you BYO AWS SES (LeadSnipper) or dedicated infrastructure give you more control. Managed platforms like Instantly and Smartlead are easier to start with; BYO SES trades a little setup for direct control of the sending account.",
+        question: "Which cold email tools include warm-up?",
+        answer: "Instantly, Smartlead, lemlist, Mailshake, Reply.io and Saleshandy include warm-up on their plans, and Woodpecker includes three warm-ups. LeadSnipper does not include warm-up; it relies on per-mailbox daily caps, pacing, verification before send and automatic pause on bounce or complaint spikes.",
       },
       {
-        question: "What's the difference between BYO SES and shared infrastructure?",
-        answer: "BYO SES means you bring your own Amazon SES account — you own your sending reputation, IP pools, and domain setup. Shared infrastructure means the sending provider owns the servers and IP reputation is pooled across customers. BYO SES costs more to set up but gives full control; managed or shared sending is easier but gives you less visibility.",
+        question: "Which cold email tools offer white-label for agencies?",
+        answer: "Smartlead sells white-label client workspaces at $29 each from Pro, Woodpecker has a White Label add-on per active client, and Saleshandy lists white-label under Enterprise. LeadSnipper does not offer white-label; it offers workspace management with a separate workspace per client.",
+      },
+      {
+        question: "Which cold email tools support LinkedIn steps?",
+        answer: "lemlist Multichannel, Reply.io and Saleshandy run LinkedIn steps in sequences, and Woodpecker sells LinkedIn outreach separately. LeadSnipper is email only, with no LinkedIn steps.",
       },
       {
         question: "Do I need email verification built into my cold email tool?",
-        answer: "Yes. Sending to unverified lists = high bounce rates = ruined sender reputation. Verification inside the sending workflow (LeadSnipper runs Reoon before send with your own Reoon key) saves an export and re-import step compared with a separate tool (ZeroBounce, NeverBounce). Most tools charge for verification credits either way.",
+        answer: "You need verification before every send, whether built in or separate. Mailshake and Woodpecker include verification, Smartlead sells it as an add-on, and LeadSnipper runs Reoon before send using your own Reoon key, so Reoon bills its credits separately.",
       },
     ],
   },
@@ -733,7 +792,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "domain reputation management, sender score, email sender reputation, protect domain reputation, email reputation monitoring, sender reputation cold email, bounce rate management, complaint rate threshold, domain blacklist recovery, Google Postmaster Tools, email reputation score, cold email domain health",
     date: "2026-03-22",
-    lastUpdated: "2026-07-28",
+    lastUpdated: "2026-11-01",
     readTime: "11 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -759,10 +818,11 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Newsletter platforms like Mailchimp are built for opt-in subscribers, not cold outreach. Using them for cold email will get your account banned and your domain flagged. Here's what actually works for outbound.",
     description:
-      "Understand why newsletter tools like Mailchimp, Mailerlite, and ConvertKit fail for cold email outreach. Learn the differences between opt-in email marketing and cold outbound, and why purpose-built cold email platforms with BYO SES deliver better results.",
+      "Understand why newsletter tools like Mailchimp, Mailerlite, and ConvertKit fail for cold email outreach. Learn the differences between opt-in email marketing and cold outbound, and why purpose-built cold email platforms deliver better results.",
     keywords:
       "cold email vs newsletter, Mailchimp cold email, can I send cold email with Mailchimp, cold email vs email marketing, newsletter tool for cold outreach, Mailerlite cold email, cold email platform vs ESP, outbound email tool, cold email compliance, best tool for cold outreach, dedicated cold email software",
     date: "2026-03-15",
+    lastUpdated: "2026-11-01",
     readTime: "9 min read",
     author: "LeadSnipper Team",
     category: "Strategy",
@@ -790,6 +850,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "AWS SES setup guide, Amazon SES cold email, set up SES for cold outreach, AWS SES tutorial 2026, SES domain verification, SES DKIM setup, SES sandbox exit, AWS SES sending limits, SES dedicated IP, connect AWS SES to cold email tool, SES cold email configuration, Amazon email service setup",
     date: "2026-03-08",
+    lastUpdated: "2026-11-01",
     readTime: "13 min read",
     author: "LeadSnipper Team",
     category: "Tutorial",
@@ -806,6 +867,28 @@ export const blogPosts: BlogPost[] = [
       "aws-ses-bounce-complaint-configuration-sets-cold-email-2026",
       "cold-email-vs-newsletter-tools-why-mailchimp-wont-work",
     ],
+    faqs: [
+      {
+        question: "How long does it take to set up Amazon SES for cold email?",
+        answer: "The setup work (account, domain verification, DNS records, credentials, bounce and complaint notifications) takes about 30 to 60 minutes. AWS then gives an initial response to the production access request within 96 hours, and longer if it needs more information.",
+      },
+      {
+        question: "What are the Amazon SES sandbox limits?",
+        answer: "In the sandbox you can send only to verified email addresses and domains (or the SES mailbox simulator), up to 200 messages per 24 hours and 1 message per second. You need production access before sending to anyone else.",
+      },
+      {
+        question: "Which DNS records does Amazon SES need?",
+        answer: "SES gives you DKIM records (Easy DKIM uses three CNAME records) to verify the domain. Add an SPF record that authorizes your sending path and a DMARC record at _dmarc.yourdomain.com, usually starting with p=none while you monitor reports.",
+      },
+      {
+        question: "What bounce and complaint rates trigger an SES account review?",
+        answer: "AWS places an account under review at a 5% bounce rate or a 0.1% complaint rate, and may pause sending at 10% bounces or 0.5% complaints. Set up bounce and complaint notifications and suppression before your first campaign.",
+      },
+      {
+        question: "Is Amazon SES allowed for cold email?",
+        answer: "Read the AWS Acceptable Use Policy first. The production access form asks you to acknowledge that you only send email to people who explicitly requested it, and AWS restricts unsolicited mass email. If your outreach doesn't fit, send from Google Workspace or Microsoft 365 mailboxes instead.",
+      },
+    ],
   },
   {
     slug: "email-list-cleaning-why-verification-prevents-bounce-disasters",
@@ -818,6 +901,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "email list cleaning, email verification, email bounce disaster, clean email list, remove invalid emails, spam trap detection, catch-all email addresses, email list hygiene, Reoon email verification, email bounce rate, email list validation, cold email list cleaning, bulk email verification, prevent email blacklist",
     date: "2026-02-28",
+    lastUpdated: "2026-11-01",
     readTime: "10 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -846,6 +930,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "how to avoid spam folder cold email, cold email spam folder fix, avoid spam cold outreach, cold email deliverability tips, inbox placement cold email, prevent spam folder cold email",
     date: "2026-06-01",
+    lastUpdated: "2026-11-01",
     readTime: "10 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -929,6 +1014,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "how many emails per day cold outreach, how many emails per day per domain, cold email daily send limit, emails per day cold email, cold outreach volume limits, how many cold emails per day, email send rate cold outreach, safe sending volume cold email, cold email sending frequency, domain email sending limit",
     date: "2026-06-05",
+    lastUpdated: "2026-11-01",
     readTime: "9 min read",
     author: "LeadSnipper Team",
     category: "Deliverability",
@@ -945,6 +1031,11 @@ export const blogPosts: BlogPost[] = [
       "cold-email-deliverability-checklist",
     ],
     faqs: [
+      {
+        question: "How many cold emails should I send per inbox per day?",
+        answer:
+          "Common guidance is 30 to 50 cold emails per warmed inbox per day, with fewer on new inboxes. To send more, connect more inboxes (usually 2 to 3 per domain) and rotate the campaign across them, so each inbox stays under its own daily limit.",
+      },
       {
         question: "How many cold emails can I send per day on a new domain?",
         answer:
@@ -968,7 +1059,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How many emails per day with AWS SES?",
         answer:
-          "AWS SES sandbox accounts are limited to 200 emails per day at 1 email per second. After moving to production, you typically start with a 50,000/day quota at ~14 emails/second. Your actual safe sending volume per domain is still limited by domain reputation (50–150/day per domain depending on age), not by SES quota. Use multiple domains to distribute volume safely.",
+          "AWS SES sandbox accounts are limited to 200 emails per 24 hours at 1 email per second, to verified recipients only. In production, AWS sets your daily quota and send rate (shown on the SES Account dashboard). Your safe cold volume per domain is still limited by domain reputation (roughly 50–150/day per domain depending on age), not by the SES quota, so spread volume across domains.",
       },
     ],
   },
@@ -982,6 +1073,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "cold email for SaaS, SaaS cold outreach, B2B SaaS outbound email, cold email SaaS companies, SaaS lead generation email, SaaS outbound strategy 2026",
     date: "2026-06-06",
+    lastUpdated: "2026-11-01",
     readTime: "11 min read",
     author: "LeadSnipper Team",
     category: "Strategy",
@@ -1000,15 +1092,16 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "amazon-ses-pricing-2026",
-    title: "Amazon SES Pricing 2026: Official Cost Breakdown ($0.10/1K Emails) + Free Calculator",
+    title: "Amazon SES Pricing 2026: $0.10 vs $0.16 per 1,000 Emails (New Plans Explained)",
+    seoTitle: "Amazon SES Pricing 2026: $0.10 vs $0.16 per 1,000 Emails | LeadSnipper",
     excerpt:
-      "AWS SES costs $0.10 per 1,000 emails sent outside EC2. But that's just the start. Here's the full cost breakdown — sending, data transfer, dedicated IPs, and how BYO SES on LeadSnipper compares to Instantly and Smartlead.",
+      "Amazon SES costs $0.10 per 1,000 emails on à la carte pricing, but new accounts now start on the Essentials plan at $0.16 per 1,000. Here are the 2026 SES plans, the free tier, dedicated IP costs, and what cold email at 10k–1M emails a month really costs.",
     description:
-      "Official Amazon SES pricing for 2026 — $0.10 per 1,000 outbound emails outside EC2. Full cost breakdown including data transfer, dedicated IPs, and a free calculator to estimate your total monthly spend.",
+      "Amazon SES pricing 2026: $0.10 per 1,000 emails à la carte, $0.16 on the new default Essentials plan, Pro and Enterprise fees, free tier credits, dedicated IP costs, and cost tables from 10k to 1M emails.",
     keywords:
-      "amazon ses pricing 2026, aws ses pricing outbound email, amazon ses cost cold email, ses email pricing per 1000, aws ses dedicated ip cost, aws ses vs instantly pricing, ses outbound email cost, aws ses pricing comparison, amazon ses cold email cost calculator, ses email sending cost",
+      "amazon ses pricing 2026, aws ses pricing outbound email, amazon ses pricing per 1000 emails, amazon ses essentials plan, amazon ses pricing plans, amazon ses free tier, aws ses dedicated ip cost, amazon ses cost cold email, ses email sending cost, amazon ses for cold email",
     date: "2026-06-20",
-    lastUpdated: "2026-07-28",
+    lastUpdated: "2026-11-01",
     readTime: "10 min read",
     author: "LeadSnipper Team",
     category: "Infrastructure",
@@ -1026,20 +1119,28 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       {
-        question: "How much does Amazon SES cost per email?",
-        answer: "Amazon SES costs $0.10 per 1,000 emails when sending from outside EC2 (the standard case for cold email tools). That's $0.0001 per email. If you send from within EC2, it's free for the first 62,000 emails per month. Data transfer adds $0.12 per GB outbound.",
+        question: "How much does Amazon SES cost per 1,000 emails in 2026?",
+        answer: "On à la carte pricing, Amazon SES costs $0.10 per 1,000 outbound emails plus $0.12 per GB of attachment data. On the Essentials plan, which new accounts start on since 21 July 2026, it is $0.16 per 1,000 for the first 10 million emails a month. Pro is $0.22 and Enterprise $0.23 per 1,000, plus monthly fees. Source: aws.amazon.com/ses/pricing, checked 1 November 2026.",
       },
       {
-        question: "Is there a free tier for Amazon SES?",
-        answer: "Yes. If you send from an EC2 instance, you get 62,000 free emails per month. Outside EC2, there's no free tier — you pay $0.10 per 1,000 emails from the first send. AWS also offers 750 hours of free EC2 (t2.micro or t3.micro) per month for 12 months under the AWS Free Tier.",
+        question: "How much does it cost to send 100,000 emails a month with Amazon SES?",
+        answer: "About $10 a month on à la carte pricing ($0.10 per 1,000) or $16 on the Essentials plan ($0.16 per 1,000), before attachment data, dedicated IPs or add-ons. Plain-text cold emails add almost nothing in data charges.",
       },
       {
-        question: "What are dedicated IP costs in Amazon SES?",
-        answer: "Dedicated IPs in Amazon SES cost $24.95 per month per IP. You can request up to 5 IPs for standard accounts. Dedicated IPs give you full control over your sender reputation and aren't required for most senders under 100,000 emails/month — shared IP pools work fine with proper warmup.",
+        question: "What is the Amazon SES Essentials plan?",
+        answer: "Essentials is one of three SES pricing plans AWS introduced on 21 July 2026, alongside Pro and Enterprise. It costs $0.16 per 1,000 emails for the first 10 million a month, has no monthly fee, and adds deliverability insights. New SES accounts start on it by default, and AWS says you can switch to à la carte pricing at any time.",
       },
       {
-        question: "How does SES pricing compare to Instantly or Smartlead?",
-        answer: "Instantly charges $47–$97/month billed monthly ($37.60–$77.60 billed yearly). Smartlead charges $39–$94/month. With BYO SES on LeadSnipper, you pay AWS directly ($0.10/1K emails) plus LeadSnipper's platform fee. For 100K emails/month, that's $10 to AWS + LeadSnipper subscription — and you own your sending reputation.",
+        question: "Is there an Amazon SES free tier?",
+        answer: "AWS's SES pricing page says new AWS customers get up to $200 in AWS Free Tier credits that can be used on SES; credits must be used within 12 months of account creation. The older 62,000 free emails a month from EC2 is no longer listed on the pricing page.",
+      },
+      {
+        question: "How much does a dedicated IP cost on Amazon SES?",
+        answer: "A standard dedicated IP costs $24.95 per IP per month and you manage its warm-up. Managed dedicated IPs cost $15 per account per month plus $0.08 per 1,000 emails for the first 10 million, and SES handles warm-up and scaling.",
+      },
+      {
+        question: "Can I use Amazon SES for cold email?",
+        answer: "Check AWS's rules first. The production access request asks you to confirm you only send to people who explicitly requested email and that you process bounces and complaints, and the AWS Acceptable Use Policy restricts unsolicited mass email. SES reviews accounts at a 5% bounce or 0.1% complaint rate and may pause them at 10% or 0.5%.",
       },
     ],
   },
@@ -1077,7 +1178,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the best Lemlist alternative for agencies managing multiple clients?",
         answer:
-          "For most agencies, Smartlead is the strongest Lemlist alternative: unlimited email accounts on every plan and white-label client workspaces at $29 per client from its Pro plan ($94/month). Instantly suits agencies that prefer flat plans, but each client workspace needs its own subscription. Woodpecker bills per active client. LeadSnipper fits budget-conscious agencies that want mailbox caps, pre-send verification and auto-pause from $19 (₹999) a month.",
+          "For most agencies, Smartlead is the strongest Lemlist alternative: unlimited email accounts on every plan and white-label client workspaces at $29 per client from its Pro plan ($94/month). Instantly suits agencies that prefer flat plans, but each client workspace needs its own subscription. Woodpecker bills per active client. LeadSnipper fits budget-conscious, email-only agencies that want a separate workspace per client, mailbox caps, pre-send verification and auto-pause from $19 (₹999) a month (no white-label).",
       },
       {
         question: "Is there a cheaper alternative to Lemlist for cold email?",
@@ -1170,6 +1271,7 @@ export const blogPosts: BlogPost[] = [
     keywords:
       "apollo alternative cold email, apollo io alternative, apollo bad data cold email, apollo bounce rate high, apollo alternative for outbound, replace apollo cold email, apollo io cold email problems, best apollo alternative 2026, apollo competitor cold email, apollo alternative bad data bounce",
     date: "2026-06-24",
+    lastUpdated: "2026-11-01",
     readTime: "11 min read",
     author: "LeadSnipper Team",
     category: "Comparison",
@@ -1220,7 +1322,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the best Instantly alternative for agencies with many clients?",
         answer:
-          "Smartlead is the most common pick: unlimited email accounts on every plan and white-label client workspaces at $29 per client from Pro ($94/month), with three included on Unlimited Prime. Saleshandy puts many client workspaces on one bill, and EmailBison suits 20+ clients at high volume. LeadSnipper fits budget-conscious agencies that want mailbox caps, pre-send verification and auto-pause from $19 (₹999) a month.",
+          "Smartlead is the most common pick: unlimited email accounts on every plan and white-label client workspaces at $29 per client from Pro ($94/month), with three included on Unlimited Prime. Saleshandy puts many client workspaces on one bill, and EmailBison suits 20+ clients at high volume. LeadSnipper fits budget-conscious, email-only agencies that want a separate workspace per client, mailbox caps, pre-send verification and auto-pause from $19 (₹999) a month (no white-label).",
       },
       {
         question: "Does Instantly charge per client workspace?",
@@ -1240,7 +1342,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Which Instantly alternative has white-label client reporting?",
         answer:
-          "Smartlead offers white-label client workspaces at $29 per month each from Pro. Saleshandy offers white-label from its Scale tier, and Woodpecker adds White Label at about $5 per client on top of its $27 Agency Panel. Instantly itself has a white-label agency portal on Hypergrowth and Light Speed. LeadSnipper offers campaign analytics and PDF campaign export on eligible plans, not white-label.",
+          "Smartlead offers white-label client workspaces at $29 per month each from Pro. Saleshandy offers white-label from its Scale tier, and Woodpecker adds White Label at about $5 per client on top of its $27 Agency Panel. Instantly itself has a white-label agency portal on Hypergrowth and Light Speed. LeadSnipper does not offer white-label. It has workspace management (a separate workspace per client) plus campaign analytics and PDF campaign export on eligible plans.",
       },
       {
         question: "What should I use instead of Instantly if I need LinkedIn outreach?",
@@ -1298,7 +1400,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What's the best Smartlead alternative for an agency managing outbound for multiple clients?",
         answer:
-          "It depends on client count. With 3–10 clients, Instantly (flat plans, one subscription per workspace) or LeadSnipper (mailbox caps, pre-send verification and auto-pause from $19/₹999) can work. With 10–20, Saleshandy or Woodpecker keep client billing simpler. With 20+ clients at high volume, EmailBison ($599/month, unlimited workspaces) or staying on Smartlead Unlimited Prime usually makes sense. This is our opinion, based on published pricing.",
+          "It depends on client count. With 3–10 clients, Instantly (flat plans, one subscription per workspace) or LeadSnipper (a separate workspace per client, mailbox caps, pre-send verification and auto-pause from $19/₹999; no white-label) can work. With 10–20, Saleshandy or Woodpecker keep client billing simpler. With 20+ clients at high volume, EmailBison ($599/month, unlimited workspaces) or staying on Smartlead Unlimited Prime usually makes sense. This is our opinion, based on published pricing.",
       },
       {
         question: "How much does Smartlead cost per client workspace?",
@@ -1336,13 +1438,13 @@ export const blogPosts: BlogPost[] = [
     slug: "mailshake-alternatives",
     title: "Best Mailshake Alternatives in 2026 (Cheaper, More Deliverable Options)",
     excerpt:
-      "Mailshake's per-seat pricing adds up fast. Here are the best Mailshake alternatives in 2026, including tools with BYO AWS SES, verification before send, and lower monthly costs.",
+      "Mailshake's per-seat pricing adds up fast. Here are the best Mailshake alternatives in 2026, including tools with flat pricing, client workspaces, verification before send, and lower monthly costs.",
     description:
       "Complete guide to the top 5 Mailshake alternatives in 2026. Compare pricing, features, and deliverability — find the right cold email tool for your budget and volume.",
     keywords:
       "mailshake alternatives, mailshake alternative 2026, best mailshake alternative, replace mailshake cold email, mailshake vs instantly vs lemlist, mailshake pricing too expensive, mailshake competitor cold email, mailshake alternative cheaper, cold email tool instead of mailshake",
     date: "2026-06-26",
-    lastUpdated: "2026-10-31",
+    lastUpdated: "2026-11-01",
     readTime: "12 min read",
     author: "LeadSnipper Team",
     category: "Comparison",

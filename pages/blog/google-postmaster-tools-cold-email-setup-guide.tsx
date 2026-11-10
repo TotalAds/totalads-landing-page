@@ -163,14 +163,14 @@ export default function GooglePostmasterToolsColdEmailSetupGuide() {
         If you are comparing shared platforms versus owned sending, remember that
         Postmaster tracks <em>your domains</em>. On shared infrastructure, IP
         neighborhood risk still exists even when your domain looks fine. That is
-        one reason agencies move toward{" "}
+        one reason agencies weigh{" "}
         <Link
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO AWS SES
+          own vs shared sending infrastructure
         </Link>{" "}
-        and a dedicated campaign layer like{" "}
+        and pick a dedicated campaign layer like{" "}
         <Link
           href="/cold-email-software"
           className="text-[#0058be] font-medium hover:underline"
@@ -423,14 +423,14 @@ export default function GooglePostmasterToolsColdEmailSetupGuide() {
           keeps ramp curves realistic.
         </li>
         <li>
-          Prefer dedicated sending infrastructure when scale matters — compare{" "}
+          Prefer sending infrastructure you control when scale matters — compare{" "}
           <Link
             href="/vs/instantly"
             className="text-[#0058be] font-medium hover:underline"
           >
             LeadSnipper vs Instantly
           </Link>{" "}
-          if shared pools are part of your risk profile.
+          for how the sending controls differ.
         </li>
       </ul>
 
@@ -527,15 +527,15 @@ export default function GooglePostmasterToolsColdEmailSetupGuide() {
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-6">
-        LeadSnipper fits this operating rhythm: BYO AWS SES so reputation is
-        yours, Reoon verification before send (your own Reoon key) so bounce spikes are rarer, and INR-friendly{" "}
+        LeadSnipper fits this operating rhythm: sending from mailboxes and
+        domains you own, daily caps with bounce/complaint auto-pause, Reoon verification before send (your own Reoon key) so bounce spikes are rarer, and INR-friendly{" "}
         <Link
           href="/pricing"
           className="text-[#0058be] font-medium hover:underline"
         >
           pricing
         </Link>{" "}
-        for agencies that outgrew shared-pool tools. Compare stacks on our{" "}
+        with a separate workspace per client. Compare stacks on our{" "}
         <Link
           href="/blog/instantly-vs-leadsnipper-indian-agencies-comparison"
           className="text-[#0058be] font-medium hover:underline"
@@ -615,7 +615,7 @@ export default function GooglePostmasterToolsColdEmailSetupGuide() {
         >
           purpose-built cold email software
         </Link>{" "}
-        with verification and owned SES rather than another shared pool.
+        with verification before send and sending from domains you own.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">

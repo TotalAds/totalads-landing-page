@@ -9,7 +9,9 @@ import {
 import Link from "next/link";
 import React from "react";
 
+import LastUpdated from "@/components/LastUpdated";
 import SEO from "@/components/SEO";
+import SpeakableAnswer from "@/components/SpeakableAnswer";
 import CTASection from "@/components/sections/CTASection";
 import Footer from "@/components/sections/Footer";
 import { Navbar } from "@/components/ui/navbar";
@@ -19,7 +21,8 @@ import {
   competitorData,
   leadsnipperProduct,
 } from "@/lib/schemas";
-import { pageConfigs } from "@/lib/seo";
+import { PAGE_UPDATED } from "@/lib/pageFreshness";
+import { ORGANIZATION_ID, pageConfigs } from "@/lib/seo";
 
 interface ComparisonPoint {
   feature: string;
@@ -93,7 +96,19 @@ export default function ComparisonPage({
       )
     : null;
 
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: pageConfig.title,
+    description: pageConfig.description,
+    url: canonical,
+    dateModified: PAGE_UPDATED.iso,
+    isPartOf: { "@id": "https://leadsnipper.com/#website" },
+    publisher: { "@id": ORGANIZATION_ID },
+  };
+
   const additionalStructuredData = [
+    webPageSchema,
     generateFaqPageSchema(faqs),
     {
       "@context": "https://schema.org",
@@ -120,7 +135,7 @@ export default function ComparisonPage({
     <>
       <SEO
         pageKey={pageKey}
-        structuredDataTypes={["product", "softwareApplication"]}
+        structuredDataTypes={["organization", "product", "softwareApplication"]}
         additionalStructuredData={additionalStructuredData}
         skipTitleTemplate={pageConfig.title.includes("LeadSnipper")}
       />
@@ -146,9 +161,14 @@ export default function ComparisonPage({
               <h1 className="font-heading font-extrabold text-[#131b2e] mt-6 text-3xl md:text-display-lg leading-[1.08] tracking-tight">
                 {headline}
               </h1>
-              <p className="text-body-lg text-[#424754] mt-5 max-w-xl leading-relaxed">
-                {subheadline}
-              </p>
+              <SpeakableAnswer>
+                {competitor} and LeadSnipper both send cold email, but LeadSnipper is the
+                email-only option built for agencies that need separate client workspaces,
+                Reoon verification before send, per-mailbox daily caps and automatic pause
+                on bounce or complaint spikes. LeadSnipper plans are $19, $49 and $119 a
+                month (₹999, ₹2,499 and ₹5,999). {subheadline}
+              </SpeakableAnswer>
+              <LastUpdated className="mt-4" />
               {alternativesLink && (
                 <p className="mt-4 text-sm">
                   <Link
@@ -201,7 +221,8 @@ export default function ComparisonPage({
                   <p className="text-xs font-heading font-semibold text-[#0058be] mb-2">LeadSnipper</p>
                   <p className="text-2xl font-heading font-extrabold text-[#131b2e]">From $19/mo</p>
                   <p className="text-xs text-[#424754] mt-1.5 leading-relaxed">
-                    Mailbox caps, pre-send verification (BYO Reoon) and auto-pause.
+                    Email only. Separate client workspaces, mailbox caps, pre-send
+                    verification (your own Reoon key) and auto-pause. No white-label.
                   </p>
                 </div>
               </div>
@@ -231,9 +252,13 @@ export default function ComparisonPage({
               <span className="font-mono text-[10px] text-[#727785] uppercase tracking-widest">
                 {competitor}
               </span>
-              <h2 className="font-heading font-bold text-xl text-[#131b2e] mt-3 mb-5">
-                Where {competitor} can work
+              <h2 id="where-competitor-works" className="font-heading font-bold text-xl text-[#131b2e] mt-3 mb-5">
+                When does {competitor} work best?
               </h2>
+              <p className="text-sm text-[#424754] leading-relaxed mb-4">
+                {competitor} works best for the teams listed below. Each point names the
+                job {competitor} is hired for, so the comparison stays concrete.
+              </p>
               <ul className="space-y-3">
                 {competitorBestFor.map((item) => (
                   <li key={item} className="flex gap-3 text-sm text-[#424754] leading-relaxed">
@@ -257,9 +282,13 @@ export default function ComparisonPage({
                 <span className="font-mono text-[10px] text-[#0058be] uppercase tracking-widest">
                   LeadSnipper
                 </span>
-                <h2 className="font-heading font-bold text-xl text-[#131b2e] mt-3 mb-5">
-                  Why teams choose LeadSnipper instead
+                <h2 id="why-leadsnipper" className="font-heading font-bold text-xl text-[#131b2e] mt-3 mb-5">
+                  Why do teams choose LeadSnipper instead?
                 </h2>
+                <p className="text-sm text-[#424754] leading-relaxed mb-4">
+                  Teams choose LeadSnipper instead when they send email only and want
+                  verification, mailbox caps and auto-pause inside the sending flow.
+                </p>
                 <ul className="space-y-3">
                   {leadsnipperWins.map((item) => (
                     <li key={item} className="flex gap-3 text-sm text-[#424754] leading-relaxed">
@@ -285,10 +314,10 @@ export default function ComparisonPage({
             className="mb-12"
           >
             <span className="section-tag mb-6">Feature Comparison</span>
-            <h2 className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
-              {competitor} vs LeadSnipper:{" "}
+            <h2 id="feature-comparison" className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
+              How do {competitor} and LeadSnipper compare{" "}
               <span className="font-display italic text-[#0058be]">
-                feature by feature.
+                feature by feature?
               </span>
             </h2>
             <p className="text-body-md text-[#727785] mt-4 max-w-2xl">
@@ -354,14 +383,15 @@ export default function ComparisonPage({
               viewport={{ once: true }}
             >
               <span className="section-tag mb-6">Trade-offs</span>
-              <h2 className="font-heading font-bold text-headline-md text-[#131b2e] mt-6">
-                Check these before switching.
+              <h2 id="trade-offs" className="font-heading font-bold text-headline-md text-[#131b2e] mt-6">
+                What should you check before switching?
               </h2>
               <p className="text-body-md text-[#727785] mt-4 leading-relaxed">
                 A comparison page should help you make a clean decision. If you
                 only need a quick starter tool, {competitor} may be enough. If
-                you care about cost, verified leads, sender reputation, and AWS
-                SES ownership, LeadSnipper is built for that workflow.
+                you send email only and care about cost, verified leads, sender
+                reputation and keeping each client in its own workspace, LeadSnipper
+                is built for that workflow.
               </p>
               <Link
                 href={`/savings-calculator?tool=${competitor.toLowerCase()}`}
@@ -404,9 +434,13 @@ export default function ComparisonPage({
             className="text-center mb-12"
           >
             <span className="section-tag justify-center mb-6">FAQ</span>
-            <h2 className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
-              Frequently asked questions.
+            <h2 id="faq" className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
+              What do buyers ask about {competitor} vs LeadSnipper?
             </h2>
+            <p className="text-body-md text-[#727785] mt-4 leading-relaxed">
+              Buyers ask about price, channels, client workspaces and safeguards. Each
+              answer below names {competitor} and LeadSnipper explicitly.
+            </p>
           </motion.div>
 
           <div className="space-y-4">

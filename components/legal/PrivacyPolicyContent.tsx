@@ -248,8 +248,8 @@ export default function PrivacyPolicyContent() {
           monitoring (e.g. AWS).
         </li>
         <li>
-          <strong>Email delivery:</strong> AWS SES (managed or your BYO-SES
-          credentials you connect).
+          <strong>Email delivery:</strong> AWS SES (managed, or your own AWS account
+          where we set up a custom connection on request).
         </li>
         <li>
           <strong>Email verification:</strong> Reoon or comparable verification

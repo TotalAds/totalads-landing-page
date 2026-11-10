@@ -179,9 +179,9 @@ export default function YahooSenderHubColdEmailCflInsights2026() {
       </ol>
       <p className="text-[#475569] leading-relaxed mb-8">
         If you send through an ESP, ask whether they already enroll your DKIM
-        domain and process ARFs for you. Shared-pool tools sometimes hide this;
-        BYO SES and owned domains make the ownership obvious — which is why teams
-        that care about Yahoo telemetry often prefer infrastructure they control.
+        domain and process ARFs for you. Owned domains, with DKIM signed as your
+        own domain, make the ownership obvious — which is why teams that care
+        about Yahoo telemetry often prefer infrastructure they control.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -253,7 +253,7 @@ export default function YahooSenderHubColdEmailCflInsights2026() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        DKIM reality check for BYO SES teams
+        DKIM reality check for Amazon SES and owned-domain teams
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
         CFL and Insights care about the DKIM <code className="text-xs bg-[#f1f5f9] px-1 rounded">d=</code>{" "}
@@ -271,7 +271,7 @@ export default function YahooSenderHubColdEmailCflInsights2026() {
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO AWS SES
+          your own Amazon SES account
         </Link>
         ) where DKIM and feedback loops are attributable to the client domain.
       </p>

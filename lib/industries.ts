@@ -7,6 +7,7 @@ export interface IndustryConfig {
   canonical: string;
   headline: string;
   subheadline: string;
+  lastUpdated: string;
   challenges: string[];
   sampleSequence: Array<{ subject: string; body: string }>;
   deliverabilityTips: string[];
@@ -30,8 +31,9 @@ function createIndustry(
   return {
     slug,
     name,
+    lastUpdated: "2026-11-09",
     title: `Cold Email for ${name} | LeadSnipper`,
-    description: `Learn how ${name.toLowerCase()} teams use cold email to book meetings. Industry-specific sequences, deliverability tips, and LeadSnipper's cold email infrastructure built on AWS SES. Start a 14-day trial.`,
+    description: `Learn how ${name.toLowerCase()} teams use cold email to book meetings. Industry-specific sequences, deliverability tips, and LeadSnipper's verification, mailbox caps and auto-pause. Start a 14-day trial.`,
     keywords: `cold email for ${slug}, cold email ${name.toLowerCase()}, ${name.toLowerCase()} outbound email, cold outreach ${slug}, B2B cold email ${slug}`,
     canonical: `${baseUrl}/cold-email-for/${slug}`,
     headline,
@@ -50,7 +52,7 @@ export const industries: IndustryConfig[] = [
     "saas",
     "SaaS",
     "Cold email for SaaS companies that need pipeline without burning domains",
-    "SaaS founders and SDR teams need predictable outbound. LeadSnipper helps you send cold email at scale with BYO AWS SES, Reoon verification before send, and domain health monitoring.",
+    "SaaS founders and SDR teams need predictable outbound. LeadSnipper helps you send cold email at scale with mailbox caps, Reoon verification before send, and domain health monitoring.",
     [
       "Long sales cycles require consistent follow-up without spam folder risk",
       "Multiple ICPs mean you need separate domains and sender rotation",
@@ -60,7 +62,7 @@ export const industries: IndustryConfig[] = [
     [
       {
         subject: "Quick question about {{company}}'s outbound stack",
-        body: "Hi {{first_name}},\n\nI noticed {{company}} is scaling its sales team. Most SaaS teams we work with struggle with cold email deliverability once they pass 500 sends/day.\n\nWe built LeadSnipper on AWS SES so teams own their sending infrastructure. Would a 15-min call on how other SaaS companies handle this be useful?",
+        body: "Hi {{first_name}},\n\nI noticed {{company}} is scaling its sales team. Most SaaS teams we work with struggle with cold email deliverability once they pass 500 sends/day.\n\nWe built LeadSnipper so teams can cap, verify and pace every mailbox. Would a 15-min call on how other SaaS companies handle this be useful?",
       },
       {
         subject: "Re: outbound at {{company}}",
@@ -82,7 +84,7 @@ export const industries: IndustryConfig[] = [
       {
         question: "Should SaaS companies use shared or dedicated email infrastructure?",
         answer:
-          "Dedicated infrastructure (BYO AWS SES) gives you control over sender reputation. Shared pools from generic cold email tools can expose your domain to other senders' bad behavior.",
+          "Use your own domains and mailboxes so your reputation is tied to your own sending. If you need a dedicated IP, the Managed AWS SES add-on covers dedicated IP setup, or we can set up a custom SES connection on request. Either way, verify lists and keep daily caps low while volume ramps.",
       },
     ]
   ),
@@ -90,7 +92,7 @@ export const industries: IndustryConfig[] = [
     "recruiters",
     "Recruiters",
     "Cold email for recruiters who need replies, not spam folder trips",
-    "Recruitment outreach lives or dies on inbox placement. LeadSnipper gives recruiters verified lists, daily caps and pacing, and AWS SES infrastructure to reach candidates and hiring managers reliably.",
+    "Recruitment outreach lives or dies on inbox placement. LeadSnipper gives recruiters verified lists, daily caps, pacing and bounce/complaint auto-pause to reach candidates and hiring managers reliably.",
     [
       "High-volume candidate outreach triggers spam filters quickly",
       "Recruiting emails often look templated, hurting engagement",
@@ -152,11 +154,11 @@ export const industries: IndustryConfig[] = [
     "agencies",
     "Agencies",
     "Cold email for agencies managing multiple client campaigns",
-    "Agencies need cold email infrastructure that scales across clients without shared reputation risk. LeadSnipper offers multi-domain management, PDF reports, and BYO AWS SES per client.",
+    "Agencies need cold email that scales across clients without one client's sending hurting another's. LeadSnipper gives each client a separate workspace, separate domains and mailboxes, mailbox caps, pre-send verification and PDF reports. It is email only and does not offer white-label.",
     [
       "Managing deliverability across multiple client domains",
       "Client reporting requires professional analytics and PDF exports",
-      "Shared infrastructure puts all clients at risk from one bad campaign",
+      "Mixing clients' mailboxes and lists in one place makes one bad campaign everyone's problem",
       "Verification costs add up across multiple client lists",
     ],
     [
@@ -166,7 +168,7 @@ export const industries: IndustryConfig[] = [
       },
     ],
     [
-      "Use separate domains per client — never share sending reputation",
+      "Give each client a separate workspace and its own domains — never share sending reputation",
       "Export PDF reports monthly for client transparency",
       "Verify all client lists before launch — one bad upload affects the domain",
       "Set daily pacing limits per domain to protect client reputation",
@@ -175,7 +177,17 @@ export const industries: IndustryConfig[] = [
       {
         question: "Can agencies use LeadSnipper for multiple clients?",
         answer:
-          "Yes. LeadSnipper supports unlimited domains on Business and BYO SES plans. Each client can use its own domains with daily caps, pacing, and campaign analytics with PDF export.",
+          "Yes. LeadSnipper has workspace management, so each client gets a separate workspace with its own domains and mailboxes, daily caps, pacing, and campaign analytics with PDF export on eligible plans. Growth includes 50 mailboxes and 10 custom domains; Scale has unlimited mailboxes and domains.",
+      },
+      {
+        question: "Does LeadSnipper offer white-label for agencies?",
+        answer:
+          "No. LeadSnipper does not offer white-label. Agencies get separate client workspaces and PDF campaign exports on eligible plans, under the LeadSnipper brand.",
+      },
+      {
+        question: "Does LeadSnipper support LinkedIn steps for agency campaigns?",
+        answer:
+          "No. LeadSnipper is email only. If your agency runs LinkedIn steps, use a separate LinkedIn tool or a multichannel platform such as lemlist or Reply.io alongside or instead of LeadSnipper.",
       },
     ]
   ),
@@ -183,7 +195,7 @@ export const industries: IndustryConfig[] = [
     "consultants",
     "Consultants",
     "Cold email for consultants and fractional executives",
-    "Independent consultants need a reliable outbound channel without enterprise tool costs. LeadSnipper offers affordable cold email with AWS SES, verification, and pacing from $19 (₹999) a month after a 14-day trial.",
+    "Independent consultants need a reliable outbound channel without enterprise tool costs. LeadSnipper offers affordable cold email with verification and pacing from $19 (₹999) a month after a 14-day trial.",
     [
       "Limited budget for expensive outbound tools",
       "Personal brand depends on inbox placement, not spam folder",
@@ -206,7 +218,7 @@ export const industries: IndustryConfig[] = [
       {
         question: "What's the best cold email tool for solo consultants?",
         answer:
-          "LeadSnipper's 14-day trial and Starter plan (₹999/mo or $19/mo) give consultants BYO AWS SES, verification, and deliverability pacing without enterprise pricing. Most consultants send 50-200 emails/week.",
+          "LeadSnipper's 14-day trial and Starter plan (₹999/mo or $19/mo) give consultants mailbox caps, Reoon verification before send, and deliverability pacing without enterprise pricing. Most consultants send 50-200 emails/week.",
       },
     ]
   ),
@@ -214,7 +226,7 @@ export const industries: IndustryConfig[] = [
     "b2b-startups",
     "B2B Startups",
     "Cold email for B2B startups building their first outbound motion",
-    "Early-stage B2B startups need cold email that works without burning their only domain. LeadSnipper helps founders launch outbound safely with daily caps, pacing, verification, and AWS SES from day one.",
+    "Early-stage B2B startups need cold email that works without burning their only domain. LeadSnipper helps founders launch outbound safely with daily caps, pacing, verification, and auto-pause from day one.",
     [
       "One domain reputation mistake can kill all company email",
       "Founders wear multiple hats — need simple, focused tooling",

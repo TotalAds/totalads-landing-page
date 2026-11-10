@@ -4,6 +4,7 @@ import React from "react";
 import BlogLayout from "@/components/BlogLayout";
 import BlogSendingLimitCTA from "@/components/BlogSendingLimitCTA";
 import BlogSoftCTA from "@/components/BlogSoftCTA";
+import { DirectAnswer } from "@/components/blog/AlternativesKit";
 import { getBlogPost } from "@/lib/blog";
 
 const post = getBlogPost("how-many-emails-per-day-cold-outreach")!;
@@ -11,6 +12,12 @@ const post = getBlogPost("how-many-emails-per-day-cold-outreach")!;
 export default function HowManyEmailsPerDay() {
   return (
     <BlogLayout post={post}>
+      <DirectAnswer>
+        A common rule is 30 to 50 cold emails per warmed inbox per day, and about 50 per
+        domain per day on a new domain, rising to around 150 once the domain is six months old
+        with clean bounce and complaint rates. To send more, add inboxes and domains and rotate
+        between them instead of raising one inbox&apos;s limit.
+      </DirectAnswer>
       <p className="text-lg text-[#475569] leading-relaxed mb-8">
         &quot;How many emails can I send per day per domain?&quot; is the most
         Googled cold email question — and the wrong answer costs you your domain.
@@ -50,8 +57,8 @@ export default function HowManyEmailsPerDay() {
             emails/day across 5–20 domains
           </li>
           <li>
-            <strong>BYO AWS SES:</strong> Up to 50,000+/day after production
-            access — limited by SES quota, not the tool
+            <strong>Amazon SES:</strong> capped by the sending quota AWS sets
+            for your account, but per-domain reputation limits above still apply
           </li>
         </ul>
       </div>
@@ -287,12 +294,12 @@ export default function HowManyEmailsPerDay() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        AWS SES Limits for Cold Outreach
+        What Are Amazon SES Sending Limits?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        With BYO AWS SES, your sending limit is your{" "}
-        <strong>SES production quota</strong> — not a cap set by the cold email
-        tool. Here&apos;s how SES limits work:
+        On Amazon SES, AWS sets a{" "}
+        <strong>sending quota and maximum send rate</strong> for your account.
+        Here&apos;s how SES limits work:
       </p>
       <ul className="list-disc pl-6 text-[#475569] space-y-2 mb-6">
         <li>
@@ -300,16 +307,14 @@ export default function HowManyEmailsPerDay() {
           Verified recipients only. Not suitable for cold outreach.
         </li>
         <li>
-          <strong>SES Production (after sandbox exit):</strong> Starts at
-          50,000 emails/day and can be increased via AWS support ticket.
+          <strong>SES Production (after sandbox exit):</strong> AWS assigns
+          your daily quota and per-second rate when it approves production
+          access. Both are shown on the SES Account dashboard and can be raised
+          on request.
         </li>
         <li>
-          <strong>Sending rate:</strong> Typically 14 emails/second at
-          production, can be increased on request.
-        </li>
-        <li>
-          <strong>Cost:</strong> $0.10 per 1,000 emails when sending outside
-          EC2 (see our full{" "}
+          <strong>Cost:</strong> $0.10 per 1,000 emails à la carte, or $0.16 on
+          the Essentials plan new accounts start on (see our full{" "}
           <Link
             href="/blog/amazon-ses-pricing-2026"
             className="text-[#0058be] font-medium hover:underline"
@@ -320,8 +325,9 @@ export default function HowManyEmailsPerDay() {
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-6">
-        LeadSnipper&apos;s BYO SES plans don&apos;t cap sends below your AWS
-        limits. You own the infrastructure, so you set the ceiling. See our{" "}
+        A high SES quota does not make a new domain safe to send 5,000 cold
+        emails a day: the per-domain limits above still decide inbox placement.
+        See our{" "}
         <Link
           href="/cold-email-infrastructure"
           className="text-[#0058be] font-medium hover:underline"
@@ -465,7 +471,7 @@ export default function HowManyEmailsPerDay() {
             </tr>
             <tr>
               <td className="px-4 py-2 border border-[#e2e8f0] font-medium">
-                BYO AWS SES
+                Amazon SES (own account)
               </td>
               <td className="px-4 py-2 border border-[#e2e8f0]">
                 Up to 50,000+
@@ -482,14 +488,13 @@ export default function HowManyEmailsPerDay() {
       </div>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        What Tools Like Instantly, Smartlead, and LeadSnipper Allow
+        What Daily Limits Do Cold Email Tools Let You Set?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        Most cold email tools on{" "}
-        <strong>shared sending infrastructure</strong> impose their own per-day
-        caps — typically 200–1,000 emails/day across all your mailboxes
-        combined. When you share infrastructure with thousands of other users,
-        one bad actor can burn the IP pool that your campaigns depend on.
+        Most cold email tools let you set a daily sending limit on each
+        connected mailbox and rotate a campaign across several mailboxes, so no
+        single inbox carries the whole send. Check each tool&apos;s plan for
+        monthly email limits too.
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
         With{" "}
@@ -497,17 +502,20 @@ export default function HowManyEmailsPerDay() {
           href="/cold-email-software"
           className="text-[#0058be] font-medium hover:underline"
         >
-          LeadSnipper&apos;s BYO AWS SES
+          LeadSnipper
         </Link>
-        , you connect your own Amazon SES account. Sends go out from your AWS
-        account, under your domain reputation. The only cap is your own SES
-        quota — not an arbitrary tool limit. Compare this to the shared-pool
-        approach in our{" "}
+        , you can connect Google Workspace, Microsoft 365, Zoho, SMTP/IMAP
+        mailboxes, set mailbox-level daily limits and sending delays, and rotate
+        senders across a campaign. Agencies keep each client in a separate
+        workspace. Plans include 10,000 (Starter), 100,000 (Growth) or 500,000
+        (Scale) emails a month. Amazon SES is available as a managed add-on, or
+        as a custom connection to your own account on request.
+        For the infrastructure trade-offs, see our{" "}
         <Link
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO SES vs shared infrastructure guide
+          own vs shared sending infrastructure guide
         </Link>
         .
       </p>
@@ -532,10 +540,6 @@ export default function HowManyEmailsPerDay() {
         <li>
           <strong>Scale:</strong> Add domains, not pressure — rotate across 5–20
           domains for 500–3,000+/day total
-        </li>
-        <li>
-          <strong>BYO AWS SES:</strong> Uncapped by the tool, limited only by
-          your SES production quota
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-8">

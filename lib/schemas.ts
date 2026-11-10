@@ -226,23 +226,25 @@ export const competitorData: Record<
   },
 };
 
-// LeadSnipper facts only from leadsnipper.com (pricing page, FAQ). No warm-up, free plan,
-// built-in Reoon, lead database, white-label or client-workspace claims.
+// LeadSnipper facts from leadsnipper.com (pricing page, FAQ) and the founder (1 Nov 2026).
+// No warm-up, free plan, built-in Reoon, lead database, LinkedIn or white-label claims.
+// Workspaces: "separate workspace per client" only.
 export const leadsnipperProduct: ComparisonProduct = {
   name: "LeadSnipper",
   description:
-    "Cold email software for B2B agencies with mailbox-level daily limits, Reoon verification before send (bring your own Reoon account), and bounce and complaint auto-pause.",
+    "Email-only cold email software for B2B agencies with separate client workspaces, mailbox-level daily limits, Reoon verification before send (bring your own Reoon account), and bounce and complaint auto-pause.",
   url: BASE_URL,
   priceRange: "19-119",
   features: [
     "Google Workspace, Microsoft 365, Zoho and SMTP/IMAP mailbox connections",
+    "Workspace management with a separate workspace per client",
     "Mailbox-level daily limits and sending delays",
     "Sender rotation and ESP matching",
     "Reoon email verification before send (bring your own Reoon account)",
     "Bounce and complaint monitoring with automatic campaign pause",
     "Campaign builder with spintax",
     "Campaign analytics",
-    "Managed AWS SES add-on",
+    "Managed AWS SES add-on; custom SES connection on request",
   ],
 };
 
@@ -284,20 +286,8 @@ export function generateArticleSchemaWithFreshness(
     dateModified,
     wordCount,
     image: imageUrl,
-    author: {
-      "@type": "Organization",
-      name: "LeadSnipper",
-      url: BASE_URL,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "LeadSnipper",
-      url: BASE_URL,
-      logo: {
-        "@type": "ImageObject",
-        url: `${BASE_URL}/logo.png`,
-      },
-    },
+    author: { "@id": `${BASE_URL}/#organization` },
+    publisher: { "@id": `${BASE_URL}/#organization` },
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "h2", "[data-speakable]"],

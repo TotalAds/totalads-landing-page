@@ -23,9 +23,20 @@ interface BlogLayoutProps {
   children: React.ReactNode;
   /** Extra JSON-LD objects (e.g. ItemList) rendered alongside BlogPosting/FAQPage. */
   additionalSchemas?: Array<Record<string, unknown>>;
+  /**
+   * Set when the page body already renders post.faqs itself (e.g. with FaqList).
+   * Otherwise BlogLayout renders a visible FAQ section so the FAQPage JSON-LD
+   * always matches on-page content.
+   */
+  faqsInBody?: boolean;
 }
 
-export default function BlogLayout({ post, children, additionalSchemas }: BlogLayoutProps) {
+export default function BlogLayout({
+  post,
+  children,
+  additionalSchemas,
+  faqsInBody = false,
+}: BlogLayoutProps) {
   const canonical = `https://leadsnipper.com/blog/${post.slug}`;
   const pageTitle = post.seoTitle ?? `${post.title} | LeadSnipper Blog`;
   const socialTitle = post.seoTitle ?? post.title;
@@ -230,7 +241,10 @@ export default function BlogLayout({ post, children, additionalSchemas }: BlogLa
                   <>
                     <span className="w-1 h-1 rounded-full bg-[#c2c6d6]" />
                     <span className="text-[#10b981] font-medium">
-                      Updated {formatDateLong(post.lastUpdated)}
+                      Last updated{" "}
+                      <time dateTime={post.lastUpdated}>
+                        {formatDateLong(post.lastUpdated)}
+                      </time>
                     </span>
                   </>
                 )}
@@ -266,6 +280,33 @@ export default function BlogLayout({ post, children, additionalSchemas }: BlogLa
             <div className="blog-content prose-headings:font-heading prose-headings:text-[#131b2e] prose-p:text-[#424754] prose-a:text-[#0058be] prose-strong:text-[#131b2e]">
               {children}
             </div>
+
+            {/* Visible FAQ that mirrors the FAQPage JSON-LD above */}
+            {!faqsInBody && post.faqs && post.faqs.length > 0 && (
+              <section id="faq" className="mt-12" aria-labelledby="faq-heading">
+                <h2
+                  id="faq-heading"
+                  className="text-2xl font-bold text-[#1e293b] mb-4 scroll-mt-24"
+                >
+                  Frequently asked questions
+                </h2>
+                <div className="space-y-3">
+                  {post.faqs.map((faq) => (
+                    <div
+                      key={faq.question}
+                      className="p-4 rounded-xl border border-[#e2e8f0] bg-white"
+                    >
+                      <h3 className="font-bold text-[#1e293b] mb-1 text-[15px]">
+                        {faq.question}
+                      </h3>
+                      <p className="text-[#475569] text-sm leading-relaxed faq-answer">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* Back to Hub navigation (for spoke pages) */}
             {post.clusterRole === "spoke" && clusterHub && (

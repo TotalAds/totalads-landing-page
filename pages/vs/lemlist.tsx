@@ -10,7 +10,7 @@ export default function LemlistVsLeadSnipperPage() {
       competitor="Lemlist"
       eyebrow="Lemlist vs LeadSnipper"
       headline="Lemlist vs LeadSnipper"
-      subheadline="lemlist combines email, LinkedIn and call steps in one sequence. LeadSnipper is email-only, built around mailbox caps, pre-send verification and auto-pause, with published INR pricing. Here is how they compare on pricing and features."
+      subheadline="lemlist combines email, LinkedIn and call steps in one sequence. LeadSnipper is email-only (no LinkedIn or call steps), with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, and published INR pricing. Here is how they compare on pricing and features."
       competitorPrice="From $69/mo"
       competitorSummary="lemlist suits teams that want multichannel sequences and creative personalization. For email-only agencies, the trade-off is paying for channels you may not use, and per-user pricing on Multichannel."
       alternativesLink={{
@@ -37,12 +37,22 @@ export default function LemlistVsLeadSnipperPage() {
         {
           feature: "Channels",
           competitor: "Email, LinkedIn and calls",
-          leadsnipper: "Email only",
+          leadsnipper: "Email only: no LinkedIn or call steps",
         },
         {
           feature: "Mailboxes",
           competitor: "Unlimited senders (Email plan); 5 senders per user (Multichannel)",
-          leadsnipper: "10 / 50 / unlimited mailboxes by plan",
+          leadsnipper: "10 / 50 / unlimited mailboxes by plan; 3 / 10 / unlimited custom domains",
+        },
+        {
+          feature: "Client workspaces",
+          competitor: "Cockpit multi-client view",
+          leadsnipper: "Workspace management: a separate workspace per client",
+        },
+        {
+          feature: "White-label",
+          competitor: "None found (check lemlist.com)",
+          leadsnipper: "Not offered",
         },
         {
           feature: "Email verification",
@@ -75,6 +85,11 @@ export default function LemlistVsLeadSnipperPage() {
           question: "Does LeadSnipper support LinkedIn steps or image personalization like Lemlist?",
           answer:
             "No. LeadSnipper is email-only and focuses on mailbox caps, pre-send verification and auto-pause. If LinkedIn steps or image personalization are essential, lemlist or another multichannel tool is a better fit.",
+        },
+        {
+          question: "Does LeadSnipper have client workspaces or white-label?",
+          answer:
+            "LeadSnipper has workspace management, so you can keep each client in a separate workspace. It does not offer white-label client reporting or portals.",
         },
         {
           question: "Can I migrate from Lemlist to LeadSnipper?",

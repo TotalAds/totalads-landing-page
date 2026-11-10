@@ -391,9 +391,8 @@ List-Unsubscribe-Post: List-Unsubscribe=One-Click`}
       <p className="text-[#475569] leading-relaxed mb-4">
         Most modern cold email platforms claim to inject List-Unsubscribe
         automatically. That is helpful — and still not something you should
-        trust without a Gmail Show original check. Shared-pool tools can add
-        headers correctly and still leave you exposed to neighbor reputation.
-        Owned sending (BYO AWS SES) does not magically add one-click either;
+        trust without a Gmail Show original check. Owned sending (for example
+        your own Amazon SES account) does not magically add one-click either;
         the campaign layer above SES must emit the headers and host the
         endpoint.
       </p>
@@ -407,9 +406,9 @@ List-Unsubscribe-Post: List-Unsubscribe=One-Click`}
         >
           LeadSnipper cold email software
         </Link>{" "}
-        is built around — BYO SES so reputation is yours, plus the operational
-        controls agencies need when multiple domains are live. For India-based
-        agency pricing and shared-pool trade-offs, see{" "}
+        is built around — sending from domains you own, plus the operational
+        controls agencies need when multiple domains are live, including a
+        separate workspace per client. For India-based agency pricing, see{" "}
         <Link
           href="/blog/instantly-vs-leadsnipper-indian-agencies-comparison"
           className="text-[#0058be] font-medium hover:underline"

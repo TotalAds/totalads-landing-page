@@ -34,9 +34,9 @@ export default function InstantlyVsLeadSnipperIndia() {
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
         LeadSnipper charges in INR. Starter is ₹999/month ($19) and Growth is
-        ₹2,499/month. There is no forex conversion on an INR plan. You can also
-        connect your own AWS SES (BYO SES), where Amazon bills sending at about
-        $0.10 per 1,000 emails.
+        ₹2,499/month. There is no forex conversion on an INR plan. Both tools
+        send through mailboxes you connect, so mailbox costs are the same on
+        either side and are left out below.
       </p>
       <div className="bg-[#f8fafc] border border-[#e2e8f0] rounded-xl p-5 mb-6">
         <h3 className="font-bold text-[#1e293b] mb-3">
@@ -66,40 +66,38 @@ export default function InstantlyVsLeadSnipperIndia() {
               <td>~₹1,650/month (separate tool)</td>
               <td className="font-medium text-[#3b82f6]">Your own Reoon plan (~₹1,650 assumed)</td>
             </tr>
-            <tr className="border-b border-[#f0f0f0]">
-              <td className="py-2">Sending costs (50K emails)</td>
-              <td>Included in plan</td>
-              <td className="font-medium text-[#3b82f6]">~₹480 if you use BYO AWS SES ($5)</td>
-            </tr>
             <tr className="font-bold text-[#1e293b]">
               <td className="py-3">Estimated monthly total</td>
               <td>~₹11,075</td>
-              <td className="text-[#3b82f6]">~₹4,630</td>
+              <td className="text-[#3b82f6]">~₹4,149</td>
             </tr>
           </tbody>
         </table>
         <p className="text-xs text-[#64748b] mt-3">
           Assumptions: ₹95.25 per US$, a 2% card forex fee, the same verifier
-          spend on both sides, and AWS SES at $0.10 per 1,000 emails. Your bank
-          fee, verifier plan and AWS bill will differ. Prices checked October
+          spend on both sides, and mailbox costs excluded on both sides. Your
+          bank fee and verifier plan will differ. Prices checked October
           2026; confirm on each vendor&apos;s pricing page.
         </p>
       </div>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Sending Infrastructure: Managed vs Your Own SES
+        How Do Client Workspaces and Sending Compare?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        Instantly is a managed platform: you connect mailboxes and it handles
-        sending and warm-up for you. That is convenient, but you have less
-        control over the sending account itself.
+        Instantly includes unlimited email accounts and warm-up on every plan,
+        but each client workspace needs its own subscription, so ten clients
+        means ten plans.
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper supports BYO AWS SES. You bring your own Amazon account,
-        your own verified domains and your own sending reputation. Follow our 
-        <Link href="/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step" className="text-[#3b82f6] font-medium hover:underline">AWS SES setup guide</Link> 
-        to get started. LeadSnipper does not run a warm-up pool; it relies on
-        mailbox-level daily caps, pacing, and bounce and complaint auto-pause.
+        LeadSnipper has workspace management: each client gets a separate
+        workspace under one LeadSnipper account. It does not offer white-label,
+        and it is email only (no LinkedIn steps). It sends through your
+        connected Google Workspace, Microsoft 365, Zoho or SMTP mailboxes; Amazon
+        SES is available as a Managed AWS SES add-on (₹4,999/month) or as a
+        custom connection on request. LeadSnipper does not run a warm-up pool;
+        it relies on mailbox-level daily caps, pacing, and bounce and complaint
+        auto-pause.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
@@ -171,7 +169,7 @@ export default function InstantlyVsLeadSnipperIndia() {
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
         If you&apos;re an Indian agency watching every rupee of margin,
-        LeadSnipper&apos;s INR pricing, BYO SES option, Reoon verification
+        LeadSnipper&apos;s INR pricing, separate client workspaces, Reoon verification
         before send (with your own key) and IST support are worth testing.
       </p>
 
@@ -182,7 +180,7 @@ export default function InstantlyVsLeadSnipperIndia() {
         <ul className="space-y-2 text-[#475569] text-sm">
           <li>✓ INR plans from ₹999/month ($19)</li>
           <li>✓ No forex conversion on INR billing</li>
-          <li>✓ Own your sending reputation with BYO SES</li>
+          <li>✓ A separate workspace per client on one account (no white-label)</li>
           <li>✓ Reoon verification before send (bring your own Reoon key)</li>
           <li>✓ Daily caps, pacing and bounce/complaint auto-pause</li>
           <li>✓ Support during IST business hours</li>

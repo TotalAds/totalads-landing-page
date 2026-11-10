@@ -31,7 +31,7 @@ export default function TermsOfServiceContent() {
       <h2>2. Products covered</h2>
       <p>
         <strong>LeadSnipper</strong> provides cold email infrastructure, lead
-        management, verification, campaigns, analytics, and optional BYO AWS SES.{" "}
+        management, verification, campaigns, analytics, and optional Amazon SES sending (managed, or a custom connection to your own AWS account set up on request).{" "}
         <strong>SocialSnipper</strong> provides AI-assisted content, approval
         workflows, scheduling, and publishing via LinkedIn&apos;s official APIs.
         Features may vary by plan and region.
@@ -71,8 +71,8 @@ export default function TermsOfServiceContent() {
           do not guarantee inbox placement or specific open rates.
         </li>
         <li>
-          BYO-SES users remain responsible for their AWS account compliance and
-          costs.
+          Users whose own AWS SES account is connected remain responsible for
+          that AWS account&apos;s compliance and costs.
         </li>
       </ul>
 

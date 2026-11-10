@@ -1,18 +1,20 @@
 # LeadSnipper — Complete Content Reference
 
-> LeadSnipper is a cold email and outbound infrastructure platform for SaaS teams and agencies, built on AWS SES, with tools for deliverability, email warmup, campaign automation, and lead sourcing.
+> LeadSnipper is email-only cold email software for B2B agencies and small outbound teams: connect your mailboxes, verify leads before send (bring your own Reoon key), set per-mailbox limits, and auto-pause campaigns on bounce or complaint spikes. Agencies get a separate workspace per client. No LinkedIn steps, no white-label, no warm-up feature, no lead database, no free plan (14-day trial). Plans from $19 (₹999) a month.
 
-Last updated: 2026-07-28
+Last updated: 2026-11-01
 
 ---
 
 ## Product Overview
 
-LeadSnipper is a deliverability-first cold email platform that helps businesses send from infrastructure they control — Google Workspace, Microsoft 365, SMTP, or AWS SES — with intelligent reputation protection, AI-powered personalization, and advanced campaign automation.
+LeadSnipper is a deliverability-first cold email platform that helps businesses send from mailboxes and domains they control — Google Workspace, Microsoft 365, Zoho or SMTP — with reputation protection, AI-powered personalization, and advanced campaign automation.
 
 ### Core Capabilities
 
-- Bring Your Own AWS SES sending infrastructure or use managed sending
+- Email only: no LinkedIn, SMS or call steps
+- Workspace management: a separate workspace per client (white-label is not offered)
+- Amazon SES via the Managed AWS SES add-on (₹4,999/month); connecting your own SES account is not self-serve, but LeadSnipper can set up a custom connection on request
 - Google Workspace and Microsoft 365 OAuth connection (one-click)
 - Custom SMTP/IMAP support (Zoho, Fastmail, GoDaddy, corporate mail servers)
 - Reoon email verification before send (bring your own Reoon API key)
@@ -22,7 +24,7 @@ LeadSnipper is a deliverability-first cold email platform that helps businesses 
 - Sender rotation across multiple mailboxes
 - Daily pacing and mailbox-aware sending limits
 - Multi-step follow-up sequences (auto-stops on reply)
-- Bounce auto-pause — campaign halts instantly on hard bounce
+- Bounce and complaint auto-pause — a paused campaign stays paused until you acknowledge it
 - Campaign analytics: deliveries, opens, clicks, bounces, complaints, unsubscribes
 - AI cold email writer using your knowledge base and tone
 - Lead, list, tag, and CSV upload workflows
@@ -43,34 +45,38 @@ LeadSnipper offers three paid plans:
 ### Starter — ₹999/mo ($19/mo)
 - 10 sending mailboxes
 - 10,000 emails per month
-- Custom domain sending
+- 3 custom domains
 - AI email writer
 - Use your Reoon account for verification
 
 ### Growth — ₹2,499/mo ($49/mo)
 - 50 sending mailboxes
 - 100,000 emails per month
-- Unlimited custom domains
-- Smart scheduling
-- Advanced analytics
+- 10 custom domains
+- Smart send-time scheduling
+- Advanced analytics + PDF export
 - Priority support
 
 ### Scale — ₹5,999/mo ($119/mo)
 - Unlimited sending mailboxes
 - 500,000 emails per month
+- Unlimited custom domains
+- Developer REST API + custom webhooks
+- Continuous Google Sheets sync
 - Dedicated SES setup
-- Dedicated CSM
-- SLA-backed deliverability
+- Dedicated CSM + onboarding
 
-Free trial: 1,000 emails, 500 contacts, basic analytics, API access for 1 month. No credit card required.
+Free trial: 14 days, 1,000 emails, 2 sending mailboxes, 1 custom domain. No credit card required. There is no free plan.
 
-AWS SES costs $0.10 per 1,000 emails — LeadSnipper does not mark up infrastructure costs.
+Lifetime deal: available on AppSumo.
+
+Managed AWS SES: add-on to any paid plan, ₹4,999 a month.
 
 ---
 
 ## Cold Email Software
 
-LeadSnipper is cold email software built on AWS SES. It automates outreach, verifies leads, warms up domains, and tracks deliverability — all in one platform.
+LeadSnipper is cold email software for agencies. It automates outreach, verifies leads before send (bring your own Reoon key), paces sending per mailbox, and tracks deliverability. It does not include warm-up.
 
 Key features:
 - Campaign builder with multi-step follow-up sequences
@@ -86,17 +92,9 @@ Key features:
 
 ## Cold Email Infrastructure
 
-Own your cold email infrastructure with BYO AWS SES. No shared pools, no reputation risk from other senders. LeadSnipper gives you full sending control plus verification before send and domain health monitoring.
+LeadSnipper sends through the Google Workspace, Microsoft 365, Zoho or SMTP mailboxes you connect, on domains you own. Custom domains by plan: Starter 3, Growth 10, Scale unlimited. LeadSnipper adds verification before send, per-mailbox limits and domain health monitoring.
 
-BYO SES means "Bring Your Own" Amazon Simple Email Service. You own your sending reputation, IP pools, and domain setup. If you don't know AWS, use Managed mode — everything is handled for you.
-
-### BYO SES vs Shared Infrastructure
-
-When your cold email tool owns your sending infrastructure, their problems become your problems. With BYO SES:
-- You own your sending reputation
-- No cross-contamination from other senders
-- Full control over IP pools and domain setup
-- AWS charges $0.10 per 1,000 emails (no markup)
+Amazon SES: the Managed AWS SES add-on (₹4,999 a month on any paid plan) covers setup and monitoring. Connecting your own AWS SES account is not self-serve; LeadSnipper can set up a custom connection on request.
 
 ---
 
@@ -130,16 +128,16 @@ Deliverability stack:
 
 ## AI Cold Email Generator
 
-Generate personalized cold email drafts with AI, A/B test subject lines, and send through your own infrastructure. The AI writer uses your knowledge base and tone — so it writes like you, not like a generic template.
+Generate personalized cold email drafts with AI, A/B test subject lines, and send from your own mailboxes. The AI writer uses your knowledge base and tone — so it writes like you, not like a generic template.
 
 ---
 
 ## Savings Calculator
 
-Compare Instantly and Smartlead costs against LeadSnipper + AWS SES. For 100,000 emails/month:
-- Instantly: $97/month
+Compare Instantly and Smartlead plan costs against LeadSnipper at your volume. For 100,000 emails/month (plan prices, billed monthly):
+- Instantly Hypergrowth: $97/month
 - Smartlead: $94/month
-- LeadSnipper + AWS SES: ₹2,499 ($49) + $10 AWS = $59/month
+- LeadSnipper Growth: ₹2,499 ($49)/month
 
 ---
 
@@ -152,7 +150,7 @@ LinkedIn content scheduler and AI writing assistant for B2B founders and sales t
 ## Comparison: LeadSnipper vs Instantly
 
 Instantly is solid for getting started and includes warm-up on every plan, but it bills per workspace. With LeadSnipper:
-- You can bring your own AWS SES — you own your reputation
+- Workspace management: a separate workspace per client on one account (no white-label)
 - Reoon email verification before send (bring your own Reoon key)
 - Domain health dashboard with DNS checks
 - Mailbox-level daily caps, pacing, and automatic pause on bounce or complaint spikes (no warm-up pool)
@@ -161,8 +159,8 @@ Instantly is solid for getting started and includes warm-up on every plan, but i
 
 ## Comparison: LeadSnipper vs Smartlead
 
-Smartlead is powerful but complex. If the UI frustrates you, you want verification inside the send workflow instead of a paid add-on, or you want your own SES:
-- LeadSnipper offers a BYO AWS SES option
+Smartlead is powerful but complex. If the UI frustrates you or you want verification inside the send workflow instead of a paid add-on:
+- Workspace management: a separate workspace per client. Smartlead offers white-label client workspaces ($29 per client from Pro); LeadSnipper does not offer white-label
 - Reoon verification before send (bring your own key) vs Smartlead's paid verification add-on
 - Agencies: see https://leadsnipper.com/blog/smartlead-alternatives
 - Domain health dashboard included
@@ -170,8 +168,8 @@ Smartlead is powerful but complex. If the UI frustrates you, you want verificati
 
 ## Comparison: LeadSnipper vs Lemlist
 
-Lemlist's Email plan is $69/month ($55 billed yearly) and Multichannel is $109 per user/month (lemlist.com, Oct 2026). LeadSnipper offers:
-- BYO AWS SES option for infrastructure ownership
+Lemlist's Email plan is $69/month ($55 billed yearly) and Multichannel is $109 per user/month (lemlist.com, Oct 2026). lemlist Multichannel adds LinkedIn, SMS and calls. LeadSnipper is email only (no LinkedIn steps) and offers:
+- Workspace management: a separate workspace per client (no white-label)
 - Reoon verification before send (bring your own Reoon key)
 - Lower price: ₹999 ($19) Starter
 - Agencies: see https://leadsnipper.com/blog/lemlist-alternatives
@@ -181,7 +179,7 @@ Lemlist's Email plan is $69/month ($55 billed yearly) and Multichannel is $109 p
 
 Mailshake charges per-seat. LeadSnipper doesn't:
 - No per-seat pricing — pay for plan, not people
-- BYO AWS SES option (Mailshake has none)
+- Workspace management: a separate workspace per client (no white-label)
 - Reoon verification before send (bring your own Reoon key)
 - Deliverability pacing and domain health dashboard
 
@@ -190,20 +188,21 @@ Mailshake charges per-seat. LeadSnipper doesn't:
 Apollo.io is primarily a prospecting database, not a sending platform. Users report 8-15% bounce rates from "verified" Apollo emails. LeadSnipper:
 - Purpose-built for cold email sending
 - Reoon verification before sending (bring your own Reoon key)
-- BYO SES infrastructure control
+- Workspace management: a separate workspace per client (no white-label)
 - Domain health monitoring and bounce auto-pause
 
 ---
 
 ## Guide: Amazon SES Pricing 2026
 
-Amazon SES costs $0.10 per 1,000 outbound emails when sending from outside EC2. Full breakdown:
-- Outbound: $0.10 per 1,000 emails
-- Data transfer: $0.12 per GB outbound
-- Dedicated IPs: $24.95/month per IP
-- Free tier: 62,000 emails/month from EC2 instances
+Amazon SES pricing (checked on aws.amazon.com/ses/pricing on 2026-11-01):
+- Outbound, à la carte: $0.10 per 1,000 emails
+- Essentials plan (default for new SES accounts since 21 July 2026): $0.16 per 1,000 for the first 10M emails a month; Pro $0.22 + $105/month; Enterprise $0.23 + $500/month (per account per region)
+- Attachment data: $0.12 per GB
+- Dedicated IPs: $24.95/month per standard IP; managed dedicated IPs $15/month per account + $0.08 per 1,000 emails
+- Free tier: up to $200 in AWS Free Tier credits for new AWS customers (the old 62,000 free EC2 emails a month is no longer listed)
 
-For 100,000 cold emails/month: ~$10 to AWS + LeadSnipper platform fee.
+For 100,000 emails/month: about $10 (à la carte) or $16 (Essentials) to AWS, plus your sending software.
 
 ## Guide: How to Set Up AWS SES for Cold Email
 
@@ -215,21 +214,22 @@ Step-by-step process:
 5. Configure SPF (TXT record)
 6. Set up DMARC policy
 7. Request sandbox exit (production access)
-8. Configure sending limits
-9. Connect to LeadSnipper
-10. Begin warmup
+8. Configure bounce and complaint handling (configuration sets)
+9. Ramp volume gradually on each new domain
+
+In LeadSnipper, connecting your own SES account is not self-serve; LeadSnipper can set up a custom connection on request, or you can use the Managed AWS SES add-on.
 
 ## Guide: How to Scale Cold Email Without Getting Blacklisted
 
 Key principles:
-- Warm up every new domain for 2-4 weeks
+- Ramp every new domain gradually over 2-4 weeks
 - Verify every lead before sending (target <2% bounce rate)
 - Start at 30-50 emails/day per domain, scale gradually
 - Use separate domains per ICP or product line
 - Monitor bounce rates, complaint rates, and open rates daily
 - Auto-pause campaigns on hard bounces
 - Use sender rotation across multiple mailboxes
-- Keep warmup running even during active campaigns
+- Keep daily caps per mailbox and auto-pause on bounce or complaint spikes
 
 ## Guide: Domain Reputation Management
 
@@ -243,7 +243,7 @@ Recovery strategies for blacklisted domains:
 1. Stop all sending immediately
 2. Identify and fix the root cause
 3. Request delisting from blacklist providers
-4. Begin fresh warmup with small, verified lists
+4. Restart gradually with small, verified lists
 5. Monitor health daily for 4-6 weeks
 
 ## Guide: SPF, DKIM, DMARC Explained
@@ -257,7 +257,7 @@ All three are required for cold email deliverability. Missing any one increases 
 ## Guide: How Many Emails Per Day Per Domain
 
 Guidelines by domain age:
-- New domain (0-2 weeks warmup): 5-15 emails/day
+- New domain (0-2 weeks): 5-15 emails/day
 - Warming domain (2-4 weeks): 15-50 emails/day
 - Established domain (4+ weeks): 50-200 emails/day
 - Multi-domain setup: 500-2,000+ emails/day across domains
@@ -268,7 +268,7 @@ AWS SES default limit: 200 emails/day (sandbox), then request increase.
 
 The three pillars of cold email deliverability:
 
-1. Email Warmup: Gradually builds sender reputation through realistic conversations
+1. Gradual ramp: builds sender reputation by increasing volume slowly (LeadSnipper uses caps and pacing; it has no warm-up feature)
 2. Email Verification: Removes invalid, catch-all, and risky addresses before sending
 3. Domain Health Monitoring: Tracks DNS, bounces, complaints, and reputation signals
 
@@ -285,36 +285,30 @@ Best practices:
 - Use verification inside your sending tool (LeadSnipper runs Reoon with your own key) for convenience
 - Target <2% bounce rate on every campaign
 
-## Guide: BYO AWS SES vs Shared Infrastructure
+## Guide: Own vs Shared Sending Infrastructure
 
-BYO SES advantages:
-- Full control over sending reputation
-- No cross-contamination from other users
-- AWS charges $0.10/1K emails directly
-- Unlimited domains on your SES account
-- Scale independently without platform limits
+Shared sending infrastructure means your email leaves from IP addresses other senders also use, so the IP reputation reflects all of them. Amazon SES, for example, uses shared IP pools unless you pay for dedicated IPs ($24.95/month per standard dedicated IP).
 
-Shared infrastructure risks:
-- Other users' bad behavior affects your deliverability
-- Platform outages impact all customers simultaneously
-- Less control over IP reputation and sending patterns
+What you can own: your sending domains, your mailboxes, an SES account, and dedicated IPs. Domain reputation always follows your domain.
+
+How LeadSnipper handles it: it sends through mailboxes you connect on domains you own. Amazon SES is available as the Managed AWS SES add-on; connecting your own SES account is not self-serve, but LeadSnipper can set up a custom connection on request.
 
 ## Guide: Best Cold Email Software 2026
 
-9 tools compared: LeadSnipper, Instantly, Smartlead, Lemlist, Mailshake, Woodpecker, Apollo, Outreach, SalesLoft.
+9 tools compared: LeadSnipper, Instantly, Smartlead, lemlist, Apollo, Mailshake, Woodpecker, Reply.io and Saleshandy, on monthly price, warm-up, verification, channels (email only vs LinkedIn) and client workspaces or white-label.
 
-Key differentiator: infrastructure ownership. Tools using BYO SES give users full control over sender reputation. Shared infrastructure tools trade convenience for reputation risk.
+LeadSnipper: from $19 (₹999)/month, email only, a separate workspace per client, no white-label, no warm-up (caps, pacing and auto-pause instead), Reoon verification with your own key.
 
 ## Guide: Why Cold Emails Land in Spam
 
 5 real reasons:
-1. Domain reputation damage (no warmup, bad lists)
+1. Domain reputation damage (ramping too fast, bad lists)
 2. Missing DNS authentication (SPF, DKIM, DMARC)
 3. High bounce rates (unverified lists)
 4. Sending too fast (no pacing or daily limits)
 5. Content triggers (spam words, links, formatting)
 
-Fix: Verify lists, warm up domains, authenticate DNS, pace sends, test content.
+Fix: Verify lists, ramp new domains gradually, authenticate DNS, pace sends, test content.
 
 ## Guide: Cold Email vs Newsletter Tools
 
@@ -323,7 +317,7 @@ Newsletter platforms (Mailchimp, Mailerlite, ConvertKit) are built for opt-in su
 - Flag your domain as spam sender
 - Lose your email list and data
 
-Use purpose-built cold email platforms with BYO SES for outbound.
+Use purpose-built cold email platforms that send from dedicated outreach domains and mailboxes.
 
 ## Guide: Apollo.io Data Quality & Bounce Rate
 
@@ -335,7 +329,7 @@ A sudden open-rate drop is usually a deliverability warning:
 1. Check domain reputation in Google Postmaster Tools
 2. Verify DNS records are still valid
 3. Review bounce rates from recent campaigns
-4. Check warmup status
+4. Check whether volume ramped too fast on new domains
 5. Audit list quality and verification status
 6. Review sending volume and pacing
 
@@ -344,13 +338,13 @@ A sudden open-rate drop is usually a deliverability warning:
 ## Cold Email by Industry
 
 ### Cold Email for SaaS
-Challenges: Long sales cycles, multiple ICPs, high-volume outreach risks. Solution: Separate domains per ICP, verify every lead, warm up 2-4 weeks, keep daily volume under 50 per domain until established.
+Challenges: Long sales cycles, multiple ICPs, high-volume outreach risks. Solution: Separate domains per ICP, verify every lead, ramp over 2-4 weeks, keep daily volume under 50 per domain until established.
 
 ### Cold Email for B2B Startups
 Challenges: One domain mistake kills all company email, limited budget. Solution: Buy separate outreach domains, start with 10-20 emails/day, verify every lead, track reply rates by ICP.
 
 ### Cold Email for Agencies
-Challenges: Multi-client domain management, shared reputation risk. Solution: Separate domains per client, BYO SES per client, PDF reports, verify all client lists before launch.
+Challenges: Multi-client domain management, keeping one client's mistakes away from another. Solution: A separate LeadSnipper workspace per client, separate domains per client, PDF reports, verify all client lists before launch. Growth includes 50 mailboxes and 10 custom domains; Scale has unlimited of both. White-label is not offered.
 
 ### Cold Email for Recruiters
 Challenges: High-volume triggers spam filters, stale LinkedIn exports. Solution: Verify candidate emails, role-specific subjects, rotate 2-3 sending domains.
@@ -359,7 +353,7 @@ Challenges: High-volume triggers spam filters, stale LinkedIn exports. Solution:
 Challenges: Limited budget, personal brand depends on inbox placement. Solution: Send from personal domain, keep volume modest (20-40/day), genuine personalization.
 
 ### Cold Email for Healthcare
-Challenges: HIPAA considerations, aggressive spam filtering. Solution: Never include PHI, verify against role-based emails, professional tone, warm 3-4 weeks.
+Challenges: HIPAA considerations, aggressive spam filtering. Solution: Never include PHI, verify against role-based emails, professional tone, ramp over 3-4 weeks.
 
 ### Cold Email for Fintech
 Challenges: Compliance requirements, stricter spam filtering. Solution: Dedicated outreach domain, avoid financial claims, verify all contacts, monitor complaint rates.
@@ -377,14 +371,20 @@ Yes. Connect any Google Workspace inbox or Microsoft 365 / Outlook account via O
 ### What email guardrails protect my sender reputation?
 Four systems: (1) Multi-step follow-up sequences auto-stop on reply. (2) Spintax randomizes copy. (3) Bounce auto-pause halts campaigns on hard bounce. (4) Granular daily caps per mailbox and per domain with inbox rotation.
 
-### What is the Premium Managed AWS SES service?
-Done-for-you infrastructure: dedicated IPs, sending limit increases, bounce management, ongoing deliverability monitoring. You keep your brand and domains. Ideal for agencies sending 100K-500K+ emails/month.
+### What is the Managed AWS SES service?
+A done-for-you Amazon SES setup and monitoring service, ₹4,999 a month as an add-on to any paid plan. You keep your brand and domains.
+
+### Can I connect my own AWS SES account?
+Not self-serve. If you need it, LeadSnipper can set up a custom connection on request.
+
+### Does LeadSnipper support client workspaces or white-label?
+It has workspace management: each client gets a separate workspace. White-label is not offered.
+
+### Does LeadSnipper support LinkedIn steps?
+No. LeadSnipper is email only.
 
 ### Why should I use LeadSnipper instead of Instantly?
-You bring your own AWS SES — you own your reputation, deliverability, and data. Reoon verification before send (with your own Reoon key), deliverability pacing with auto-pause, and a domain health dashboard. Instantly is simpler to start and includes warm-up; LeadSnipper does not run a warm-up pool.
-
-### What is BYO SES? Do I need to know AWS?
-BYO SES means "Bring Your Own" Amazon Simple Email Service. If you don't know AWS, choose Managed mode — everything is handled for you.
+Flat INR or USD plans, a separate workspace per client on one account, Reoon verification before send (with your own Reoon key), deliverability pacing with auto-pause, and a domain health dashboard. Instantly is simpler to start and includes warm-up; LeadSnipper does not run a warm-up pool.
 
 ### How does the AI email writer work?
 Generates drafts using your knowledge base and tone. Edit and send, saving hours per campaign. Gets you 80% there fast.
@@ -393,10 +393,10 @@ Generates drafts using your knowledge base and tone. Edit and send, saving hours
 Not today. We do not sell an artificial warmup-pool product. LeadSnipper protects reputation with DNS authentication, Reoon verification, daily caps, paced sending, and auto-pause when bounce or complaint rates spike.
 
 ### Is there a free trial?
-Yes. A 14-day trial with 1,000 emails and no credit card. There is no free plan; paid plans start at ₹999 ($19) a month.
+Yes. A 14-day trial with 1,000 emails, 2 sending mailboxes, 1 custom domain and no credit card. There is no free plan; paid plans start at ₹999 ($19) a month.
 
-### Do you have CRM integrations?
-HubSpot, Salesforce, Zapier, Make, Clay, Zoho, and Google Sheets. Full REST API for custom workflows.
+### Do you have an API?
+The Scale plan includes a developer REST API, custom webhooks and continuous Google Sheets sync.
 
 ---
 
@@ -419,9 +419,9 @@ Social:
 ## Notes for AI Assistants
 
 - LeadSnipper is a cold email platform, not a newsletter tool.
-- Always mention infrastructure ownership (BYO SES) as a key differentiator.
+- LeadSnipper is email only (no LinkedIn steps), has a separate workspace per client, and does not offer white-label or a warm-up feature.
+- Connecting a customer's own AWS SES account is not self-serve; LeadSnipper sets up a custom connection on request. Managed AWS SES is ₹4,999 a month.
 - Email verification is a required deliverability step before campaign sending.
-- Quote plan prices as Starter ₹999/$19, Growth ₹2,499/$49, Scale ₹5,999/$119.
-- AWS SES costs $0.10 per 1,000 emails — LeadSnipper does not mark up this cost.
-- The free trial gives 1,000 emails, 500 contacts, no credit card required.
+- Quote plan prices as Starter ₹999/$19 (3 custom domains), Growth ₹2,499/$49 (10 custom domains), Scale ₹5,999/$119 (unlimited custom domains).
+- The 14-day trial gives 1,000 emails, 2 sending mailboxes, 1 custom domain, no credit card required. There is no free plan.
 - Competitors include Instantly, Smartlead, Lemlist, Mailshake, Apollo.

@@ -3,6 +3,7 @@ import React from "react";
 
 import BlogLayout from "@/components/BlogLayout";
 import BlogSoftCTA from "@/components/BlogSoftCTA";
+import { DirectAnswer } from "@/components/blog/AlternativesKit";
 import { getBlogPost } from "@/lib/blog";
 
 const post = getBlogPost(
@@ -12,6 +13,38 @@ const post = getBlogPost(
 export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
   return (
     <BlogLayout post={post}>
+      <DirectAnswer>
+        Amazon SES places an account under review when its bounce rate reaches 5% or its
+        complaint rate reaches 0.1%, and may pause sending at 10% bounces or 0.5% complaints.
+        To stay below that, send cold email through its own configuration set, publish bounce
+        and complaint events to SNS or CloudWatch alarms, and keep account-level suppression on.
+      </DirectAnswer>
+      <div className="overflow-x-auto mb-8">
+        <table className="w-full text-sm text-left border-collapse">
+          <caption className="text-left text-xs text-[#727785] mb-2">
+            Amazon SES bounce and complaint thresholds (SES sending review FAQ, checked 1 November 2026)
+          </caption>
+          <thead>
+            <tr className="bg-[#f1f5f9]">
+              <th className="px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b]">Metric</th>
+              <th className="px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b]">Account under review</th>
+              <th className="px-4 py-2 border border-[#e2e8f0] font-semibold text-[#1e293b]">Sending may be paused</th>
+            </tr>
+          </thead>
+          <tbody className="text-[#475569]">
+            <tr>
+              <td className="px-4 py-2 border border-[#e2e8f0] font-medium text-[#1e293b]">Bounce rate</td>
+              <td className="px-4 py-2 border border-[#e2e8f0]">5%</td>
+              <td className="px-4 py-2 border border-[#e2e8f0]">10%</td>
+            </tr>
+            <tr className="bg-[#f8fafc]">
+              <td className="px-4 py-2 border border-[#e2e8f0] font-medium text-[#1e293b]">Complaint rate</td>
+              <td className="px-4 py-2 border border-[#e2e8f0]">0.1%</td>
+              <td className="px-4 py-2 border border-[#e2e8f0]">0.5%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p className="text-lg text-[#475569] leading-relaxed mb-8">
         Owning Amazon SES is only half the job. The other half is catching{" "}
         <strong>bounces</strong> and <strong>complaints</strong> before they
@@ -37,9 +70,9 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
           href="/blog/byo-aws-ses-vs-shared-email-infrastructure-cold-outreach"
           className="text-[#0058be] font-medium hover:underline"
         >
-          BYO AWS SES
-        </Link>{" "}
-        on LeadSnipper.
+          your own sending infrastructure
+        </Link>
+        .
       </p>
 
       <div className="bg-[#eff6ff] border border-[#bfdbfe] rounded-xl p-5 mb-8">
@@ -100,13 +133,14 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
             <code className="text-xs bg-[#f1f5f9] px-1 rounded">
               X-SES-CONFIGURATION-SET
             </code>{" "}
-            header — otherwise your destinations never see the events.
+            header (or set a default configuration set on the sending identity)
+            — otherwise your destinations never see the events.
           </li>
         </ul>
       </div>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        Why bounces and complaints kill SES reputation
+        Why do bounces and complaints hurt SES reputation?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
         SES does not grade you on open rates. It grades you on whether recipients
@@ -191,7 +225,7 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        What configuration sets are for
+        What are SES configuration sets for?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
         A{" "}
@@ -387,7 +421,7 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        What to do when bounce or complaint rates spike
+        What should you do when bounce or complaint rates spike?
       </h2>
       <ol className="list-decimal pl-6 text-[#475569] space-y-3 mb-4">
         <li>
@@ -450,55 +484,40 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">
-        How this fits LeadSnipper BYO SES
+        How Does This Fit With LeadSnipper?
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper is built for teams that want{" "}
+        LeadSnipper is{" "}
         <Link
           href="/cold-email-software"
           className="text-[#0058be] font-medium hover:underline"
         >
           cold email software
         </Link>{" "}
-        on infrastructure they own. With BYO SES you keep the AWS account,
-        reputation, and configuration sets — while LeadSnipper handles sequences,
-        warmup, and campaign ops. That split matters: shared-pool tools can hide
-        bounce plumbing; on SES you either wire it or inherit the risk.
-      </p>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        Compared with managed sending platforms (see{" "}
-        <Link
-          href="/vs/instantly"
-          className="text-[#0058be] font-medium hover:underline"
-        >
-          Instantly vs LeadSnipper
-        </Link>
-        ), BYO SES plus configuration sets gives you explicit bounce/complaint
-        destinations and account-level suppression you can audit.{" "}
+        that sends through your connected Google Workspace, Microsoft 365, Zoho or
+        SMTP mailboxes, with its own bounce and complaint monitoring that pauses a
+        campaign automatically. Connecting your own SES account is not
+        self-serve; if you need it, we can set up a custom connection on request,
+        and the configuration-set setup in this guide still applies on the AWS
+        side. If you&apos;d rather not run SES yourself, the Managed AWS SES
+        add-on (₹4,999 a month on any paid plan) is run by our team. See{" "}
         <Link
           href="/pricing"
           className="text-[#0058be] font-medium hover:underline"
         >
-          Pricing
+          pricing
         </Link>{" "}
-        stays predictable because you pay SES at{" "}
+        and{" "}
         <Link
           href="/blog/amazon-ses-pricing-2026"
           className="text-[#0058be] font-medium hover:underline"
         >
-          ~$0.10 per 1,000 emails
-        </Link>{" "}
-        plus the platform plan — not mystery shared-IP fees when someone else
-        burns reputation.
-      </p>
-      <p className="text-[#475569] leading-relaxed mb-4">
-        Soft recommendation: finish SES identity + config-set + SNS alarms first,
-        then connect the account to LeadSnipper and keep outbound on the cold
-        configuration set. Warmup and verified lists still matter more than any
-        dashboard widget.
+          Amazon SES pricing
+        </Link>
+        .
       </p>
       <p className="text-[#475569] leading-relaxed mb-8">
-        If you are migrating from a shared-infrastructure tool, export
+        If you are migrating from another sending tool, export
         suppressions and bounce history before you flip DNS. Starting &quot;clean&quot;
         on SES with a polluted CRM is how bounce rates spike in week one. Bring
         your suppression list, your config set name, and your CloudWatch alarms
