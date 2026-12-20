@@ -20,8 +20,7 @@ export default function Footer() {
 
   const footerLinks = {
     Products: [
-      { label: "LeadSnipper", href: "/LeadSnipper" },
-      // { label: "SocialSnipper", href: "/products/socialsnipper" },
+      { label: "LeadSnipper", href: "/" },
       { label: "Pricing", href: "/pricing" },
       { label: "Cost Calculator", href: "/savings-calculator" },
     ],
@@ -45,8 +44,8 @@ export default function Footer() {
       { label: "Blog", href: "/blog" },
       { label: "Deliverability Checker", href: "/tools/email-deliverability-checker" },
       { label: "Sending Limit Calculator", href: "/tools/cold-email-sending-limit-calculator" },
-      { label: "SaaS Cold Email", href: "/cold-email-for/saas" },
-      { label: "Agency Cold Email", href: "/cold-email-for/agencies" },
+      { label: "Selling to SaaS Clients", href: "/cold-email-for/saas" },
+      { label: "Agency Client Email", href: "/cold-email-for/agencies" },
       { label: "Cost Calculator", href: "/savings-calculator" },
       { label: "Contact", href: "/contact" },
     ],
@@ -76,10 +75,10 @@ export default function Footer() {
         >
           <div>
             <h4 className="font-heading font-semibold text-[17px] text-[#131b2e]">
-              Get the outbound playbook.
+              Get the client-campaign notes.
             </h4>
             <p className="text-sm text-[#727785] mt-1">
-              Deliverability guides + AI outbound insights. Every other week.
+              List checks, mailbox caps, and bounce pauses. Every other week.
             </p>
           </div>
           <form
@@ -111,7 +110,7 @@ export default function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
           viewport={{ once: true }}
-          className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 pb-12"
+          className="grid grid-cols-2 gap-8 pb-12 md:grid-cols-3 lg:grid-cols-7"
         >
           {/* Brand Column (spans 2) */}
           <div className="col-span-2 pr-8">
@@ -124,7 +123,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-[#727785] leading-relaxed max-w-[220px] mb-6">
-              We build and operate AI-powered outbound systems.
+              Cold email for agencies and recruiters selling to clients abroad.
             </p>
             <div className="flex gap-3">
               {/* Social media links with SEO best practices:

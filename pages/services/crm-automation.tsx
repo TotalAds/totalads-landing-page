@@ -5,50 +5,51 @@ export default function CRMAutomationService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "CRM Automation & Integration — LeadSnipper | Turn Your CRM Into a Revenue Engine",
-        description: "Auto-scoring, auto-routing, auto-follow-ups. We connect your entire sales stack so your CRM becomes a real-time revenue engine, not a data graveyard.",
+        title: "Client Workspace Setup for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Keep each client's mailboxes, lists and campaigns in a separate LeadSnipper workspace. Setup help for agencies and recruiters selling to clients abroad.",
         canonical: "https://leadsnipper.com/services/crm-automation",
       }}
-      badge="CRM Automation"
-      headline="Your CRM should close deals."
-      headlineAccent="Not just store data."
-      subtitle="Auto-scoring, auto-routing, auto-follow-ups. We connect your entire sales stack so your CRM becomes a real-time revenue engine, not a data graveyard."
+      badge="Client workspaces"
+      headline="One client."
+      headlineAccent="One workspace."
+      subtitle="Agencies and recruiters keep each client's mailboxes, lists and campaigns separate. Email only, with no white-label."
       problem={{
-        heading: "Your CRM has 10,000 contacts",
-        headingAccent: "and nobody trusts the data.",
+        heading: "Mixed client sending",
+        headingAccent: "is how domains get burned.",
         body: [
-          "Reps don't update it. Leads fall through cracks. Your pipeline report is a fiction because the source of truth is a mess.",
-          "You bought a CRM to drive revenue. Instead, it's an expensive spreadsheet that nobody uses properly.",
-          "The fix isn't training — it's automation. When the CRM updates itself, routes leads automatically, and triggers follow-ups without human input, adoption becomes effortless.",
+          "When several clients share one pile of mailboxes and lists, one bad campaign can take another client's sending with it.",
+          "LeadSnipper workspace management keeps each client in a separate workspace. White-label is not offered.",
+          "This is workspace setup, not CRM scoring, auto-routing, or a sales pipeline product.",
         ],
       }}
       features={[
-        { icon: "🔗", title: "CRM Workflow Design", desc: "Custom deal stages, automation rules, and pipeline logic designed around your actual sales process — not generic templates." },
-        { icon: "⚙️", title: "API Integrations", desc: "Connect your CRM to email, calendar, Slack, billing, and support tools. One source of truth, zero manual syncing." },
-        { icon: "🧠", title: "Lead Scoring Models", desc: "AI-powered scoring that evolves with your data. Hot leads get surfaced. Cold leads get nurtured. Nothing gets lost." },
-        { icon: "📊", title: "Automated Reporting", desc: "Real-time dashboards and weekly reports generated automatically. No more end-of-week data scrambles." },
-        { icon: "🔄", title: "Auto-Routing", desc: "Leads assigned to the right rep based on territory, deal size, product interest, or custom rules — instantly." },
-        { icon: "📧", title: "Trigger Sequences", desc: "Automatic follow-up sequences triggered by CRM events — deal stage changes, form fills, inactivity alerts." },
+        { icon: "🗂️", title: "Separate workspaces", desc: "Keep each client's mailboxes, lists and campaigns in their own workspace." },
+        { icon: "📬", title: "Client mailboxes", desc: "Connect the Google Workspace, Microsoft 365, Zoho or SMTP accounts that client uses." },
+        { icon: "✅", title: "List verification", desc: "Verify that client's list with your own Reoon key before launch." },
+        { icon: "📉", title: "Mailbox limits", desc: "Cap every mailbox in that workspace so one inbox does not carry the campaign." },
+        { icon: "⏸️", title: "Bounce pause", desc: "Pause that campaign when bounces or complaints climb, without mixing other clients in." },
+        { icon: "📄", title: "Campaign reports", desc: "Analytics and PDF reports on eligible plans, so a client update is not a pile of screenshots." },
       ]}
       process={[
-        { step: "01", title: "CRM Audit", desc: "Deep analysis of your current CRM setup, data quality, and workflow gaps." },
-        { step: "02", title: "Architecture Design", desc: "Custom workflow blueprint with deal stages, scoring rules, and integration map." },
-        { step: "03", title: "Build & Integrate", desc: "Full implementation with API connections, data migration, and automation rules." },
-        { step: "04", title: "Train & Optimize", desc: "Team onboarding and monthly optimization to keep the system performing." },
+        { step: "01", title: "Create the workspace", desc: "Give the client a separate workspace before mailboxes or lists go in." },
+        { step: "02", title: "Connect sending", desc: "Connect that client's mailboxes and domains." },
+        { step: "03", title: "Verify and cap", desc: "Verify the list and set daily limits before the first send." },
+        { step: "04", title: "Report", desc: "Share campaign analytics or a PDF report on eligible plans." },
       ]}
       results={[
-        "↑ 2.5x lead-to-meeting conversion rate",
-        "↓ Manual CRM entry reduced to zero",
-        "↑ 100% lead follow-up coverage",
-        "↓ 80% reduction in data entry time",
-        "↑ Real-time pipeline accuracy",
-        "↑ Rep adoption from ~40% to 95%+",
+        "Separate workspace per client",
+        "No white-label",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "Email only",
       ]}
       faqs={[
-        { q: "Which CRMs do you work with?", a: "HubSpot, Salesforce, Pipedrive, and Zoho are our primary platforms. We also work with custom CRMs built on Airtable, Notion, or bespoke systems." },
-        { q: "Will we lose any existing data?", a: "Never. We run data audits and backups before any migration. Existing contacts, deals, and history are preserved and cleaned." },
-        { q: "How long does the full setup take?", a: "Basic CRM automation: 2-3 weeks. Full integration with multiple tools: 4-6 weeks. Complex enterprise setups: 6-8 weeks." },
-        { q: "Do you provide ongoing support?", a: "Yes. We offer monthly optimization retainers to keep your CRM automation running smoothly and evolving with your process." },
+        { q: "Do you offer white-label?", a: "No. Workspaces stay under the LeadSnipper brand." },
+        { q: "Is this a CRM?", a: "No. LeadSnipper is cold email software. Workspace management keeps each client separate." },
+        { q: "Can recruiters use this for candidates?", a: "LeadSnipper is for recruiters selling to clients, not candidate mass mail." },
+        { q: "Do you find leads?", a: "No. You bring your own list." },
       ]}
     />
   );

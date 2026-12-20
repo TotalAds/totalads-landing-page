@@ -7,8 +7,8 @@ export default function EmailDeliverabilityPage() {
     <FeatureLandingPage
       pageKey="emailDeliverability"
       eyebrow="Email Deliverability Tool"
-      headline="Email deliverability tool for better inbox placement"
-      subheadline="Monitor SPF, DKIM, DMARC, bounce rates, complaint signals, and blacklist status in one dashboard. Fix deliverability issues before they destroy your campaigns."
+      headline="Email deliverability for client domains"
+      subheadline="For agencies and recruiters selling to clients abroad: monitor SPF, DKIM, DMARC, bounce rates and complaint signals, then pause a campaign before a client domain is burned."
       problemTitle="You can't fix deliverability problems you can't see"
       problemDescription="Most cold email senders discover deliverability problems after open rates crash. By then, domain reputation is damaged and recovery takes weeks. Without real-time monitoring, DNS misconfigurations, bounce spikes, and blacklist hits go unnoticed."
       outcomes={[

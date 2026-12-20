@@ -162,11 +162,10 @@ export default function ComparisonPage({
                 {headline}
               </h1>
               <SpeakableAnswer>
-                {competitor} and LeadSnipper both send cold email, but LeadSnipper is the
-                email-only option built for agencies that need separate client workspaces,
-                Reoon verification before send, per-mailbox daily caps and automatic pause
-                on bounce or complaint spikes. LeadSnipper plans are $19, $49 and $119 a
-                month (₹999, ₹2,499 and ₹5,999). {subheadline}
+                {competitor} and LeadSnipper both send cold email. LeadSnipper is built for
+                agencies and recruiters selling to clients abroad: verify every list, limit
+                every mailbox, and pause a campaign when bounces or complaints climb.
+                Plans are $19, $49 and $119 a month (₹999, ₹2,499 and ₹5,999). {subheadline}
               </SpeakableAnswer>
               <LastUpdated className="mt-4" />
               {alternativesLink && (
@@ -221,14 +220,14 @@ export default function ComparisonPage({
                   <p className="text-xs font-heading font-semibold text-[#0058be] mb-2">LeadSnipper</p>
                   <p className="text-2xl font-heading font-extrabold text-[#131b2e]">From $19/mo</p>
                   <p className="text-xs text-[#424754] mt-1.5 leading-relaxed">
-                    Email only. Separate client workspaces, mailbox caps, pre-send
-                    verification (your own Reoon key) and auto-pause. No white-label.
+                    For agencies and recruiters. Verify the list, cap every mailbox,
+                    auto-pause on bounce spikes. No white-label.
                   </p>
                 </div>
               </div>
               <div className="rounded-xl border border-[#c2c6d6]/20 bg-white/70 p-4">
                 <p className="font-heading font-semibold text-[13px] text-[#131b2e] mb-2">
-                  Why teams compare both
+                  Why agencies and recruiters compare both
                 </p>
                 <p className="text-xs text-[#727785] leading-relaxed">{competitorSummary}</p>
               </div>
@@ -283,11 +282,12 @@ export default function ComparisonPage({
                   LeadSnipper
                 </span>
                 <h2 id="why-leadsnipper" className="font-heading font-bold text-xl text-[#131b2e] mt-3 mb-5">
-                  Why do teams choose LeadSnipper instead?
+                  Why do agencies and recruiters choose LeadSnipper instead?
                 </h2>
                 <p className="text-sm text-[#424754] leading-relaxed mb-4">
-                  Teams choose LeadSnipper instead when they send email only and want
-                  verification, mailbox caps and auto-pause inside the sending flow.
+                  Agencies and recruiters selling to clients abroad choose LeadSnipper
+                  when they send email only and want verification, mailbox caps and
+                  auto-pause inside the sending flow.
                 </p>
                 <ul className="space-y-3">
                   {leadsnipperWins.map((item) => (
@@ -389,9 +389,9 @@ export default function ComparisonPage({
               <p className="text-body-md text-[#727785] mt-4 leading-relaxed">
                 A comparison page should help you make a clean decision. If you
                 only need a quick starter tool, {competitor} may be enough. If
-                you send email only and care about cost, verified leads, sender
-                reputation and keeping each client in its own workspace, LeadSnipper
-                is built for that workflow.
+                you are an agency or recruiter selling to clients abroad and you
+                send email only, LeadSnipper is built for that workflow: verified
+                leads, mailbox caps, and a separate workspace per client.
               </p>
               <Link
                 href={`/savings-calculator?tool=${competitor.toLowerCase()}`}
@@ -514,13 +514,13 @@ export default function ComparisonPage({
                 {pageConfig.title}
               </span>
               <h2 className="font-heading font-bold text-headline-md text-[#131b2e] mt-4 mb-3">
-                Send cold email on infrastructure{" "}
-                <span className="font-display italic text-[#0058be]">you control.</span>
+                Send your next client campaign{" "}
+                <span className="font-display italic text-[#0058be]">with a safety net.</span>
               </h2>
               <p className="text-sm text-[#727785] mb-6 max-w-lg mx-auto">
-                Start a 14-day trial with 1,000 emails, 2 mailboxes and 1 custom
-                domain. Verify leads before launch and see whether LeadSnipper&apos;s
-                safeguards fit your outbound stack.
+                For agencies and recruiters selling to clients abroad. Verify the
+                list, limit every mailbox, and pause when bounces climb. Start a
+                14-day trial with 1,000 emails, 2 mailboxes and 1 custom domain.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <Link

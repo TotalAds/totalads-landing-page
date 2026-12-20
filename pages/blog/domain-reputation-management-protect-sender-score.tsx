@@ -334,7 +334,7 @@ export default function DomainReputationManagement() {
         consistently land in the inbox.
       </p>
       <p className="text-[#475569] leading-relaxed">
-        LeadSnipper was built for this exact workflow: verify your lists before
+        LeadSnipper is built for agencies and recruiters selling to clients abroad: verify your lists before
         sending, cap and pace volume per mailbox, auto-pause on bounce or
         complaint spikes, and monitor health in one dashboard.{" "}
         <Link

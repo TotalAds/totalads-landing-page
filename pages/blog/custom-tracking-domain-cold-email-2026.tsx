@@ -556,7 +556,7 @@ export default function CustomTrackingDomainColdEmail2026() {
         Where LeadSnipper fits
       </h2>
       <p className="text-[#475569] leading-relaxed mb-4">
-        LeadSnipper is an email-only cold outreach platform that sends from
+        LeadSnipper is cold email software for agencies and recruiters that sends from
         mailboxes and domains you own, with daily caps, pacing, pre-send
         verification and bounce/complaint auto-pause. It does not include a
         warm-up feature. Amazon SES is available as a Managed AWS SES add-on or

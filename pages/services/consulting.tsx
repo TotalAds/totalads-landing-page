@@ -5,51 +5,52 @@ export default function ConsultingService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "Startup Tech Consulting — LeadSnipper | Fractional CTO for Growing Teams",
-        description: "Stack decisions, hiring roadmaps, architecture reviews, and build-vs-buy analysis. Fractional CTO perspective before you commit $50K+ to the wrong path.",
+        title: "Campaign Setup Walkthrough for Agencies and Recruiters | LeadSnipper",
+        description:
+          "A walkthrough for agencies and recruiters selling to clients abroad: mailboxes, list verification, mailbox limits, and bounce pauses.",
         canonical: "https://leadsnipper.com/services/consulting",
       }}
-      badge="Tech Consulting"
-      headline="Before you hire 5 engineers,"
-      headlineAccent="talk to one who's shipped."
-      subtitle="Fractional CTO perspective. Stack decisions, hiring roadmaps, architecture reviews, and build-vs-buy analysis — before you commit $50K+ to the wrong path."
+      badge="Setup walkthrough"
+      headline="Walk through the campaign"
+      headlineAccent="before the first send."
+      subtitle="For agencies and recruiters selling to clients abroad. Review mailboxes, the list, daily caps, and bounce limits before a client domain is at risk."
       accentColor="#131b2e"
       problem={{
-        heading: "You're about to make a $50K decision",
-        headingAccent: "based on a blog post.",
+        heading: "The first send is where",
+        headingAccent: "client domains get burned.",
         body: [
-          "Should you build or buy? Hire senior or junior? Use React or Flutter? Go serverless or containers? The internet has opinions. Your investors have opinions. Everyone has opinions.",
-          "But nobody in the room has actually shipped a product at your stage, with your constraints, in your market.",
-          "A fractional CTO gives you the technical leadership you need — without the $250K salary. Strategic guidance when it matters most.",
+          "A new client campaign often starts with a mixed list, unconnected mailboxes, and no daily cap.",
+          "A walkthrough covers verification, mailbox limits, and the bounce pause, so the first campaign has a safety net.",
+          "LeadSnipper does not source leads, book meetings, or run LinkedIn steps. You bring the list and send email.",
         ],
       }}
       features={[
-        { icon: "🔍", title: "Technical Audit", desc: "Comprehensive review of your current codebase, infrastructure, and technical debt. Honest assessment, no sugarcoating." },
-        { icon: "🏗️", title: "Architecture Review", desc: "System design evaluation for scalability, security, and maintainability. We identify risks before they become expensive." },
-        { icon: "👥", title: "Hiring Roadmap", desc: "Who to hire, when to hire, and how to evaluate technical candidates. Avoid expensive mis-hires." },
-        { icon: "🧮", title: "Build vs. Buy Analysis", desc: "Data-driven framework for deciding when to build custom software vs. adopting existing tools." },
-        { icon: "📞", title: "Monthly Advisory", desc: "Regular calls to discuss technical decisions, review progress, and adjust strategy as your company evolves." },
-        { icon: "📋", title: "Vendor Evaluation", desc: "Objective assessment of third-party tools, agencies, and platforms. We have no vendor affiliations." },
+        { icon: "📬", title: "Mailbox review", desc: "Check Google Workspace, Microsoft 365, Zoho or SMTP mailboxes before they send." },
+        { icon: "✅", title: "List review", desc: "Confirm Reoon verification runs with your own Reoon key before launch." },
+        { icon: "📉", title: "Cap review", desc: "Set daily limits and delays so one inbox does not carry the whole campaign." },
+        { icon: "⏸️", title: "Pause review", desc: "Set bounce and complaint limits, and confirm a paused campaign stays paused until you acknowledge it." },
+        { icon: "🗂️", title: "Workspace review", desc: "Keep each client's mailboxes, lists and campaigns in a separate workspace." },
+        { icon: "🛠️", title: "Setup blockers", desc: "Call out Google Workspace, inbox connections, Microsoft account blocks, or Managed AWS SES if they are in the way." },
       ]}
       process={[
-        { step: "01", title: "Discovery Call", desc: "60-minute deep-dive into your company, product, technical challenges, and goals." },
-        { step: "02", title: "Technical Audit", desc: "Comprehensive review of codebase, architecture, processes, and team structure." },
-        { step: "03", title: "Strategic Report", desc: "Detailed recommendations with prioritized action items and timeline." },
-        { step: "04", title: "Ongoing Advisory", desc: "Monthly calls, async support, and decision reviews as needed." },
+        { step: "01", title: "Share the setup", desc: "Bring the client, the list, the mailboxes and the domains you plan to send from." },
+        { step: "02", title: "Check safeguards", desc: "Review verification, caps, and bounce limits against the campaign you want to run." },
+        { step: "03", title: "Fix blockers", desc: "Connect inboxes, check DNS, and sort setup issues before launch." },
+        { step: "04", title: "Launch", desc: "Start the campaign with a pause in place if bounces climb." },
       ]}
       results={[
-        "↓ $50K+ in prevented tech debt",
-        "↑ Confident technical decisions",
-        "↓ 3-6 months saved on hiring mistakes",
-        "↑ Architecture ready for 10x growth",
-        "↓ Reduced vendor lock-in risk",
-        "↑ Clear technical roadmap for next 12 months",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "Separate workspace per client",
+        "Email only",
+        "You bring your own leads",
       ]}
       faqs={[
-        { q: "Is this a replacement for a full-time CTO?", a: "For early-stage startups (pre-Series A), yes — it provides CTO-level guidance at a fraction of the cost. Post-Series A, it's typically a bridge until you hire full-time, or a complement to a less experienced tech lead." },
-        { q: "How much time do you commit?", a: "Advisory packages start at 4 hours/month. More intensive engagements (technical audits, architecture redesigns) are scoped separately." },
-        { q: "What industries do you know best?", a: "B2B SaaS, marketplaces, and developer tools. We've shipped products in email infrastructure, HR tech, fintech, and e-commerce." },
-        { q: "Do you write code?", a: "Not in advisory mode. If code needs to be written, we can scope that as a separate development engagement or help you hire the right engineers." },
+        { q: "Is this fractional CTO consulting?", a: "No. This is a LeadSnipper setup walkthrough for agencies and recruiters." },
+        { q: "Do you find leads or book meetings?", a: "No. You bring the list and run the outreach. We help the client domain stay safe." },
+        { q: "Does the walkthrough guarantee inbox placement?", a: "No. Verification, caps and a bounce pause lower risk. No tool can honestly guarantee the inbox." },
+        { q: "How do I book it?", a: "Use the walkthrough calendar link, or send a message from the contact page." },
       ]}
     />
   );

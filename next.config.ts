@@ -149,6 +149,16 @@ const nextConfig: NextConfig = {
         destination: "/blog/how-to-set-up-aws-ses-for-cold-email-step-by-step",
         permanent: true,
       },
+      {
+        source: "/LeadSnipper",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/products/leadsnipper",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };

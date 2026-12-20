@@ -7,8 +7,8 @@ export default function AiColdEmailGeneratorPage() {
     <FeatureLandingPage
       pageKey="aiColdEmailGenerator"
       eyebrow="AI Cold Email Software"
-      headline="AI cold email software that writes and sends at scale"
-      subheadline="Generate personalized cold email drafts with AI, A/B test subject lines, and send through your connected mailboxes with Reoon verification before send and deliverability pacing — so AI-powered copy actually reaches the inbox."
+      headline="AI cold email for agencies and recruiters"
+      subheadline="Write client outreach with AI, then send it the LeadSnipper way: verify the list, limit every mailbox, and pause when bounces climb. Built for agencies and recruiters selling to clients abroad."
       problemTitle="AI-generated emails fail when deliverability is an afterthought"
       problemDescription="AI can write great cold email copy, but if your domain isn't authenticated, your list isn't verified, and your DNS isn't configured — the best AI copy lands in spam. Most AI email tools ignore the infrastructure layer entirely."
       outcomes={[

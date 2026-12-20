@@ -20,6 +20,12 @@ interface IndustryLandingPageProps {
 export default function IndustryLandingPage({
   industry,
 }: IndustryLandingPageProps) {
+  const buyerLabel =
+    industry.slug === "recruiters"
+      ? "recruiters"
+      : industry.slug === "agencies"
+        ? "agencies"
+        : `agencies selling to ${industry.name} clients`;
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -121,10 +127,10 @@ export default function IndustryLandingPage({
       <section className="py-20 section-warm border-t border-[#c2c6d6]/20">
         <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
           <h2 id="challenges" className="font-heading font-bold text-headline-md text-[#131b2e] mb-4">
-            What challenges do {industry.name} teams face with cold email?
+            What challenges do {buyerLabel} face with cold email?
           </h2>
           <p className="text-body-md text-[#424754] leading-relaxed mb-6">
-            {industry.name} teams face the challenges below when they send cold email
+            {buyerLabel.charAt(0).toUpperCase() + buyerLabel.slice(1)} face the challenges below when they send cold email
             without verification, mailbox caps and domain-health monitoring. LeadSnipper
             addresses each one inside the sending flow.
           </p>
@@ -145,12 +151,11 @@ export default function IndustryLandingPage({
       <section className="py-20 section-blue border-t border-[#c2c6d6]/20">
         <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
           <h2 id="sample-sequence" className="font-heading font-bold text-headline-md text-[#131b2e] mb-4">
-            What does a sample cold email sequence for {industry.name} look like?
+            What does a sample cold email sequence for {buyerLabel} look like?
           </h2>
           <p className="text-body-md text-[#424754] leading-relaxed mb-6">
-            A sample {industry.name} sequence opens with a specific observation, follows
-            up once with proof, and stops instead of blasting. The two emails below show
-            that shape.
+            A sample sequence for {buyerLabel} opens with a specific observation, follows
+            up once with proof, and stops instead of blasting.
           </p>
           <div className="space-y-4">
             {industry.sampleSequence.map((email, i) => (
@@ -176,10 +181,10 @@ export default function IndustryLandingPage({
       <section className="py-20 section-warm border-t border-[#c2c6d6]/20">
         <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
           <h2 id="deliverability-tips" className="font-heading font-bold text-headline-md text-[#131b2e] mb-4">
-            How do {industry.name} teams protect deliverability?
+            How do {buyerLabel} protect deliverability?
           </h2>
           <p className="text-body-md text-[#424754] leading-relaxed mb-6">
-            {industry.name} teams protect deliverability by authenticating every domain
+            {buyerLabel.charAt(0).toUpperCase() + buyerLabel.slice(1)} protect deliverability by authenticating every domain
             with SPF, DKIM and DMARC, verifying leads with Reoon before send, and capping
             each mailbox — the tips below, backed by{" "}
             <a
@@ -218,7 +223,7 @@ export default function IndustryLandingPage({
       <section className="py-20 section-mesh border-t border-[#c2c6d6]/20">
         <div className="max-w-[700px] mx-auto px-5 sm:px-6 lg:px-16">
           <h2 id="faq" className="font-heading font-bold text-headline-md text-[#131b2e] mb-8 text-center">
-            What do {industry.name} teams ask about cold email?
+            What do {buyerLabel} ask about cold email?
           </h2>
           <div className="space-y-4">
             {industry.faqs.map((faq) => (
@@ -241,13 +246,13 @@ export default function IndustryLandingPage({
       <section className="py-20 section-warm border-t border-[#c2c6d6]/20">
         <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
           <h2 id="whats-included" className="font-heading font-bold text-headline-md text-[#131b2e] mb-4">
-            What is included for {industry.name} teams, and what does it cost?
+            What is included for {buyerLabel}, and what does it cost?
           </h2>
           <p className="text-body-md text-[#424754] leading-relaxed mb-6">
-            LeadSnipper plans for {industry.name} teams start at $19 (₹999) a month with a
-            14-day trial. Every plan includes the workflow on this page; LeadSnipper is not
-            for teams that need LinkedIn or calling steps, a built-in contact database, or
-            white-label client portals.
+            LeadSnipper is cold email for agencies and recruiters selling to clients abroad.
+            Plans start at $19 (₹999) a month with a 14-day trial. Every plan includes the
+            workflow on this page. LeadSnipper is not for teams that need LinkedIn or calling
+            steps, a built-in contact database, or white-label client portals.
           </p>
           <ul className="space-y-2 mb-6 text-sm text-[#424754]">
             <li>Starter: $19 (₹999) a month — 10 mailboxes, 3 custom domains, 10,000 emails/month</li>
@@ -268,7 +273,7 @@ export default function IndustryLandingPage({
             ))}
           </ul>
           <h3 className="font-heading font-bold text-lg text-[#131b2e] mb-4">
-            What should {industry.name} teams read next?
+            What should {buyerLabel} read next?
           </h3>
           <ul className="space-y-2 text-sm">
             <li>

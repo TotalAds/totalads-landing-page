@@ -629,9 +629,10 @@ export default function GooglePostmasterToolsColdEmailSetupGuide() {
         emergency — not a spreadsheet footnote.
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
-        When monitoring, warmup, verification, and owned SES infrastructure live
-        in one workflow, fewer domains die quietly. That is the operating model
-        LeadSnipper is built for.
+        When monitoring, verification, mailbox caps, and owned sending
+        infrastructure live in one workflow, fewer client domains die quietly.
+        That is the operating model LeadSnipper is built for: agencies and
+        recruiters selling to clients abroad.
       </p>
       <p className="text-[#475569] leading-relaxed">
         Ready to pair Postmaster discipline with sending that you actually

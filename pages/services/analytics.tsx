@@ -5,51 +5,51 @@ export default function AnalyticsService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "AI Dashboards & Analytics — LeadSnipper | Real-Time Intelligence, Not Spreadsheets",
-        description: "Real-time dashboards with predictive alerts. No more spreadsheets — your team gets live data, anomaly detection, and actionable insights automatically.",
+        title: "Domain Health Review for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Review SPF, DKIM, DMARC, bounce rates and complaint signals for agencies and recruiters selling to clients abroad.",
         canonical: "https://leadsnipper.com/services/analytics",
       }}
-      badge="AI Analytics"
-      headline="Stop exporting CSV files."
-      headlineAccent="Start seeing patterns."
-      subtitle="Real-time intelligence with predictive alerts. No more spreadsheets — your team gets live data, anomaly detection, and actionable insights automatically."
-      accentColor="#0058be"
+      badge="Domain health"
+      headline="Watch the client domain"
+      headlineAccent="before it is burned."
+      subtitle="Domain health review for agencies and recruiters selling to clients abroad. Check DNS, bounce rates and complaint signals, then pause when bounces climb."
       problem={{
-        heading: "Your Friday afternoon",
-        headingAccent: "is spent making reports.",
+        heading: "A client domain can fail",
+        headingAccent: "before anyone notices the bounce rate.",
         body: [
-          "Someone exports data from the CRM. Another person pulls numbers from Stripe. A third opens Google Analytics. Then they paste everything into a spreadsheet and try to make sense of it.",
-          "By the time leadership sees the numbers, they're a week old. Decisions are based on stale data. Anomalies are caught too late.",
-          "What if your dashboards updated in real-time, flagged anomalies automatically, and told you what's happening — before you had to ask?",
+          "Agencies often find out a domain is in trouble after a campaign has already sent too far.",
+          "LeadSnipper monitors SPF, DKIM, DMARC, bounce rates and complaint signals, and pauses a campaign when limits are reached.",
+          "This is domain health for cold email, not a general AI dashboard product.",
         ],
       }}
       features={[
-        { icon: "📊", title: "Custom Dashboards", desc: "Purpose-built dashboards for each team — sales, marketing, ops, finance. Not one-size-fits-all templates." },
-        { icon: "🔗", title: "Data Pipeline Setup", desc: "Connect all your data sources into a unified warehouse. CRM, billing, analytics, support — one source of truth." },
-        { icon: "🤖", title: "Predictive Alerting", desc: "AI monitors your metrics and alerts you before problems become crises. Anomaly detection for churn, revenue dips, and pipeline risks." },
-        { icon: "👥", title: "Team Training", desc: "We train your team to use the dashboards effectively. Self-serve analytics that actually gets adopted." },
-        { icon: "📈", title: "Automated Reports", desc: "Weekly and monthly reports generated and delivered automatically. No manual work required." },
-        { icon: "🎯", title: "KPI Framework", desc: "We help you define the metrics that actually matter — not vanity numbers, but leading indicators of growth." },
+        { icon: "🔐", title: "DNS checks", desc: "See SPF, DKIM and DMARC status for the sending domain." },
+        { icon: "📉", title: "Bounce tracking", desc: "Watch bounce rates so a bad list does not keep sending." },
+        { icon: "⚠️", title: "Complaint signals", desc: "Pause when complaint limits are reached." },
+        { icon: "📬", title: "Mailbox caps", desc: "Limit every mailbox so volume stays in check while you watch the domain." },
+        { icon: "✅", title: "List verification", desc: "Verify the next list with your own Reoon key before it sends." },
+        { icon: "📄", title: "Campaign reports", desc: "Analytics and PDF reports on eligible plans for client updates." },
       ]}
       process={[
-        { step: "01", title: "Data Audit", desc: "Map all data sources, identify gaps, and define the metrics that matter for your business." },
-        { step: "02", title: "Pipeline Build", desc: "Connect data sources, clean historical data, and build the automated pipeline." },
-        { step: "03", title: "Dashboard Design", desc: "Custom dashboards built for each stakeholder — executives, managers, and individual contributors." },
-        { step: "04", title: "Alert & Train", desc: "Set up predictive alerts, train your team, and hand over a self-serve analytics environment." },
+        { step: "01", title: "Check DNS", desc: "Confirm the sending domain is authenticated." },
+        { step: "02", title: "Review bounce and complaint rates", desc: "See whether the current campaign should keep sending." },
+        { step: "03", title: "Tighten caps", desc: "Lower daily limits if the domain needs a slower pace." },
+        { step: "04", title: "Pause if needed", desc: "If bounces climb, the campaign stays paused until you acknowledge it." },
       ]}
       results={[
-        "↓ Reporting reduced from hours to zero",
-        "↑ Real-time visibility across all departments",
-        "↑ Anomaly detection in minutes, not weeks",
-        "↓ 100% elimination of manual CSV exports",
-        "↑ Data-driven decisions at every level",
-        "↑ Executive-ready reports on autopilot",
+        "DNS visible before send",
+        "Bounce and complaint monitoring",
+        "Campaign pauses on spikes",
+        "Every mailbox capped",
+        "No inbox-placement guarantee",
+        "Email only",
       ]}
       faqs={[
-        { q: "What data sources can you connect?", a: "Any tool with an API — HubSpot, Salesforce, Stripe, Google Analytics, Mixpanel, PostgreSQL, MySQL, Shopify, and custom databases. If it stores data, we can pull it in." },
-        { q: "Do you use Tableau, Looker, or build custom?", a: "We recommend the right tool for your needs. For most clients, we use Metabase or custom-built dashboards. For enterprise, Looker or Tableau. We're tool-agnostic." },
-        { q: "How accurate are the predictive alerts?", a: "Alerts are based on statistical anomaly detection against your historical data. False positive rates are typically under 5% after the initial tuning period." },
-        { q: "Can our team modify dashboards themselves?", a: "Yes. We build for self-serve. Your team can create new charts, modify existing ones, and build ad-hoc reports without engineering help." },
+        { q: "Do you build custom dashboards?", a: "No. This page covers domain health for LeadSnipper campaigns." },
+        { q: "Does LeadSnipper guarantee inbox placement?", a: "No. Domain health checks and a bounce pause lower risk. No tool can honestly guarantee the inbox." },
+        { q: "Can I check DNS for free?", a: "Yes. The email deliverability checker on this site checks SPF, DKIM and DMARC." },
+        { q: "Do you find leads?", a: "No. You bring your own list." },
       ]}
     />
   );

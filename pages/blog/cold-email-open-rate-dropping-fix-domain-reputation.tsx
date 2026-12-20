@@ -166,8 +166,8 @@ export default function ColdEmailOpenRateDropping() {
         </h2>
         <p className="text-[#475569] leading-relaxed mb-5">
           Use the LeadSnipper checklist to review DNS, verification, pacing,
-          pacing, and list quality before you send. It is built for teams that
-          want fewer surprises after launch.
+          pacing, and list quality before you send. It is built for agencies and
+          recruiters that want fewer surprises after a client campaign launches.
         </p>
         <Link
           href="/downloads/deliverability-checklist.pdf"

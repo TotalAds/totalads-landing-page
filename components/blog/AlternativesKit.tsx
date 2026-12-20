@@ -560,7 +560,7 @@ export function AuthorBio() {
           {authorProfile.name}, {authorProfile.jobTitle}
         </p>
         <p>
-          Rehan builds LeadSnipper, cold email software for B2B agencies. He writes these
+          Rehan builds LeadSnipper, cold email software for agencies and recruiters selling to clients abroad. He writes these
           agency comparisons from vendor pricing pages and public product docs, with
           LeadSnipper figures from our own published plans.{" "}
           <A href={authorProfile.url}>About Rehan</A> ·{" "}

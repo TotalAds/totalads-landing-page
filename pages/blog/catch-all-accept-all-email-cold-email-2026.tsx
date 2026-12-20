@@ -231,7 +231,7 @@ export default function CatchAllAcceptAllEmailColdEmail2026() {
         Where LeadSnipper fits
       </h2>
       <p className="text-[#475569] leading-relaxed mb-8">
-        LeadSnipper is built for teams that want verification, monitoring, and
+        LeadSnipper is built for agencies and recruiters selling to clients abroad that want verification, monitoring, and
         sending on infrastructure they control — including Reoon-backed verification
         workflows and bounce-aware sending — so catch-all risk is a policy choice,
         not a surprise after the domain is already warm. Own the list hygiene, own

@@ -210,9 +210,10 @@ export default function ColdEmailSendingLimitCalculatorPage() {
               </span>
             </h1>
             <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto">
-              Tell us how old your domain is and where you are in warmup. We
-              show a safe daily number and a simple week-by-week plan so you do
-              not trip spam filters.
+              For agencies and recruiters selling to clients abroad. Tell us how
+              old the sending domain is and where warmup stands. We show a safe
+              daily number and a week-by-week plan so a client mailbox does not
+              trip spam filters.
             </p>
           </motion.div>
         </div>

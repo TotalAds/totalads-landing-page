@@ -350,8 +350,9 @@ export default function EmailDeliverabilityCheckerPage() {
               </span>
             </h1>
             <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto">
-              Enter your domain. We check your email setup and tell you what is
-              wrong — and how to fix it — before your cold emails go to spam.
+              For agencies and recruiters selling to clients abroad. Enter a
+              sending domain. We check the email setup and tell you what is
+              wrong — and how to fix it — before a client campaign goes to spam.
             </p>
           </motion.div>
         </div>

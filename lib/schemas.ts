@@ -232,7 +232,7 @@ export const competitorData: Record<
 export const leadsnipperProduct: ComparisonProduct = {
   name: "LeadSnipper",
   description:
-    "Email-only cold email software for B2B agencies with separate client workspaces, mailbox-level daily limits, Reoon verification before send (bring your own Reoon account), and bounce and complaint auto-pause.",
+    "Cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause a campaign when bounces or complaints climb.",
   url: BASE_URL,
   priceRange: "19-119",
   features: [

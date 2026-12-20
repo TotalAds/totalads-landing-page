@@ -2,18 +2,14 @@
 
 import {
   BarChart3,
-  Bot,
   BriefcaseBusiness,
   Building2,
   ChevronDown,
   Code2,
   Cog,
   Globe,
-  Linkedin,
   Mail,
   Menu,
-  Rocket,
-  Search,
   ShieldCheck,
   Sparkles,
   Target,
@@ -27,31 +23,6 @@ import React, { useEffect, useState } from "react";
 
 import LeadsnipperRounded from "@/asset/leadsnipper.svg";
 import { TryNowLink } from "@/components/ui/TryNowLink";
-
-const productItems: Array<{
-  label: string;
-  desc: string;
-  href: string;
-  badge: "live" | "soon" | "beta";
-  icon: React.ReactNode;
-}> = [
-  {
-    label: "LeadSnipper",
-    desc: "Cold email platform. Send, rotate, protect your inbox.",
-    href: "/LeadSnipper",
-    badge: "live" as const,
-    icon: <Mail className="w-4.5 h-4.5" />,
-  },
-  /*
-  {
-    label: "SocialSnipper",
-    desc: "LinkedIn Scheduler + Content Researcher",
-    href: "/products/socialsnipper",
-    badge: "soon" as const,
-    icon: <Linkedin className="w-4.5 h-4.5" />,
-  },
-  */
-];
 
 const coldEmailItems = [
   {
@@ -81,20 +52,19 @@ const coldEmailItems = [
 ];
 
 const serviceItems = [
-  { label: "AI Automation", icon: <Bot className="w-4 h-4" />, href: "/services/ai-automation" },
-  { label: "AI Search (AI SEO)", icon: <Search className="w-4 h-4" />, href: "/services/ai-seo" },
-  { label: "Lead Generation", icon: <Target className="w-4 h-4" />, href: "/services/lead-generation" },
-  { label: "CRM Automation", icon: <Wrench className="w-4 h-4" />, href: "/services/crm-automation" },
-  { label: "Custom Software", icon: <Cog className="w-4 h-4" />, href: "/services/custom-software" },
-  { label: "MVP Development", icon: <Rocket className="w-4 h-4" />, href: "/services/mvp-development" },
-  { label: "Web Applications", icon: <Globe className="w-4 h-4" />, href: "/services/web-apps" },
-  { label: "AI Dashboards", icon: <BarChart3 className="w-4 h-4" />, href: "/services/analytics" },
-  { label: "Tech Consulting", icon: <Code2 className="w-4 h-4" />, href: "/services/consulting" },
+  { label: "Campaign setup", icon: <Target className="w-4 h-4" />, href: "/services/lead-generation" },
+  { label: "Sending safeguards", icon: <ShieldCheck className="w-4 h-4" />, href: "/services/ai-automation" },
+  { label: "Client workspaces", icon: <Building2 className="w-4 h-4" />, href: "/services/crm-automation" },
+  { label: "Domain setup", icon: <Globe className="w-4 h-4" />, href: "/services/custom-software" },
+  { label: "Workspace mailboxes", icon: <Mail className="w-4 h-4" />, href: "/services/mvp-development" },
+  { label: "Inbox connections", icon: <Wrench className="w-4 h-4" />, href: "/services/web-apps" },
+  { label: "Domain health", icon: <BarChart3 className="w-4 h-4" />, href: "/services/analytics" },
+  { label: "Microsoft accounts", icon: <Cog className="w-4 h-4" />, href: "/services/ai-seo" },
+  { label: "Setup walkthrough", icon: <Code2 className="w-4 h-4" />, href: "/services/consulting" },
 ];
 
 const moreItems = [
   { label: "Blog", href: "/blog" },
-  { label: "Pricing", href: "/pricing" },
   { label: "Services", href: "/services" },
   { label: "Cost Calculator", href: "/savings-calculator" },
   { label: "About", href: "/about" },
@@ -103,7 +73,6 @@ const moreItems = [
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [productsOpen, setProductsOpen] = useState(false);
   const [coldEmailOpen, setColdEmailOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -121,11 +90,11 @@ const Navbar = () => {
       style={{ background: "transparent" }}
     >
       <div
-        className={`flex items-center justify-between px-6 py-3 bg-white/50 backdrop-blur-sm  rounded-3xl relative z-10 transition-all duration-500 ${
+        className={`flex w-full max-w-5xl items-center justify-between rounded-3xl bg-white/80 px-4 py-3 backdrop-blur-md relative z-10 transition-all duration-500 sm:px-6 ${
           scrolled
-            ? "shadow-lg border border-[#c2c6d6]/40 max-w-2xl"
-            : "shadow-md border border-[#c2c6d6]/20 max-w-4xl"
-        } w-full`}
+            ? "border border-[#c2c6d6]/40 shadow-lg"
+            : "border border-[#c2c6d6]/20 shadow-md"
+        }`}
       >
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
@@ -140,81 +109,19 @@ const Navbar = () => {
               className="h-8 w-8"
             />
           </motion.div>
-          <span
-            className={`font-heading font-bold text-[15px] text-[#131b2e] transition-all duration-500 overflow-hidden whitespace-nowrap ${
-              scrolled ? "w-0 opacity-0" : "w-auto opacity-100 sm:inline hidden"
-            }`}
-          >
+          <span className="font-heading text-[15px] font-bold text-[#131b2e]">
             Lead<span className="text-[#0058be]">Snipper</span>
           </span>
         </Link>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-1">
-          {/* Products Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setProductsOpen(true)}
-            onMouseLeave={() => setProductsOpen(false)}
+          <Link
+            href="/pricing"
+            className="inline-flex items-center px-3 py-2 text-sm font-heading font-semibold text-[#424754] hover:text-[#131b2e] transition-colors rounded-lg hover:bg-[#f2f3ff]"
           >
-            <button className="inline-flex items-center gap-1 px-3 py-2 text-sm font-heading font-semibold text-[#424754] hover:text-[#131b2e] transition-colors rounded-lg hover:bg-[#f2f3ff]">
-              Products
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${productsOpen ? "rotate-180" : ""}`}
-              />
-            </button>
-            <AnimatePresence>
-              {productsOpen && (
-                <motion.div
-                  className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[380px] z-50"
-                  initial={{ opacity: 0, y: -4 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -4 }}
-                  transition={{ duration: 0.15 }}
-                >
-                  <div className="rounded-2xl border border-[#c2c6d6]/30 bg-white shadow-xl p-3">
-                    <p className="px-3 py-1.5 text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest">
-                      Products
-                    </p>
-                    {productItems.map((item) => (
-                      <Link
-                        key={item.label}
-                        href={item.href}
-                        className="flex items-start gap-3 rounded-xl px-3 py-3 hover:bg-[#f2f3ff] transition-colors"
-                      >
-                        <span className="mt-0.5 text-[#424754]">{item.icon}</span>
-                        <div className="flex-1">
-                          <div className="flex items-center gap-2">
-                            <span className="text-sm font-heading font-semibold text-[#131b2e]">
-                              {item.label}
-                            </span>
-                            {item.badge === "live" && (
-                              <span className="badge-live text-[9px] py-0.5 px-2">
-                                LIVE
-                              </span>
-                            )}
-                            {item.badge === "soon" && (
-                              <span className="badge-coming-soon text-[9px] py-0.5 px-2">
-                                COMING SOON
-                              </span>
-                            )}
-                            {item.badge === "beta" && (
-                              <span className="badge-beta text-[9px] py-0.5 px-2">
-                                BETA
-                              </span>
-                            )}
-                          </div>
-                          <p className="text-xs text-[#727785] mt-0.5">
-                            {item.desc}
-                          </p>
-                        </div>
-                      </Link>
-                    ))}
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
+            Pricing
+          </Link>
 
           {/* Cold Email Dropdown */}
           <div
@@ -280,7 +187,7 @@ const Navbar = () => {
             </AnimatePresence>
           </div>
 
-          {/* More Dropdown (Blog, Pricing, About, Contact) */}
+          {/* More Dropdown (Blog, Services, About, Contact) */}
           <div
             className="relative"
             onMouseEnter={() => setMoreOpen(true)}
@@ -322,14 +229,17 @@ const Navbar = () => {
           <TryNowLink />
         </div>
 
-        {/* Mobile Hamburger */}
-        <motion.button
-          className="md:hidden flex items-center"
-          onClick={() => setIsOpen(!isOpen)}
-          whileTap={{ scale: 0.9 }}
-        >
-          <Menu className="h-5 w-5 text-[#131b2e]" />
-        </motion.button>
+        <div className="flex items-center gap-1 md:hidden">
+          <TryNowLink />
+          <motion.button
+            className="flex h-11 w-11 items-center justify-center"
+            onClick={() => setIsOpen(!isOpen)}
+            whileTap={{ scale: 0.9 }}
+            aria-label={isOpen ? "Close menu" : "Open menu"}
+          >
+            <Menu className="h-5 w-5 text-[#131b2e]" />
+          </motion.button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
@@ -359,36 +269,23 @@ const Navbar = () => {
             </div>
 
             <div className="flex flex-col gap-1">
-              {/* Products Section */}
-              <p className="text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest px-3 pt-4 pb-2">
-                Products
-              </p>
-              {productItems.map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-[#f2f3ff] transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  <span className="text-[#424754]">{item.icon}</span>
-                  <span className="text-sm font-heading font-semibold text-[#131b2e]">
-                    {item.label}
-                  </span>
-                  {item.badge === "live" && <span className="badge-live text-[9px] py-0.5 px-2">LIVE</span>}
-                  {item.badge === "soon" && <span className="badge-coming-soon text-[9px] py-0.5 px-2">SOON</span>}
-                  {item.badge === "beta" && <span className="badge-beta text-[9px] py-0.5 px-2">BETA</span>}
-                </Link>
-              ))}
+              <Link
+                href="/pricing"
+                className="px-3 py-2.5 text-sm font-heading font-semibold text-[#131b2e]"
+                onClick={() => setIsOpen(false)}
+              >
+                Pricing
+              </Link>
 
               {/* Cold Email Section */}
-              <p className="text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest px-3 pt-6 pb-2">
+              <p className="text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest px-3 pt-4 pb-2">
                 Cold Email
               </p>
               {coldEmailItems.map((item) => (
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-[#f2f3ff] transition-colors"
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-[#f2f3ff] transition-colors"
                   onClick={() => setIsOpen(false)}
                 >
                   <span className="text-[#424754]">{item.icon}</span>
@@ -421,7 +318,7 @@ const Navbar = () => {
                   <Link
                     key={item.label}
                     href={item.href}
-                    className="block px-3 py-3 text-sm font-heading font-semibold text-[#131b2e]"
+                    className="block px-3 py-2.5 text-sm font-heading font-semibold text-[#131b2e]"
                     onClick={() => setIsOpen(false)}
                   >
                     {item.label}

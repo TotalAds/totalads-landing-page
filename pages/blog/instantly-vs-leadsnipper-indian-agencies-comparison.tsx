@@ -10,13 +10,13 @@ export default function InstantlyVsLeadSnipperIndia() {
   return (
     <BlogLayout post={post}>
       <p className="text-lg text-[#475569] leading-relaxed mb-8">
-        If you run a marketing or lead generation agency in India, you know the
-        pain: clients want results fast, budgets are tight, and every rupee
-        spent on software needs to return 10x. Instantly is popular globally, but
-        when you factor in Indian pricing, payment methods, and the realities of
-        cold email at scale in this market — LeadSnipper starts to look very
-        different. This comparison is written specifically for Indian agency
-        owners.
+        If you run an agency or recruiting desk in India that sells to clients
+        abroad, you know the pain: clients want results fast, budgets are tight,
+        and every rupee spent on software needs to return 10x. Instantly is
+        popular globally, but when you factor in Indian pricing, payment methods,
+        and the realities of client outbound in this market — LeadSnipper starts
+        to look very different. This comparison is written for agency and
+        recruiting owners in India.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">

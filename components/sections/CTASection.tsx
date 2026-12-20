@@ -21,10 +21,10 @@ export default function CTASection() {
 
           <div className="relative">
             <h2 className="font-heading font-bold text-headline-lg text-[#131b2e] mb-4">
-              Run your outbound with more control.
+              Send your next client campaign with a safety net.
             </h2>
             <p className="text-body-md text-[#727785] max-w-xl mx-auto mb-10">
-              Bring your leads, connect your sending accounts, and manage your campaigns with verification, sending controls, and campaign monitoring in one place.
+              Verify the list, limit every mailbox, and pause when bounces climb.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
@@ -46,7 +46,7 @@ export default function CTASection() {
               No credit card required.
             </p>
             <p className="text-sm text-[#424754] mt-3">
-              LeadSnipper — tools and support for B2B outbound teams.
+              LeadSnipper — cold email for agencies and recruiters selling to clients abroad.
             </p>
           </div>
         </motion.div>

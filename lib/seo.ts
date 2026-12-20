@@ -7,10 +7,11 @@ export const seoConfig = {
       ? "https://leadsnipper.com"
       : "http://localhost:3001",
 
-  defaultTitle: "LeadSnipper — Cold Email Software for Agencies",
+  defaultTitle:
+    "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
   titleTemplate: "%s | LeadSnipper",
   defaultDescription:
-    "LeadSnipper helps outbound agencies manage client cold email. Connect sending accounts, verify leads, and monitor bounce and complaint signals. Start a 14-day trial.",
+    "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
 
   defaultOpenGraph: {
     type: "website",
@@ -22,7 +23,7 @@ export const seoConfig = {
         url: "https://leadsnipper.com/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "LeadSnipper — cold email software for agencies managing client campaigns",
+        alt: "LeadSnipper — cold email for agencies and recruiters selling to clients abroad",
       },
     ],
   },
@@ -101,23 +102,25 @@ export interface PageConfig {
 
 export const pageConfigs: Record<string, PageConfig> = {
   home: {
-    title: "LeadSnipper — Cold Email Software for Agencies",
+    title:
+      "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
     description:
-      "Run client cold email with more control. Connect sending accounts, verify leads, set mailbox limits, and monitor bounce and complaint signals. Start a 14-day trial.",
+      "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
     keywords:
-      "cold email software for agencies, client cold email, outbound agency software, mailbox sending limits, email verification, campaign safeguards, bounce monitoring, cold email sequences, Google Workspace cold email, Microsoft 365 cold email",
+      "cold email software for agencies, cold email for recruiters, client cold email, mailbox sending limits, email verification, campaign safeguards, bounce monitoring, cold email sequences, Google Workspace cold email, Microsoft 365 cold email",
     canonical: "https://leadsnipper.com",
     openGraph: {
-      title: "LeadSnipper — Cold Email Software for Agencies",
+      title:
+        "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
       description:
-        "Manage client cold email from one place. Connect the inboxes you already use, verify leads, and monitor bounce and complaint signals.",
+        "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
       url: "https://leadsnipper.com",
       images: [
         {
           url: "https://leadsnipper.com/og-home.jpg",
           width: 1200,
           height: 630,
-          alt: "LeadSnipper — cold email software for agencies managing client campaigns",
+          alt: "LeadSnipper — cold email for agencies and recruiters, with domain protection",
         },
       ],
     },
@@ -126,14 +129,14 @@ export const pageConfigs: Record<string, PageConfig> = {
   contact: {
     title: "Contact LeadSnipper — Sales, Support & Partnership Inquiries",
     description:
-      "Get in touch with the LeadSnipper team for cold email platform support, sales questions, enterprise plans, or partnership opportunities. We respond within 24 hours.",
+      "Contact LeadSnipper about cold email for agencies and recruiters selling to clients abroad: setup, pricing, and campaign safeguards. We respond within 24 hours.",
     keywords:
       "contact LeadSnipper, cold email support, email platform help, LeadSnipper sales, enterprise cold email",
     canonical: "https://leadsnipper.com/contact",
     openGraph: {
       title: "Contact LeadSnipper — Sales, Support & Partnerships",
       description:
-        "Reach the LeadSnipper team for support, sales inquiries, or partnership opportunities.",
+        "Contact LeadSnipper about cold email for agencies and recruiters selling to clients abroad.",
       url: "https://leadsnipper.com/contact",
     },
   },
@@ -156,7 +159,7 @@ export const pageConfigs: Record<string, PageConfig> = {
   savingsCalculator: {
     title: "Cold Email Cost Calculator (2026)",
     description:
-      "Compare cold email costs side-by-side: Instantly, Smartlead, Lemlist, Mailshake, Apollo vs LeadSnipper, with raw AWS SES for reference. Enter your monthly volume and see exactly how much you save per year.",
+      "Compare cold email costs for agencies and recruiters: Instantly, Smartlead, Lemlist, Mailshake, Apollo vs LeadSnipper, with raw AWS SES for reference. Enter monthly volume and see yearly savings.",
     keywords:
       "cold email cost calculator, cold email pricing comparison, Instantly pricing calculator, Smartlead cost comparison, Lemlist pricing, Mailshake pricing, Apollo pricing, LeadSnipper savings calculator, AWS SES pricing calculator, outbound email cost comparison 2026, cold email tool pricing, email outreach cost",
     canonical: "https://leadsnipper.com/savings-calculator",
@@ -188,14 +191,14 @@ export const pageConfigs: Record<string, PageConfig> = {
   instantlyAlternative: {
     title: "Instantly vs LeadSnipper (2026): Pricing and Features",
     description:
-      "Instantly vs LeadSnipper side by side: pricing, mailbox limits, verification and auto-pause, and who each fits.",
+      "Instantly vs LeadSnipper side by side: pricing, mailbox limits, verification and auto-pause. LeadSnipper is for agencies and recruiters selling to clients abroad.",
     keywords:
       "Instantly vs LeadSnipper, LeadSnipper vs Instantly, is LeadSnipper cheaper than Instantly, switch from Instantly to LeadSnipper, Instantly pricing comparison",
     canonical: "https://leadsnipper.com/vs/instantly",
     openGraph: {
       title: "Instantly vs LeadSnipper (2026): Pricing and Features",
       description:
-        "Instantly vs LeadSnipper side by side: pricing, mailbox limits, verification and auto-pause, and who each fits.",
+        "Instantly vs LeadSnipper side by side. LeadSnipper is for agencies and recruiters: verify the list, limit every mailbox, pause when bounces climb.",
       url: "https://leadsnipper.com/vs/instantly",
     },
   },
@@ -203,30 +206,30 @@ export const pageConfigs: Record<string, PageConfig> = {
   smartleadAlternative: {
     title: "Smartlead vs LeadSnipper (2026): Pricing and Features",
     description:
-      "Smartlead vs LeadSnipper side by side: pricing, client workspaces, mailbox limits, verification and auto-pause, and who each one fits.",
+      "Smartlead vs LeadSnipper side by side: pricing, client workspaces, mailbox limits, verification and auto-pause. LeadSnipper is for agencies and recruiters selling to clients abroad.",
     keywords:
       "Smartlead vs LeadSnipper, LeadSnipper vs Smartlead, is LeadSnipper a Smartlead replacement, switch from Smartlead, Smartlead pricing comparison",
     canonical: "https://leadsnipper.com/vs/smartlead",
     openGraph: {
       title: "Smartlead vs LeadSnipper (2026): Pricing and Features",
       description:
-        "Smartlead vs LeadSnipper side by side: pricing, client workspaces, mailbox limits, verification and auto-pause, and who each one fits.",
+        "Smartlead vs LeadSnipper side by side. LeadSnipper is for agencies and recruiters: verify the list, limit every mailbox, pause when bounces climb.",
       url: "https://leadsnipper.com/vs/smartlead",
     },
   },
 
   blog: {
     title:
-      "Cold Email Blog — Deliverability, Comparisons & Outbound Strategy",
+      "Cold Email Blog for Agencies and Recruiters",
     description:
-      "Learn cold email best practices, compare tools like Lemlist, Smartlead, Mailshake and Apollo alternatives, and master email deliverability. Practical guides from the LeadSnipper team.",
+      "Guides for agencies and recruiters selling to clients abroad: list verification, mailbox caps, bounce pauses, domain health, and tool comparisons.",
     keywords:
       "cold email blog, lemlist alternatives, smartlead alternatives, mailshake alternatives, apollo alternative cold email, amazon ses pricing 2026, email deliverability tips, cold outreach guide, email warmup guide, domain reputation blog, cold email best practices, outbound email strategy, own vs shared sending infrastructure guide, email verification tips",
     canonical: "https://leadsnipper.com/blog",
     openGraph: {
-      title: "LeadSnipper Blog — Cold Email Guides, Tool Comparisons & Deliverability",
+      title: "LeadSnipper Blog — Cold Email for Agencies and Recruiters",
       description:
-        "Practical cold email guides, tool comparisons (Lemlist, Smartlead, Mailshake), deliverability strategies, and outbound tips from the LeadSnipper team.",
+        "Practical guides for agencies and recruiters: verification, mailbox caps, bounce pauses, and honest tool comparisons.",
       url: "https://leadsnipper.com/blog",
     },
   },
@@ -278,31 +281,31 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   about: {
-    title: "About LeadSnipper — Cold Email Platform for B2B Teams",
+    title: "About LeadSnipper — Cold Email for Agencies and Recruiters",
     description:
-      "LeadSnipper is a deliverability-first cold email platform founded by Rehan Qureshi. Meet the team building outbound infrastructure you own — not a Maps scraper named Leads-Sniper.",
+      "LeadSnipper is cold email software for agencies and recruiters selling to clients abroad, founded by Rehan Qureshi. Verify every list, limit every mailbox, and pause when bounces climb.",
     keywords:
-      "about LeadSnipper, LeadSnipper team, cold email company, deliverability-first cold email, B2B outreach platform, founder Rehan Qureshi",
+      "about LeadSnipper, LeadSnipper team, cold email for agencies, cold email for recruiters, founder Rehan Qureshi",
     canonical: "https://leadsnipper.com/about",
     openGraph: {
-      title: "About LeadSnipper — Cold Email Platform for B2B Teams",
+      title: "About LeadSnipper — Cold Email for Agencies and Recruiters",
       description:
-        "Meet the team building deliverability-first cold email on infrastructure you own.",
+        "Meet the team building cold email for agencies and recruiters selling to clients abroad.",
       url: "https://leadsnipper.com/about",
     },
   },
 
   pricing: {
-    title: "Pricing — Three Paid Plans, Dual INR/USD",
+    title: "Pricing for Agencies and Recruiters",
     description:
-      "LeadSnipper pricing: Starter ₹999/mo ($19), Growth ₹2,499/mo ($49), Scale ₹5,999/mo ($119). No free plan; 14-day trial with 1,000 emails, no card. AppSumo lifetime deal available.",
+      "LeadSnipper pricing for agencies and recruiters selling to clients abroad: Starter ₹999/mo ($19), Growth ₹2,499/mo ($49), Scale ₹5,999/mo ($119). 14-day trial, no card.",
     keywords:
       "LeadSnipper pricing, cold email pricing, email outreach cost, AWS SES pricing plan, cold email platform price, mailbox limits, dual currency pricing",
     canonical: "https://leadsnipper.com/pricing",
     openGraph: {
-      title: "LeadSnipper Pricing — Three Plans, Dual INR/USD",
+      title: "LeadSnipper Pricing for Agencies and Recruiters",
       description:
-        "Pick a plan that scales with your outreach. Starter ₹999/mo ($19), Growth ₹2,499/mo ($49), Scale ₹5,999/mo ($119).",
+        "Plans for agencies and recruiters selling to clients abroad. Starter ₹999/mo ($19), Growth ₹2,499/mo ($49), Scale ₹5,999/mo ($119).",
       url: "https://leadsnipper.com/pricing",
     },
   },
@@ -325,17 +328,17 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   leadsnipper: {
-    title: "Email-Only Cold Email Software for Agencies",
+    title: "Cold Email Software for Agencies and Recruiters",
     description:
-      "Send 10,000+ cold emails without killing your domain reputation. Connect your mailboxes, keep each client in its own workspace, verify leads with your Reoon key, set mailbox caps and auto-pause on bounces. 14-day trial.",
+      "Verify every list, limit every mailbox, and pause campaigns when bounces climb. Cold email for agencies and recruiters selling to clients abroad. 14-day trial.",
     keywords:
       "LeadSnipper product, cold email platform, client workspaces, mailbox rotation, domain health, email verification, cold email campaigns, deliverability pacing",
-    canonical: "https://leadsnipper.com/products/leadsnipper",
+    canonical: "https://leadsnipper.com",
     openGraph: {
-      title: "LeadSnipper — Cold Email Software for Agencies",
+      title: "LeadSnipper — Cold Email for Agencies and Recruiters",
       description:
-        "Email-only cold email with client workspaces, Reoon verification before send, mailbox caps, pacing, auto-pause and campaign analytics.",
-      url: "https://leadsnipper.com/products/leadsnipper",
+        "Verify every list, limit every mailbox, and pause campaigns when bounces climb. Cold email for agencies and recruiters selling to clients abroad.",
+      url: "https://leadsnipper.com",
     },
   },
 
@@ -355,16 +358,16 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   coldEmailSoftware: {
-    title: "Cold Email Software for Agencies",
+    title: "Cold Email Software for Agencies and Recruiters",
     description:
-      "LeadSnipper is cold email software for agencies. Connect your mailboxes, verify leads with your own Reoon key, set per-mailbox limits, and auto-pause on bounce or complaint spikes. Start a 14-day trial.",
+      "LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb. Start a 14-day trial.",
     keywords:
       "cold email software, cold email automation software, best cold email software 2026, cold email outreach software, bulk cold email software, cold email platform, cold email sender, cold email tool",
     canonical: "https://leadsnipper.com/cold-email-software",
     openGraph: {
-      title: "Cold Email Software — Send at Scale Without Hitting Spam",
+      title: "Cold Email Software for Agencies and Recruiters",
       description:
-        "Automate email-only cold outreach with client workspaces, Reoon verification before send, mailbox caps, pacing and bounce/complaint auto-pause.",
+        "Cold email for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb.",
       url: "https://leadsnipper.com/cold-email-software",
     },
   },
@@ -372,29 +375,29 @@ export const pageConfigs: Record<string, PageConfig> = {
   emailWarmup: {
     title: "Domain Reputation & Pacing for Cold Email",
     description:
-      "LeadSnipper protects inbox placement with DNS authentication, Reoon verification, daily caps, paced sending, and auto-pause — not shared warmup networks. Start a 14-day trial.",
+      "Agencies and recruiters protect client domains with DNS authentication, Reoon verification, daily caps, paced sending, and auto-pause — not shared warmup networks. Start a 14-day trial.",
     keywords:
       "email deliverability pacing, domain reputation cold email, sender reputation protection, cold email daily caps, inbox placement, email bounce auto-pause, domain health monitoring",
     canonical: "https://leadsnipper.com/email-warmup",
     openGraph: {
-      title: "Domain Reputation & Pacing — Without Artificial Warmup Pools",
+      title: "Protect Client Domains Without Artificial Warmup Pools",
       description:
-        "Protect sender reputation with verification, pacing, and deliverability guardrails — not shared warmup pools.",
+        "Agencies and recruiters protect client domains with verification, mailbox caps, and auto-pause — not shared warmup pools.",
       url: "https://leadsnipper.com/email-warmup",
     },
   },
 
   emailDeliverability: {
-    title: "Email Deliverability Tool for Better Inbox Placement",
+    title: "Email Deliverability for Client Domains",
     description:
-      "Monitor SPF, DKIM, DMARC, bounce rates, and complaint signals in one dashboard. LeadSnipper's email deliverability tool helps you fix issues before they hurt campaigns. Start a 14-day trial.",
+      "Monitor SPF, DKIM, DMARC, bounce rates, and complaint signals. Built for agencies and recruiters selling to clients abroad, so a campaign pauses before a client domain is burned. Start a 14-day trial.",
     keywords:
       "email deliverability tool, inbox placement tool, email deliverability software, domain health monitoring, SPF DKIM DMARC checker, cold email deliverability, sender reputation tool",
     canonical: "https://leadsnipper.com/email-deliverability",
     openGraph: {
-      title: "Email Deliverability Tool — Monitor & Fix Inbox Placement",
+      title: "Email Deliverability for Client Domains",
       description:
-        "Real-time domain health dashboard with DNS checks, bounce tracking, and deliverability alerts.",
+        "Domain health for agencies and recruiters: DNS checks, bounce tracking, and a pause before a client domain is burned.",
       url: "https://leadsnipper.com/email-deliverability",
     },
   },
@@ -402,7 +405,7 @@ export const pageConfigs: Record<string, PageConfig> = {
   coldEmailInfrastructure: {
     title: "Cold Email Infrastructure & Managed SES",
     description:
-      "Set up cold email infrastructure you control: your own domains and mailboxes, Google Workspace setup, and a Managed AWS SES service or custom SES connection on request. Verification, caps and auto-pause built in. 14-day trial.",
+      "Cold email infrastructure for agencies and recruiters: your own domains and mailboxes, Google Workspace setup, and Managed AWS SES or a custom SES connection on request. Verify the list, cap every mailbox, pause when bounces climb. 14-day trial.",
     keywords:
       "cold email infrastructure, managed AWS SES cold email, AWS SES cold email, cold email sending infrastructure, dedicated email infrastructure, cold email platform infrastructure",
     canonical: "https://leadsnipper.com/cold-email-infrastructure",
@@ -415,16 +418,16 @@ export const pageConfigs: Record<string, PageConfig> = {
   },
 
   aiColdEmailGenerator: {
-    title: "AI Cold Email Software That Writes & Sends at Scale",
+    title: "AI Cold Email for Agencies and Recruiters",
     description:
-      "Generate personalized cold email drafts with AI, A/B test subject lines, and send through your connected mailboxes with Reoon verification before send and deliverability pacing. Start a 14-day trial.",
+      "Write client outreach with AI, then verify the list, limit every mailbox, and pause when bounces climb. Built for agencies and recruiters selling to clients abroad. Start a 14-day trial.",
     keywords:
       "AI cold email software, AI cold email generator, AI email writer cold outreach, AI cold email tool, automated cold email AI, AI email copywriting cold outreach",
     canonical: "https://leadsnipper.com/ai-cold-email-generator",
     openGraph: {
-      title: "AI Cold Email Software — Write & Send at Scale",
+      title: "AI Cold Email for Agencies and Recruiters",
       description:
-        "AI-powered cold email generation with deliverability-first sending through your connected mailboxes.",
+        "AI drafts for agencies and recruiters, sent with verification, mailbox caps, and auto-pause.",
       url: "https://leadsnipper.com/ai-cold-email-generator",
     },
   },
@@ -432,7 +435,7 @@ export const pageConfigs: Record<string, PageConfig> = {
   apolloAlternative: {
     title: "Apollo vs LeadSnipper for Cold Email (2026)",
     description:
-      "Apollo vs LeadSnipper for cold email: Apollo is data-first; LeadSnipper is email-only sending with client workspaces, Reoon verification before send, mailbox caps and auto-pause. 14-day trial.",
+      "Apollo vs LeadSnipper: Apollo is data-first; LeadSnipper is cold email for agencies and recruiters selling to clients abroad. You bring the list, then verify, cap, and pause. 14-day trial.",
     keywords:
       "Apollo alternative, Apollo.io alternative, Apollo competitor cold email, LeadSnipper vs Apollo, cold email software alternative, Apollo pricing alternative",
     canonical: "https://leadsnipper.com/vs/apollo",
@@ -447,14 +450,14 @@ export const pageConfigs: Record<string, PageConfig> = {
   lemlistAlternative: {
     title: "Lemlist vs LeadSnipper (2026): Pricing and Features",
     description:
-      "Lemlist vs LeadSnipper side by side: pricing, channels, mailbox limits, verification and auto-pause, and who each one fits.",
+      "Lemlist vs LeadSnipper side by side: pricing, channels, mailbox limits, verification and auto-pause. LeadSnipper is for agencies and recruiters selling to clients abroad.",
     keywords:
       "Lemlist vs LeadSnipper, LeadSnipper vs Lemlist, is LeadSnipper cheaper than Lemlist, switch from Lemlist, Lemlist pricing comparison",
     canonical: "https://leadsnipper.com/vs/lemlist",
     openGraph: {
       title: "Lemlist vs LeadSnipper (2026): Pricing and Features",
       description:
-        "Lemlist vs LeadSnipper side by side: pricing, channels, mailbox limits, verification and auto-pause, and who each one fits.",
+        "Lemlist vs LeadSnipper side by side. LeadSnipper is for agencies and recruiters: verify the list, limit every mailbox, pause when bounces climb.",
       url: "https://leadsnipper.com/vs/lemlist",
     },
   },
@@ -462,12 +465,12 @@ export const pageConfigs: Record<string, PageConfig> = {
   mailshakeAlternative: {
     title: "Mailshake vs LeadSnipper for Cold Email (2026)",
     description:
-      "Mailshake vs LeadSnipper side by side: per-user vs per-plan pricing, channels (LeadSnipper is email-only), client workspaces, verification and safeguards.",
+      "Mailshake vs LeadSnipper side by side: per-user vs per-plan pricing, channels, client workspaces, verification and safeguards. LeadSnipper is for agencies and recruiters selling to clients abroad.",
     keywords:
       "Mailshake alternative, Mailshake competitor, LeadSnipper vs Mailshake, cold email software alternative, Mailshake pricing alternative, bulk cold email tool",
     canonical: "https://leadsnipper.com/vs/mailshake",
     openGraph: {
-      title: "Mailshake Alternative — Scale Cold Email Safely",
+      title: "Mailshake vs LeadSnipper for Cold Email",
       description:
         "LeadSnipper vs Mailshake: pricing, channels, client workspaces, verification and deliverability compared.",
       url: "https://leadsnipper.com/vs/mailshake",
@@ -514,7 +517,7 @@ export const structuredData = {
     },
     image: "https://leadsnipper.com/og-image.jpg",
     description:
-      "Cold email software for B2B agencies. Connect sending accounts, verify leads, and monitor bounce and complaint signals from one workspace.",
+      "Cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb.",
     foundingDate: "2024",
     // Authoritative entity profiles. Add the Wikidata QID URL and Crunchbase
     // profile here when they exist — do not invent them. A Wikidata sameAs is
@@ -543,7 +546,7 @@ export const structuredData = {
     url: "https://leadsnipper.com",
     publisher: ORGANIZATION_REF,
     description:
-      "Email-only cold email platform for agencies with client workspaces, Reoon email verification before send, mailbox caps, pacing and bounce/complaint auto-pause.",
+      "Cold email for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb.",
     potentialAction: {
       "@type": "SearchAction",
       target: {
@@ -564,7 +567,7 @@ export const structuredData = {
     applicationSubCategory: "Cold Email Software",
     operatingSystem: "Web Browser",
     description:
-      "Cold email software for agencies. Connect sending accounts, verify leads with Reoon, set mailbox limits, and monitor bounce and complaint signals.",
+      "Cold email for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb.",
     url: "https://leadsnipper.com",
     downloadUrl: "https://app.leadsnipper.com/signup?product=leadsnipper",
     softwareVersion: "1.0",
@@ -581,7 +584,7 @@ export const structuredData = {
     ],
     audience: {
       "@type": "Audience",
-      audienceType: "B2B founders, sales teams, growth teams, and outbound agencies",
+      audienceType: "agencies and recruiters selling to clients abroad",
     },
     brand: {
       "@type": "Brand",
@@ -629,17 +632,17 @@ export const structuredData = {
     name: "LeadSnipper",
     image: "https://leadsnipper.com/og-image.jpg",
     description:
-      "LeadSnipper is email-only cold email software for B2B agencies and outbound teams, built around per-mailbox daily caps, Reoon verification before send, and automatic pause on bounce or complaint spikes. Plans start at $19 (₹999) a month with a 14-day trial.",
+      "LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause when bounces climb. Plans start at $19 (₹999) a month with a 14-day trial.",
     brand: {
       "@type": "Brand",
       name: "LeadSnipper",
     },
     manufacturer: ORGANIZATION_REF,
     category: "Cold Email Software",
-    url: "https://leadsnipper.com/products/leadsnipper",
+    url: "https://leadsnipper.com",
     audience: {
       "@type": "Audience",
-      audienceType: "B2B founders, sales teams, growth teams, and outbound agencies",
+      audienceType: "agencies and recruiters selling to clients abroad",
     },
     offers: [
       {

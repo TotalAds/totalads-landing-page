@@ -10,9 +10,9 @@ export default function LemlistVsLeadSnipperPage() {
       competitor="Lemlist"
       eyebrow="Lemlist vs LeadSnipper"
       headline="Lemlist vs LeadSnipper"
-      subheadline="lemlist combines email, LinkedIn and call steps in one sequence. LeadSnipper is email-only (no LinkedIn or call steps), with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, and published INR pricing. Here is how they compare on pricing and features."
+      subheadline="lemlist combines email, LinkedIn and call steps in one sequence. LeadSnipper is email-only cold email for agencies and recruiters selling to clients abroad: verify every list, limit every mailbox, and pause when bounces climb. Here is how they compare on pricing and features."
       competitorPrice="From $69/mo"
-      competitorSummary="lemlist suits teams that want multichannel sequences and creative personalization. For email-only agencies, the trade-off is paying for channels you may not use, and per-user pricing on Multichannel."
+      competitorSummary="lemlist suits teams that want multichannel sequences and creative personalization. For agencies and recruiters that only send email, the trade-off is paying for channels you may not use, and per-user pricing on Multichannel."
       alternativesLink={{
         href: "/blog/lemlist-alternatives",
         label: "See 8 Lemlist alternatives for agencies",

@@ -8,7 +8,7 @@ import React from "react";
 const seoLinks = [
   {
     title: "Cold Email Software",
-    description: "Send 10,000+ emails without hitting spam. Verification before send, pacing, and AWS SES infrastructure.",
+    description: "Cold email for agencies and recruiters: verify the list, limit every mailbox, and pause when bounces climb.",
     href: "/cold-email-software",
     icon: <Mail className="w-5 h-5" />,
     color: "#0058be",

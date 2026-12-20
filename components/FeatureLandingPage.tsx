@@ -315,7 +315,8 @@ export default function FeatureLandingPage({
             What is included, and what does LeadSnipper cost?
           </h2>
           <p className="text-body-md text-[#424754] leading-relaxed mb-6">
-            LeadSnipper plans start at $19 (₹999) a month with a 14-day trial and no free
+            LeadSnipper is cold email for agencies and recruiters selling to clients abroad.
+            Plans start at $19 (₹999) a month with a 14-day trial and no free
             plan. Every paid plan includes the controls on this page; higher plans raise
             mailbox, domain and monthly email limits. See{" "}
             <Link href="/pricing" className="text-[#0058be] font-semibold hover:underline">

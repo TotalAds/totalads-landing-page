@@ -110,12 +110,6 @@ export const sitemapConfig: { baseUrl: string; staticPages: StaticPage[] } = {
       priority: 0.8,
       lastmod: "2026-11-09",
     },
-    {
-      path: "/products/leadsnipper",
-      changefreq: "monthly" as const,
-      priority: 0.8,
-      lastmod: "2026-11-09",
-    },
     /*
     {
       path: "/products/socialsnipper",

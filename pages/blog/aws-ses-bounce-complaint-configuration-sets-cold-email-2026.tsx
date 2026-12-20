@@ -494,9 +494,10 @@ export default function AwsSesBounceComplaintConfigurationSetsColdEmail2026() {
         >
           cold email software
         </Link>{" "}
-        that sends through your connected Google Workspace, Microsoft 365, Zoho or
-        SMTP mailboxes, with its own bounce and complaint monitoring that pauses a
-        campaign automatically. Connecting your own SES account is not
+        for agencies and recruiters selling to clients abroad. It sends through
+        your connected Google Workspace, Microsoft 365, Zoho or SMTP mailboxes,
+        with bounce and complaint monitoring that pauses a campaign
+        automatically. Connecting your own SES account is not
         self-serve; if you need it, we can set up a custom connection on request,
         and the configuration-set setup in this guide still applies on the AWS
         side. If you&apos;d rather not run SES yourself, the Managed AWS SES

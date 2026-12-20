@@ -4,16 +4,10 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   BarChart3,
-  Bot,
   Building2,
   Code2,
-  Cog,
-  Globe,
   Linkedin,
   Mail,
-  Rocket,
-  Search,
-  Target,
   Users,
   Wrench,
   Zap,
@@ -32,38 +26,38 @@ const whatWeBuild = [
   {
     icon: <Mail className="w-5 h-5" />,
     color: "#0058be",
-    title: "Email Deliverability",
-    desc: "LeadSnipper — email-only cold email for agencies. Client workspaces, verification, pacing, auto-pause and domain health in one platform.",
+    title: "Cold email software",
+    desc: "LeadSnipper is cold email for agencies and recruiters selling to clients abroad. Verify the list, limit every mailbox, and pause when bounces climb.",
   },
   {
-    icon: <Bot className="w-5 h-5" />,
-    color: "#8b5cf6",
-    title: "AI Automation",
-    desc: "Custom AI agents that handle lead qualification, data enrichment, and follow-up scheduling — so your team focuses on closing.",
+    icon: <Building2 className="w-5 h-5" />,
+    color: "#0058be",
+    title: "Client workspaces",
+    desc: "Keep each client's mailboxes, lists and campaigns separate. Email only, with no white-label.",
   },
   {
-    icon: <Target className="w-5 h-5" />,
+    icon: <Zap className="w-5 h-5" />,
     color: "#b75b00",
-    title: "Outbound Systems",
-    desc: "End-to-end outbound pipelines — ICP research, prospect enrichment, multi-channel sequences, and meeting booking.",
+    title: "List verification",
+    desc: "Reoon checks run before launch. Invalid and risky addresses stay out of a live campaign. Bring your own Reoon key.",
+  },
+  {
+    icon: <Users className="w-5 h-5" />,
+    color: "#10b981",
+    title: "Mailbox limits",
+    desc: "Daily caps, delays and sender rotation so one inbox does not carry a client's whole campaign.",
   },
   {
     icon: <Wrench className="w-5 h-5" />,
-    color: "#10b981",
-    title: "CRM & Workflow Automation",
-    desc: "Connect your entire sales stack. Auto-scoring, auto-routing, auto-follow-ups. Your CRM becomes a revenue engine.",
-  },
-  {
-    icon: <Globe className="w-5 h-5" />,
     color: "#0058be",
-    title: "Web Apps & MVPs",
-    desc: "Conversion-engineered web experiences and production-ready MVPs — shipped in 6–8 weeks.",
+    title: "Setup support",
+    desc: "Google Workspace setup, inbox connection troubleshooting, and Microsoft account block support when the technical work is slowing you down.",
   },
   {
     icon: <BarChart3 className="w-5 h-5" />,
     color: "#131b2e",
-    title: "AI Dashboards & Analytics",
-    desc: "Real-time intelligence with predictive alerts. No more spreadsheets — just live data and actionable insights.",
+    title: "Campaign reports",
+    desc: "Analytics and PDF reports on eligible plans, so a client update is not a pile of screenshots.",
   },
 ];
 
@@ -71,26 +65,26 @@ const principles = [
   {
     icon: <Building2 className="w-5 h-5" />,
     color: "#0058be",
-    title: "Own your infrastructure",
-    desc: "We believe you should own your sending reputation, your data, and your growth systems. No vendor lock-in.",
+    title: "Protect the client domain",
+    desc: "Agencies and recruiters sell the client's work. The sending domain has to survive a bad list.",
   },
   {
     icon: <Zap className="w-5 h-5" />,
     color: "#b75b00",
-    title: "Automate the repetitive",
-    desc: "If a human is doing it every day and it follows a pattern, it should be automated. That's what we build.",
+    title: "Verify before send",
+    desc: "Invalid and risky addresses stay out of a live campaign. Reoon checks run with your own Reoon key.",
   },
   {
     icon: <Users className="w-5 h-5" />,
     color: "#10b981",
-    title: "Practitioner-built",
-    desc: "Every feature exists because we needed it ourselves. We don't build from spec — we build from experience.",
+    title: "Limit every mailbox",
+    desc: "Daily caps, delays and rotation keep one inbox from carrying a client's whole campaign.",
   },
   {
     icon: <Code2 className="w-5 h-5" />,
     color: "#8b5cf6",
-    title: "Ship fast, iterate faster",
-    desc: "We'd rather ship something useful this week than perfect something for three months. Speed wins.",
+    title: "Pause when bounces climb",
+    desc: "A campaign stops when bounce or complaint limits are reached, and stays paused until you acknowledge it.",
   },
 ];
 
@@ -111,16 +105,15 @@ export default function AboutPage() {
             <span className="section-tag justify-center mb-6">About Us</span>
             <h1 className="font-heading font-extrabold text-[#131b2e] mt-6">
               <span className="block text-3xl md:text-display-lg leading-[1.1] tracking-tight">
-                Building smarter systems
+                Cold email for agencies
               </span>
               <span className="block font-display italic text-[#0058be] text-3xl md:text-display-hero mt-2">
-                for scalable growth.
+                and recruiters.
               </span>
             </h1>
             <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto leading-relaxed">
-              We automate repetitive workflows, outbound operations, and manual
-              business processes so companies can focus on what actually
-              matters — growth.
+              LeadSnipper helps agencies and recruiters selling to clients abroad
+              verify the list, limit every mailbox, and pause when bounces climb.
             </p>
           </motion.div>
         </div>
@@ -184,28 +177,18 @@ export default function AboutPage() {
               {/* Right — Story */}
               <div className="md:col-span-3 space-y-5 text-body-md text-[#424754] leading-relaxed">
                 <p>
-                  I&apos;ve spent the last 5 years working in startup
-                  environments as a software developer, helping teams build
-                  products, systems, and internal tools.
+                  I&apos;ve spent the last 5 years as a software developer,
+                  building products and internal tools for startup teams.
                 </p>
                 <p>
-                  During that journey, I noticed a common pattern: most
-                  startups don&apos;t fail because they can&apos;t build. They
-                  fail because they struggle with sales, marketing,
-                  distribution, and consistent growth.
+                  Agencies and recruiters selling to clients abroad kept
+                  hitting the same wall: a cold campaign is easy to start, and
+                  a client domain is easy to burn.
                 </p>
                 <p>
-                  Like many technical founders, I also built multiple products
-                  and tools over the years. Some worked technically, but failed
-                  to gain traction because I underestimated how important
-                  distribution and growth infrastructure really are.
-                </p>
-                <p>
-                  That experience completely changed my perspective. I realized
-                  that building software is only one part of the equation. The
-                  real challenge is creating scalable systems that help
-                  businesses generate leads, automate repetitive work, improve
-                  outreach, and grow consistently.
+                  One unverified list, one mailbox sending too fast, or one
+                  bounce spike can take a client&apos;s outreach offline. The
+                  tool should stop that before it sends.
                 </p>
                 <p className="font-medium text-[#131b2e]">
                   That&apos;s why I started LeadSnipper.
@@ -231,23 +214,22 @@ export default function AboutPage() {
               <div className="absolute inset-0 bg-gradient-to-br from-[#0058be]/[0.03] via-transparent to-[#8b5cf6]/[0.02] pointer-events-none" />
               <div className="relative space-y-6 text-body-md text-[#424754] leading-relaxed">
                 <h2 className="font-heading font-bold text-headline-md text-[#131b2e]">
-                  Deliverability-first cold email{" "}
+                  Cold email for agencies and recruiters{" "}
                   <span className="font-display italic text-[#0058be]">
-                    on infrastructure you own.
+                    selling to clients abroad.
                   </span>
                 </h2>
                 <p>
-                  LeadSnipper is a deliverability-first cold email platform for
-                  B2B teams. Our mission is simple: help companies send from
-                  infrastructure they control — Google Workspace, Microsoft 365,
-                  Zoho or SMTP, plus Managed AWS SES — with verification, pacing, and
-                  reputation guardrails that keep domains healthy.
+                  LeadSnipper is cold email software for agencies and recruiters
+                  selling to clients abroad. Send from mailboxes you control —
+                  Google Workspace, Microsoft 365, Zoho or SMTP, plus Managed AWS
+                  SES — then verify every list, limit every mailbox, and pause a
+                  campaign when bounces or complaints climb.
                 </p>
                 <p>
-                  We also help teams with outbound systems, CRM automation,
-                  LinkedIn growth via SocialSnipper, and AI-driven workflows
-                  through a combination of software products and implementation
-                  services.
+                  If setup is the blocker, we help with Google Workspace,
+                  inbox connections, Microsoft account blocks, and Managed AWS
+                  SES. The product stays email only.
                 </p>
                 <p className="rounded-xl border border-[#c2c6d6]/30 bg-white/60 px-4 py-3 text-sm text-[#424754]">
                   <span className="font-medium text-[#131b2e]">Not Leads-Sniper.</span>{" "}
@@ -255,15 +237,9 @@ export default function AboutPage() {
                   Leads Sniper, a Google Maps scraping product. We build cold
                   email deliverability software at leadsnipper.com.
                 </p>
-                <p>
-                  Instead of adding more manual work, we believe businesses
-                  should operate with smarter systems, better automation, and
-                  scalable growth processes.
-                </p>
                 <p className="font-medium text-[#131b2e]">
-                  At LeadSnipper, we&apos;re building tools and systems that
-                  help teams move faster, sell smarter, and scale efficiently
-                  in the AI-first era.
+                  One bad list should not burn a client&apos;s domain. That is
+                  the job.
                 </p>
               </div>
             </div>
@@ -284,16 +260,15 @@ export default function AboutPage() {
             <span className="section-tag justify-center mb-6">
               What We Build
             </span>
-            <h2 className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
-              Products + services,{" "}
-              <span className="font-display italic text-[#b75b00]">
-                one growth stack.
+                <h2 className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6">
+              What we build for{" "}
+              <span className="font-display italic text-[#0058be]">
+                client outbound.
               </span>
             </h2>
             <p className="text-body-md text-[#727785] mt-4 max-w-xl mx-auto">
-              We don&apos;t just sell you a tool and wish you luck. We build
-              the infrastructure, configure the automation, and help you
-              operate it.
+              Software for agencies and recruiters, plus setup help when
+              domains, inboxes or DNS are in the way.
             </p>
           </motion.div>
 
@@ -390,8 +365,8 @@ export default function AboutPage() {
                 </span>
               </h2>
               <p className="text-sm text-[#727785] mb-6 max-w-lg mx-auto">
-                Whether you want to explore LeadSnipper, discuss growth
-                strategy, or just say hi — grab time on my calendar.
+                Talk through a client campaign, mailbox limits, or setup —
+                grab time on my calendar.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <a

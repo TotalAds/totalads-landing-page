@@ -431,7 +431,7 @@ export default function OutboundStack20Meetings() {
         stack matters, but consistency matters more.
       </p>
       <p className="text-[#475569] leading-relaxed">
-        LeadSnipper is the email-only platform we built to run this stack.
+        LeadSnipper is the cold email platform we built for agencies and recruiters selling to clients abroad.
         Separate workspaces per client. Reoon verification before send (bring your own key) for list quality. Domain
         health monitoring for deliverability. Multi-day sending for sustainable
         volume.{" "}

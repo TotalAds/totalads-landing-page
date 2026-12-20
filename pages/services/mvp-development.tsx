@@ -1,55 +1,55 @@
 import React from "react";
 import ServicePageLayout from "@/components/ServicePageLayout";
 
-export default function MVPDevelopmentService() {
+export default function MVPService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "SaaS & MVP Development — LeadSnipper | Validate Your Idea in 6-8 Weeks",
-        description: "Production-ready MVP in 6-8 weeks. We handle architecture, development, and deployment so you can focus on finding product-market fit.",
+        title: "Google Workspace Mailbox Setup for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Google Workspace mailbox setup help for agencies and recruiters selling to clients abroad, then connect those inboxes to LeadSnipper.",
         canonical: "https://leadsnipper.com/services/mvp-development",
       }}
-      badge="SaaS & MVP"
-      headline="Stop building decks."
-      headlineAccent="Start shipping product."
-      subtitle="Validate your idea in 6-8 weeks with a production-ready MVP. We handle architecture, development, and deployment so you can focus on finding product-market fit."
-      accentColor="#8b5cf6"
+      badge="Workspace mailboxes"
+      headline="Set up the mailboxes"
+      headlineAccent="then connect them."
+      subtitle="Google Workspace setup for agencies and recruiters selling to clients abroad. Connect those mailboxes, verify the list, limit every mailbox, and pause when bounces climb."
       problem={{
-        heading: "You've been planning this product",
-        headingAccent: "for six months.",
+        heading: "A campaign cannot start",
+        headingAccent: "on mailboxes that will not connect.",
         body: [
-          "You have the idea. You have the market insight. Maybe you even have paying customers waiting. But you don't have the engineering team to build it.",
-          "Hiring takes 3-6 months. Freelancers deliver inconsistent quality. Dev agencies want $200K and 6 months before you see anything.",
-          "What if you could go from concept to production-ready MVP in 6-8 weeks — with a team that's shipped SaaS products before?",
+          "Agencies often need extra Google Workspace mailboxes before a client campaign can send.",
+          "Setup help covers Workspace mailboxes and inbox connection. LeadSnipper then verifies the list, caps every mailbox, and pauses when bounces climb.",
+          "This is mailbox setup, not MVP or product development.",
         ],
       }}
       features={[
-        { icon: "🏗️", title: "Technical Architecture", desc: "We design the system architecture for scale from day one. No rewriting when you hit 1,000 users." },
-        { icon: "💻", title: "Full-Stack Development", desc: "Frontend, backend, database, auth, and integrations. Complete product development, not just a prototype." },
-        { icon: "🚀", title: "CI/CD Pipeline", desc: "Automated testing, staging environments, and one-click deployment. Ship updates confidently." },
-        { icon: "📦", title: "Launch Support", desc: "Production deployment, monitoring setup, and the first 30 days of post-launch support included." },
-        { icon: "📊", title: "Analytics & Feedback", desc: "Usage analytics, error tracking, and feedback collection built in from launch." },
-        { icon: "🔐", title: "Auth & Billing", desc: "User authentication, subscription billing, and team management — the boring-but-essential stuff, done right." },
+        { icon: "📬", title: "Google Workspace setup", desc: "Get client mailboxes ready on Google Workspace before they send." },
+        { icon: "🔗", title: "Inbox connection", desc: "Connect those mailboxes in LeadSnipper with the accounts you already control." },
+        { icon: "🔐", title: "DNS checks", desc: "Confirm SPF, DKIM and DMARC on the sending domain." },
+        { icon: "✅", title: "List verification", desc: "Verify the list with your own Reoon key before launch." },
+        { icon: "📉", title: "Mailbox limits", desc: "Cap every connected mailbox so one inbox does not carry the campaign." },
+        { icon: "⏸️", title: "Bounce pause", desc: "Pause the campaign when bounces or complaints climb." },
       ]}
       process={[
-        { step: "01", title: "Scope Sprint (Week 1)", desc: "We define the MVP feature set, technical architecture, and timeline together." },
-        { step: "02", title: "Design Sprint (Weeks 2-3)", desc: "Interactive prototypes, user flows, and design system creation." },
-        { step: "03", title: "Build Sprint (Weeks 4-7)", desc: "Agile development with weekly demos. You see working software every week." },
-        { step: "04", title: "Launch (Week 8)", desc: "Production deployment, monitoring, and handoff. Your product is live." },
+        { step: "01", title: "Prepare mailboxes", desc: "Set up the Google Workspace inboxes the client campaign will use." },
+        { step: "02", title: "Check DNS", desc: "Confirm the sending domain is authenticated." },
+        { step: "03", title: "Connect in LeadSnipper", desc: "Connect the mailboxes and verify the list." },
+        { step: "04", title: "Launch with caps", desc: "Start with daily limits and a bounce pause in place." },
       ]}
       results={[
-        "↓ 60% faster time to market vs. in-house",
-        "↓ $50K+ savings vs. traditional agencies",
-        "↑ Production-ready, not just a prototype",
-        "↑ Architecture designed for 10x scale",
-        "↓ Zero DevOps overhead for founders",
-        "↑ Weekly progress demos, no black boxes",
+        "Workspace mailboxes ready to connect",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "No warm-up pool",
+        "Email only",
       ]}
       faqs={[
-        { q: "What's included in the MVP?", a: "Full-stack web application with authentication, core features, basic analytics, deployment, and 30 days of post-launch support. We scope this together in Week 1." },
-        { q: "Can you build mobile apps?", a: "We build responsive web apps that work on all devices. For native iOS/Android, we use React Native. We'll recommend the right approach during scoping." },
-        { q: "Who owns the code?", a: "You own 100% of the code, design, and infrastructure. Full GitHub access from day one." },
-        { q: "What happens after the MVP?", a: "You can hire your own team (we help with handoff) or continue with us on a monthly retainer for ongoing development." },
+        { q: "Do you build MVPs?", a: "No. This page covers Google Workspace mailbox setup for LeadSnipper campaigns." },
+        { q: "Which inboxes can I connect?", a: "Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP." },
+        { q: "Do you find leads?", a: "No. You bring your own list." },
+        { q: "Does mailbox setup guarantee inbox placement?", a: "No. Verification, caps and a bounce pause lower risk. No tool can honestly guarantee the inbox." },
       ]}
     />
   );

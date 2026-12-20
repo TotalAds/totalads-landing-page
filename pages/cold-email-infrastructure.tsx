@@ -11,7 +11,7 @@ export default function ColdEmailInfrastructurePage() {
       pageKey="coldEmailInfrastructure"
       eyebrow="Cold Email Infrastructure"
       headline="Cold email infrastructure you control: domains, mailboxes and managed SES"
-      subheadline="Send from your own domains and mailboxes (Google Workspace, Microsoft 365, Zoho or SMTP). Need Amazon SES? Add Managed AWS SES, or ask us to set up a custom SES connection on request."
+      subheadline="Agencies and recruiters send from their own domains and mailboxes. Verify the list, limit every mailbox, and pause when bounces climb. Need Amazon SES? Add Managed AWS SES, or ask us to set up a custom SES connection on request."
       problemTitle="Your sender reputation is only as safe as your setup"
       problemDescription="Cold email reputation lives on your domains, mailboxes and sending IPs. Unverified lists, mailboxes pushed past safe daily volumes and campaigns that keep sending through a bounce spike are what usually damage it. LeadSnipper is built to stop those three things."
       outcomes={[

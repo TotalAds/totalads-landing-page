@@ -83,18 +83,19 @@ export default function MailshakeAlternatives() {
         <div className="bg-[#0058be] px-5 py-3 text-white flex items-center gap-3">
           <span className="font-bold text-lg">1. LeadSnipper</span>
           <span className="text-xs font-mono bg-white/20 px-2 py-0.5 rounded">
-            BEST VALUE (EMAIL-ONLY AGENCIES)
+            BEST VALUE (AGENCIES AND RECRUITERS)
           </span>
         </div>
         <div className="p-5 bg-white">
           <p className="text-[#475569] text-sm mb-4">
-            <Link href="/cold-email-software" className="text-[#0058be] font-semibold hover:underline">LeadSnipper</Link> is the most cost-effective Mailshake alternative for
-            email-only teams that care about deliverability. Each client gets a
+            <Link href="/cold-email-software" className="text-[#0058be] font-semibold hover:underline">LeadSnipper</Link> is the Mailshake alternative for
+            agencies and recruiters selling to clients abroad. Verify the list, limit every
+            mailbox, and pause when bounces climb. Each client gets a
             separate workspace (no white-label). Reoon verification before send (bring
             your own Reoon key) catches bad emails before they generate
             bounces. <Link href="/email-deliverability" className="text-[#0058be] hover:underline">Domain health monitoring</Link> shows DKIM, SPF, bounce
-            rate, and open rate per domain. And INR pricing (₹999/mo, $19) makes it
-            accessible to teams outside the US.
+            rate, and open rate per domain. INR pricing (₹999/mo, $19) is published
+            alongside USD.
           </p>
           <div className="grid md:grid-cols-3 gap-3 mb-4 text-sm">
             {[

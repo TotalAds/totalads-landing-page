@@ -7,8 +7,8 @@ export default function EmailWarmupPage() {
     <FeatureLandingPage
       pageKey="emailWarmup"
       eyebrow="Domain Reputation & Pacing"
-      headline="Protect inbox placement without artificial warmup pools"
-      subheadline="Mailbox providers increasingly detect and penalize shared warmup networks. LeadSnipper focuses on what actually protects reputation: DNS authentication, Reoon verification, daily caps, paced sending, and auto-pause when bounce or complaint rates spike."
+      headline="Protect client domains without artificial warmup pools"
+      subheadline="Agencies and recruiters protect client domains without a warm-up pool. LeadSnipper verifies the list, limits every mailbox, and pauses a campaign when bounces or complaints climb."
       problemTitle="Shared warmup pools are a fragile shortcut"
       problemDescription="Many tools sell artificial engagement networks that look like activity to filters — until providers catch the pattern. That can burn domains and create a false sense of readiness. LeadSnipper does not sell a warmup-pool product. We ship deliverability fundamentals instead."
       outcomes={[

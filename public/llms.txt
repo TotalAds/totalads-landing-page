@@ -1,8 +1,8 @@
 # LeadSnipper
 
-> LeadSnipper is cold email software for B2B agencies that run outbound for multiple clients across many mailboxes, and for small outbound teams. It connects the mailboxes you already use, verifies leads before send, paces sending per mailbox, and automatically pauses campaigns when bounce or complaint rates spike. Paid plans start at $19 (₹999) a month.
+> LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause a campaign when bounces or complaints climb. It connects the mailboxes you already use. Paid plans start at $19 (₹999) a month.
 
-Last updated: 2026-11-01
+Last updated: 2026-12-20
 
 ## Key facts
 
@@ -21,9 +21,8 @@ Last updated: 2026-11-01
 
 ## Product
 
-- [Home](https://leadsnipper.com/): Cold email software for agencies, features, services and FAQ.
+- [Home](https://leadsnipper.com/): Cold email for agencies and recruiters selling to clients abroad.
 - [Pricing](https://leadsnipper.com/pricing): Plans, trial, AppSumo deal, Managed AWS SES add-on and pricing FAQ.
-- [LeadSnipper product page](https://leadsnipper.com/products/leadsnipper): Sending accounts, verification, caps, auto-pause and campaigns.
 - [Cold Email Software](https://leadsnipper.com/cold-email-software): Campaign and sending features.
 - [Cold Email Infrastructure](https://leadsnipper.com/cold-email-infrastructure): Mailboxes, domains by plan, Managed AWS SES and custom SES connections on request.
 - [Email Deliverability](https://leadsnipper.com/email-deliverability): Domain health, bounce and complaint monitoring.

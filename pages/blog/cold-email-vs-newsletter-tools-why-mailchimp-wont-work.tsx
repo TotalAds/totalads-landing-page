@@ -295,8 +295,8 @@ export default function ColdEmailVsNewsletter() {
         LeadSnipper has all of these. Sending from your own mailboxes and domains,
         Reoon verification before send (bring your own Reoon key), daily caps
         and auto-pause instead of a warm-up pool, domain health monitoring in one screen, and multi-day campaign
-        pacing. It&apos;s what a cold email tool should be — built entirely for
-        outbound.
+        pacing. It is cold email for agencies and recruiters selling to clients
+        abroad.
       </p>
 
       <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">

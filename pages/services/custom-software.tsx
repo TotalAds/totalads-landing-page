@@ -5,51 +5,51 @@ export default function CustomSoftwareService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "Custom Business Software — LeadSnipper | Replace 10 SaaS Tabs With One Tool",
-        description: "Replace your disconnected SaaS tabs with one internal tool built for your exact workflow. We design, build, and maintain custom business software.",
+        title: "Domain and DNS Setup for Agencies and Recruiters | LeadSnipper",
+        description:
+          "SPF, DKIM, DMARC and sending-domain setup for agencies and recruiters selling to clients abroad, before a client campaign goes live.",
         canonical: "https://leadsnipper.com/services/custom-software",
       }}
-      badge="Custom Software"
-      headline="10 SaaS tabs."
-      headlineAccent="One custom tool."
-      subtitle="Replace your disconnected SaaS tabs with one internal tool built for your exact workflow. We design, build, and maintain it — you focus on growth."
-      accentColor="#0058be"
+      badge="Domain setup"
+      headline="Authenticate the domain"
+      headlineAccent="before the first send."
+      subtitle="Agencies and recruiters sending for clients abroad need SPF, DKIM and DMARC in place. Then verify the list, limit every mailbox, and pause when bounces climb."
       problem={{
-        heading: "You're paying $3K/month for tools",
-        headingAccent: "that don't talk to each other.",
+        heading: "A campaign on an unauthenticated domain",
+        headingAccent: "starts behind.",
         body: [
-          "Your team opens Notion for tasks, Airtable for data, Slack for updates, three different dashboards for metrics, and a spreadsheet for the stuff that doesn't fit anywhere.",
-          "Every new tool adds complexity. Every integration is fragile. And the 'quick fix' tools you adopted two years ago are now permanent infrastructure.",
-          "Custom software isn't a luxury anymore. It's how modern teams eliminate tool sprawl and move faster than competitors stuck on generic platforms.",
+          "Client mailboxes can be connected and still send from a domain that is missing SPF, DKIM or DMARC.",
+          "Setup help covers DNS checks before launch. LeadSnipper then verifies the list, caps every mailbox, and pauses when bounces climb.",
+          "This is sending-domain setup, not custom internal software.",
         ],
       }}
       features={[
-        { icon: "📋", title: "Workflow Analysis", desc: "We map every process your team runs across tools, identify redundancies, and design a unified system architecture." },
-        { icon: "💻", title: "Full-Stack Development", desc: "Modern web applications built with Next.js, React, and cloud infrastructure. Fast, secure, and scalable." },
-        { icon: "👥", title: "User Training", desc: "Comprehensive onboarding so your team adopts the new tool on day one. Video walkthroughs, documentation, and live sessions." },
-        { icon: "🔧", title: "Ongoing Maintenance", desc: "Bug fixes, feature additions, and performance monitoring. Your software stays current and fast." },
-        { icon: "🔒", title: "Security & Compliance", desc: "SOC 2 practices, encryption at rest and in transit, role-based access controls, and audit logging." },
-        { icon: "📊", title: "Analytics Built In", desc: "Usage analytics, performance metrics, and business KPIs baked into every application we build." },
+        { icon: "🔐", title: "SPF, DKIM, DMARC", desc: "Check that the sending domain is authenticated before a client campaign goes live." },
+        { icon: "🌐", title: "Custom domains", desc: "Starter includes 3 custom domains, Growth 10, and Scale unlimited." },
+        { icon: "📬", title: "Mailbox connection", desc: "Connect Google Workspace, Microsoft 365, Zoho or SMTP mailboxes on that domain." },
+        { icon: "✅", title: "List verification", desc: "Verify the list with your own Reoon key before launch." },
+        { icon: "📉", title: "Mailbox limits", desc: "Cap every mailbox so a new domain is not asked to carry too much volume." },
+        { icon: "⏸️", title: "Bounce pause", desc: "Pause the campaign when bounces or complaints climb." },
       ]}
       process={[
-        { step: "01", title: "Discovery", desc: "2-week deep-dive into your workflows, pain points, and requirements. We output a detailed spec." },
-        { step: "02", title: "Design", desc: "Interactive prototypes reviewed with your team. We iterate until the UX feels right." },
-        { step: "03", title: "Build", desc: "Agile development in 2-week sprints with demos at each milestone. You see progress weekly." },
-        { step: "04", title: "Launch & Support", desc: "Production deployment, team training, and transition to ongoing maintenance." },
+        { step: "01", title: "Pick the domain", desc: "Use a sending domain the client controls, separate from the main company site where possible." },
+        { step: "02", title: "Check DNS", desc: "Confirm SPF, DKIM and DMARC before mailboxes start sending." },
+        { step: "03", title: "Connect and verify", desc: "Connect mailboxes and verify the list with your Reoon key." },
+        { step: "04", title: "Launch with caps", desc: "Start with daily limits and a bounce pause in place." },
       ]}
       results={[
-        "↑ 80% team productivity improvement",
-        "↓ $2K+/month SaaS consolidation savings",
-        "↓ 90% reduction in context switching",
-        "↑ Unified data source for all teams",
-        "↓ Zero manual data syncing",
-        "↑ Custom features built for your exact needs",
+        "Domain authenticated before send",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "No warm-up pool",
+        "Email only",
       ]}
       faqs={[
-        { q: "How much does custom software cost?", a: "Projects typically range from $15K-$80K depending on complexity. We provide a detailed estimate after the discovery phase — no surprises." },
-        { q: "How long does development take?", a: "MVP in 6-8 weeks. Full-featured v1 in 10-14 weeks. We prioritize getting something useful in your hands quickly and iterating." },
-        { q: "What tech stack do you use?", a: "Next.js/React frontend, Node.js backend, PostgreSQL database, hosted on AWS or Vercel. We use proven, maintainable technology." },
-        { q: "What if we need changes after launch?", a: "We offer monthly maintenance retainers. Feature requests, bug fixes, and performance optimization are handled on an ongoing basis." },
+        { q: "Do you build custom software?", a: "No. This page covers sending-domain and DNS setup for LeadSnipper campaigns." },
+        { q: "Does LeadSnipper include warm-up?", a: "No. Keep daily caps low on new domains. LeadSnipper has no warm-up pool." },
+        { q: "Can I connect my own AWS SES account?", a: "Connecting your own AWS SES account is not self-serve. Managed AWS SES is an add-on, and a custom connection can be set up on request." },
+        { q: "Does DNS setup guarantee inbox placement?", a: "No. Authentication is required, and list quality, volume and complaints still matter." },
       ]}
     />
   );

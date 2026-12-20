@@ -5,50 +5,104 @@ export default function LeadGenService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "Lead Generation & Sales Automation — LeadSnipper | 20-40 Qualified Meetings/Month",
-        description: "Full outbound pipeline — ICP research, prospect enrichment, personalised sequences across email and LinkedIn. We book the meetings, you close the deals.",
+        title:
+          "Campaign Setup for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Setup help for agencies and recruiters selling to clients abroad. Connect mailboxes, verify the list, limit every mailbox, and pause when bounces climb.",
         canonical: "https://leadsnipper.com/services/lead-generation",
       }}
-      badge="Lead Generation"
-      headline="We book the meetings."
-      headlineAccent="You close the deals."
-      subtitle="Full outbound pipeline — ICP research, prospect enrichment, personalised sequences across email and LinkedIn. Stop prospecting. Start selling."
+      badge="Campaign setup"
+      headline="Set up the campaign."
+      headlineAccent="Protect the client domain."
+      subtitle="For agencies and recruiters selling to clients abroad. You bring the list. We help you connect mailboxes, verify contacts, set caps, and launch with a bounce pause."
       problem={{
-        heading: "Your reps spend 70% of their time",
-        headingAccent: "finding people to talk to.",
+        heading: "A first send should not",
+        headingAccent: "burn a client domain.",
         body: [
-          "You hired closers. But they spend most of their day building lists, writing sequences, and chasing dead leads through LinkedIn.",
-          "The pipeline is inconsistent. Some weeks are great. Others are empty. And the 'lead gen tools' you've tried either send garbage or cost a fortune.",
-          "What if you could hand your calendar to a team that fills it with qualified prospects — every week, without fail?",
+          "Agencies and recruiters often inherit a messy list, mixed mailboxes, and no daily cap. The first campaign then becomes a bounce problem.",
+          "LeadSnipper does not source leads. You bring the list, then the setup work is verification, mailbox limits, and a pause when bounces climb.",
+          "If Google Workspace, inbox connections, Microsoft account blocks or Managed AWS SES are in the way, we can help with that too.",
         ],
       }}
       features={[
-        { icon: "🎯", title: "ICP Research & List Building", desc: "We define your ideal customer profile, build targeted lists, and enrich every contact with verified data before any outreach begins." },
-        { icon: "📧", title: "Multi-Channel Sequences", desc: "Coordinated email + LinkedIn sequences with personalized messaging. Not templates — genuine, relevant outreach." },
-        { icon: "📅", title: "Meeting Booking", desc: "We handle the entire conversation from first touch to calendar invite. You show up to calls with qualified prospects." },
-        { icon: "🔄", title: "CRM Integration", desc: "Every interaction logged automatically. Pipeline stages, notes, and follow-ups synced to your CRM in real-time." },
-        { icon: "📊", title: "Weekly Pipeline Reports", desc: "Transparent reporting on outreach volume, response rates, meetings booked, and pipeline value." },
-        { icon: "🧠", title: "AI Lead Scoring", desc: "Machine learning identifies which prospects are most likely to convert. Hot leads get fast-tracked." },
+        {
+          icon: "📬",
+          title: "Mailbox connection",
+          desc: "Connect Google Workspace, Microsoft 365, Zoho or SMTP mailboxes you already control.",
+        },
+        {
+          icon: "✅",
+          title: "List verification",
+          desc: "Reoon checks run before launch with your own Reoon key. Invalid and risky addresses stay out of a live campaign.",
+        },
+        {
+          icon: "📉",
+          title: "Mailbox limits",
+          desc: "Daily caps, delays and sender rotation so one inbox does not carry a client's whole campaign.",
+        },
+        {
+          icon: "⏸️",
+          title: "Bounce pause",
+          desc: "A campaign pauses when bounce or complaint limits are reached, and stays paused until you acknowledge it.",
+        },
+        {
+          icon: "🗂️",
+          title: "Client workspaces",
+          desc: "Keep each client's mailboxes, lists and campaigns separate. Email only, with no white-label.",
+        },
+        {
+          icon: "🛠️",
+          title: "Setup support",
+          desc: "Google Workspace setup, inbox troubleshooting, Microsoft account block support, and Managed AWS SES when you need it.",
+        },
       ]}
       process={[
-        { step: "01", title: "ICP Workshop", desc: "90-minute deep-dive into your ideal customer, offer positioning, and competitive landscape." },
-        { step: "02", title: "Infrastructure Setup", desc: "Domain warming, inbox rotation, and sequence building. Takes 2-3 weeks." },
-        { step: "03", title: "Campaigns Launch", desc: "Targeted outreach begins across email and LinkedIn with daily monitoring." },
-        { step: "04", title: "Qualify & Book", desc: "Warm responses are qualified and meetings are booked directly on your calendar." },
+        {
+          step: "01",
+          title: "Walkthrough",
+          desc: "Review the client, the list, the mailboxes and the domains you plan to send from.",
+        },
+        {
+          step: "02",
+          title: "Connect and verify",
+          desc: "Connect mailboxes, check DNS, and run Reoon verification with your own Reoon key.",
+        },
+        {
+          step: "03",
+          title: "Set safeguards",
+          desc: "Set daily caps, delays and bounce or complaint limits before the first send.",
+        },
+        {
+          step: "04",
+          title: "Launch and watch",
+          desc: "Start the campaign. If bounces climb, the campaign pauses until you acknowledge it.",
+        },
       ]}
       results={[
-        "↑ 20–40 qualified meetings per month",
-        "↓ 70% reduction in prospecting time",
-        "↑ 15-25% average response rate",
-        "↓ Zero manual list building for your reps",
-        "↑ Consistent weekly pipeline generation",
-        "↑ Multi-channel touchpoints per prospect",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "Separate workspace per client",
+        "Email only: no LinkedIn steps",
+        "You bring your own leads",
       ]}
       faqs={[
-        { q: "What industries do you work with?", a: "We specialize in B2B SaaS, professional services, and tech companies. If you sell to businesses with a deal size above $5K, we can likely help." },
-        { q: "How quickly will we see meetings?", a: "Infrastructure setup takes 2-3 weeks. First qualified meetings typically arrive in weeks 3-4. Full pipeline velocity by month 2." },
-        { q: "Do you guarantee a specific number of meetings?", a: "We commit to activity volumes and process quality. Most clients see 20-40 qualified meetings per month once ramped. We share transparent metrics weekly." },
-        { q: "Will outreach damage our domain reputation?", a: "Absolutely not. We use proper domain warming, inbox rotation, and volume controls. We built LeadSnipper — deliverability is our core competency." },
+        {
+          q: "Do you find leads for us?",
+          a: "No. LeadSnipper does not include a lead database. You bring the list as a CSV, then verify and send.",
+        },
+        {
+          q: "Do you book meetings?",
+          a: "No. This is campaign setup, not a done-for-you meeting service. You run the outreach; we help the domain stay safe.",
+        },
+        {
+          q: "Do you run LinkedIn sequences?",
+          a: "No. LeadSnipper is email only.",
+        },
+        {
+          q: "Will setup guarantee inbox placement?",
+          a: "No. Verification, caps and a bounce pause lower risk. No tool can honestly guarantee the inbox.",
+        },
       ]}
     />
   );

@@ -171,9 +171,9 @@ export default function BlogIndex() {
               </span>
             </h1>
             <p className="text-body-lg text-[#727785] max-w-2xl mx-auto">
-              Practical strategies for domain health, email warmup, list
-              verification, and outbound at scale. Written by the team that
-              builds LeadSnipper.
+              Practical strategies for agencies and recruiters selling to
+              clients abroad: list verification, mailbox caps, bounce pauses,
+              and domain health. Written by the team that builds LeadSnipper.
             </p>
           </div>
         </section>
@@ -254,7 +254,7 @@ export default function BlogIndex() {
                     Cold Email by Industry
                   </span>
                   <span className="text-xs text-[#727785]">
-                    SaaS, agencies, real estate & more
+                    Agencies and recruiters, by client industry
                   </span>
                 </Link>
               </div>

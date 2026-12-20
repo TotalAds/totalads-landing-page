@@ -274,8 +274,8 @@ export default function ApolloAlternativeColdEmail() {
         >
           LeadSnipper
         </Link>{" "}
-        is built for this exact stack: import Apollo leads, verify them
-        in-platform, send from your own mailboxes with daily caps, and monitor{" "}
+        is built for agencies and recruiters selling to clients abroad: import
+        your list, verify it, send from your own mailboxes with daily caps, and monitor{" "}
         <Link
           href="/email-deliverability"
           className="text-[#0058be] font-medium hover:underline"

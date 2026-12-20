@@ -10,7 +10,7 @@ export default function SmartleadVsLeadSnipperPage() {
       competitor="Smartlead"
       eyebrow="Smartlead vs LeadSnipper"
       headline="Smartlead vs LeadSnipper"
-      subheadline="Smartlead is a strong agency platform with unlimited email accounts and white-label client workspaces. LeadSnipper is simpler, email-only and lower-priced, with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, but no white-label. Here is how they compare on pricing and features."
+      subheadline="Smartlead is a strong agency platform with unlimited email accounts and white-label client workspaces. LeadSnipper is cold email for agencies and recruiters selling to clients abroad: verify the list, cap every mailbox, and auto-pause on bounce spikes, with no white-label. Here is how they compare on pricing and features."
       competitorPrice="From $39/mo"
       competitorSummary="Smartlead is many agencies' default: unlimited email accounts on every plan and white-label client workspaces at $29 each from Pro. The trade-offs are per-client fees and paid add-ons such as verification."
       alternativesLink={{
@@ -75,7 +75,7 @@ export default function SmartleadVsLeadSnipperPage() {
         {
           question: "Is LeadSnipper a full Smartlead replacement?",
           answer:
-            "For email-only agencies that want mailbox caps, pre-send verification and auto-pause at a lower price, it can be. LeadSnipper has workspace management (a separate workspace per client), but it does not offer white-label. If you rely on Smartlead's white-label client workspaces, master inbox or add-ons such as SmartServers, check that LeadSnipper covers your workflow first.",
+            "For agencies and recruiters selling to clients abroad that want mailbox caps, pre-send verification and auto-pause at a lower price, it can be. LeadSnipper has workspace management (a separate workspace per client), but it does not offer white-label. If you rely on Smartlead's white-label client workspaces, master inbox or add-ons such as SmartServers, check that LeadSnipper covers your workflow first.",
         },
         {
           question: "Is LeadSnipper cheaper than Smartlead?",

@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import React from "react";
 
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/sections/Footer";
@@ -43,7 +43,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "starter",
     name: "Starter",
-    desc: "For founders and small teams doing outbound.",
+    desc: "For a small agency or recruiting desk.",
     mailboxesLabel: "10 sending mailboxes",
     volumeLabel: "10,000 emails / month",
     features: [
@@ -62,7 +62,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "growth",
     name: "Growth",
-    desc: "For agencies and growing sales teams scaling outbound.",
+    desc: "For agencies and recruiters running several clients.",
     mailboxesLabel: "50 sending mailboxes",
     volumeLabel: "100,000 emails / month",
     features: [
@@ -81,7 +81,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "scale",
     name: "Scale",
-    desc: "For high-volume teams that need dedicated infrastructure.",
+    desc: "For high-volume client outbound.",
     mailboxesLabel: "Unlimited sending mailboxes",
     volumeLabel: "500,000 emails / month",
     features: [
@@ -102,62 +102,10 @@ const PRODUCT_PLANS: ProductPlan[] = [
   },
 ];
 
-type ServiceTier = {
-  name: string;
-  inr: number | "Custom";
-  desc: string;
-  badge: string | null;
-  features: string[];
-};
-
-const SERVICE_TIERS: ServiceTier[] = [
-  {
-    name: "Pipeline Starter",
-    inr: 30000,
-    desc: "2 outbound channels + CRM + monthly strategy call.",
-    badge: null,
-    features: [
-      "Email + LinkedIn outbound",
-      "CRM setup & automation",
-      "Monthly strategy call",
-      "Weekly pipeline report",
-      "ICP research",
-    ],
-  },
-  {
-    name: "Pipeline Pro",
-    inr: 60000,
-    desc: "Full outbound engine + AI automation + weekly reviews.",
-    badge: "Popular",
-    features: [
-      "Everything in Starter",
-      "AI lead scoring",
-      "Multi-channel sequences",
-      "Weekly strategy reviews",
-      "Custom automation",
-      "Meeting booking",
-    ],
-  },
-  {
-    name: "Pipeline Enterprise",
-    inr: "Custom",
-    desc: "Dedicated pod — full GTM team extension.",
-    badge: "White Glove",
-    features: [
-      "Everything in Pro",
-      "Dedicated SDR team",
-      "Custom integrations",
-      "Brand content creation",
-      "Executive reporting",
-      "Quarterly business reviews",
-    ],
-  },
-];
-
 const MANAGED_SES = {
   name: "Managed SES",
   inr: 4999,
-  desc: "We configure, warm, and monitor your sending infrastructure end-to-end. Add to any paid plan.",
+  desc: "We configure and monitor Managed AWS SES for agencies and recruiters. Add to any paid plan.",
   features: [
     "Dedicated sending IP setup",
     "SPF / DKIM / DMARC hardening",
@@ -194,7 +142,6 @@ const NOT_FOR = [
 ];
 
 export default function PricingPage() {
-  const [mode, setMode] = useState<"product" | "service">("product");
   const { isIndia } = useUserRegion();
   const displayCurrency: DisplayCurrency = isIndia ? "INR" : "USD";
 
@@ -217,38 +164,16 @@ export default function PricingPage() {
           >
             <span className="section-tag justify-center mb-6">Pricing</span>
             <h1 className="font-heading font-bold text-headline-lg text-[#131b2e] mt-6 mb-4">
-              Pay less than Instantly.{" "}
+              Plans for agencies and recruiters.{" "}
               <span className="font-display italic text-[#0058be]">
-                Own more than Smartlead.
+                Protect every client domain.
               </span>
             </h1>
             <p className="text-body-md text-[#727785] max-w-lg mx-auto">
-              Three paid tiers. Mailbox-aware limits. Built for deliverability-first outbound teams.
+              Verify the list, limit every mailbox, and pause when bounces climb.
+              Built for agencies and recruiters selling to clients abroad.
             </p>
 
-            {/* Toggle */}
-            <div className="flex items-center justify-center gap-3 mt-10">
-              <button
-                onClick={() => setMode("product")}
-                className={`px-5 py-2.5 rounded-full text-sm font-heading font-semibold transition-all ${
-                  mode === "product"
-                    ? "bg-[#0058be] text-white shadow-md"
-                    : "bg-white text-[#727785] border border-[#c2c6d6]/40 hover:bg-[#f2f3ff]"
-                }`}
-              >
-                Self-Serve Platform
-              </button>
-              <button
-                onClick={() => setMode("service")}
-                className={`px-5 py-2.5 rounded-full text-sm font-heading font-semibold transition-all ${
-                  mode === "service"
-                    ? "bg-[#b75b00] text-white shadow-md"
-                    : "bg-white text-[#727785] border border-[#c2c6d6]/40 hover:bg-[#f2f3ff]"
-                }`}
-              >
-                Done-for-you Services
-              </button>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -297,7 +222,6 @@ export default function PricingPage() {
       </section>
 
       {/* Product Pricing */}
-      {mode === "product" && (
         <section className="py-16 bg-[#f2f3ff]/30 border-t border-[#c2c6d6]/20">
           <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-16">
             <motion.div
@@ -465,79 +389,6 @@ export default function PricingPage() {
             </motion.div>
           </div>
         </section>
-      )}
-
-      {/* Service Pricing */}
-      {mode === "service" && (
-        <section className="py-16 bg-[#f2f3ff]/30 border-t border-[#c2c6d6]/20">
-          <div className="max-w-[900px] mx-auto px-5 sm:px-6 lg:px-16">
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.4 }}
-              className="grid md:grid-cols-3 gap-5"
-            >
-              {SERVICE_TIERS.map((tier) => (
-                <div
-                  key={tier.name}
-                  className={`relative glass-card rounded-2xl p-7 transition-all hover:-translate-y-1 hover:shadow-lg ${
-                    tier.badge === "Popular"
-                      ? "border-2 border-[#b75b00] shadow-md"
-                      : "border border-[#c2c6d6]/20"
-                  }`}
-                >
-                  {tier.badge && (
-                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#b75b00] text-white px-3 py-0.5 rounded-full text-[10px] font-mono font-medium whitespace-nowrap">
-                      {tier.badge}
-                    </div>
-                  )}
-                  <h3 className="font-heading font-bold text-lg text-[#131b2e] mb-1 mt-1">
-                    {tier.name}
-                  </h3>
-                  <p className="text-xs text-[#727785] mb-5">{tier.desc}</p>
-                  <div className="mb-5">
-                    {typeof tier.inr === "number" ? (
-                      <>
-                        <div className="flex items-baseline gap-2">
-                          <span className="font-heading font-bold text-3xl text-[#b75b00]">
-                            {formatAmount(tier.inr, displayCurrency)}
-                          </span>
-                          <span className="text-sm text-[#727785]">/mo</span>
-                        </div>
-                        <div className="text-xs text-[#727785] mt-1">
-                          {displayCurrency === "INR"
-                            ? `USD: ${formatUsd(inrToUsd(tier.inr))}`
-                            : `INR: ${formatInr(tier.inr)}`}
-                        </div>
-                      </>
-                    ) : (
-                      <span className="font-heading font-bold text-2xl text-[#b75b00]">
-                        {tier.inr}
-                      </span>
-                    )}
-                  </div>
-                  <Link
-                    href="/contact"
-                    className="btn-amber block w-full text-sm text-center rounded-xl mb-6"
-                  >
-                    Book audit →
-                  </Link>
-                  <ul className="space-y-2.5">
-                    {tier.features.map((f) => (
-                      <li
-                        key={f}
-                        className="flex items-start gap-2 text-xs text-[#424754]"
-                      >
-                        <Check /> {f}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </motion.div>
-          </div>
-        </section>
-      )}
 
       {/* FAQ (mirrors the FAQPage JSON-LD above) */}
       <FAQSection

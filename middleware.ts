@@ -18,10 +18,10 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
-  if (pathname === "/LeadSnipper") {
+  if (pathname === "/LeadSnipper" || pathname === "/products/leadsnipper") {
     const url = request.nextUrl.clone();
-    url.pathname = "/products/leadsnipper";
-    return NextResponse.rewrite(url);
+    url.pathname = "/";
+    return NextResponse.redirect(url, 308);
   }
 
   if (host === "leadhub.leadsnipper.com" && pathname === "/") {
@@ -42,5 +42,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/leadhub", "/LeadHub", "/LeadSnipper"],
+  matcher: ["/", "/leadhub", "/LeadHub", "/LeadSnipper", "/products/leadsnipper"],
 };

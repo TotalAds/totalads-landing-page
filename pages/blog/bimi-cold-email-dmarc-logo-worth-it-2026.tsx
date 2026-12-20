@@ -197,7 +197,7 @@ export default function BimiColdEmailDmarcLogoWorthIt2026() {
         Where LeadSnipper fits
       </h2>
       <p className="text-[#475569] leading-relaxed mb-8">
-        LeadSnipper is built for teams that want deliverability infrastructure they
+        LeadSnipper is built for agencies and recruiters that want deliverability infrastructure they
         control — authentication hygiene, monitoring, verification, and sending —
         before vanity brand polish. Get the domain healthy; decide on BIMI after the
         boring work is done.

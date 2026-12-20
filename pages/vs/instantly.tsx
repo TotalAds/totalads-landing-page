@@ -10,7 +10,7 @@ export default function InstantlyVsLeadSnipperPage() {
       competitor="Instantly"
       eyebrow="Instantly vs LeadSnipper"
       headline="Instantly vs LeadSnipper"
-      subheadline="Instantly is easy to start with and includes unlimited email accounts and warm-up. LeadSnipper is email-only, with a separate workspace per client, mailbox caps, pre-send verification and auto-pause, and published INR pricing. Here is how they compare on pricing and features."
+      subheadline="Instantly is easy to start with and includes unlimited email accounts and warm-up. LeadSnipper is cold email for agencies and recruiters selling to clients abroad: verify every list, limit every mailbox, and pause when bounces climb. Here is how they compare on pricing and features."
       competitorPrice="From $47/mo"
       competitorSummary="Instantly is quick to launch, with unlimited email accounts and warm-up on every plan. For agencies, the main trade-off is billing: each client workspace needs its own subscription."
       alternativesLink={{

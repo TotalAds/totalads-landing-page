@@ -520,9 +520,10 @@ export default function MicrosoftSndsColdEmailOutlookDeliverability2026() {
         Postmaster alone is a full deliverability strategy.
       </p>
       <p className="text-[#475569] leading-relaxed mb-4">
-        When monitoring, warmup, verification, and owned SES infrastructure live
-        in one operating rhythm, fewer client domains die quietly on Outlook
-        while your Gmail charts look fine. That is the model{" "}
+        When monitoring, verification, mailbox caps, and owned sending
+        infrastructure live in one operating rhythm, fewer client domains die
+        quietly on Outlook while your Gmail charts look fine. That is the model
+        agencies and recruiters use with{" "}
         <Link
           href="/"
           className="text-[#0058be] font-medium hover:underline"

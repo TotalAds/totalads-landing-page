@@ -439,8 +439,8 @@ export default function InboxPlacementTestingSeedListColdEmail2026() {
         </li>
       </ul>
       <p className="text-[#475569] leading-relaxed mb-8">
-        That rhythm is easier when warmup, verification, and owned sending live
-        in one workflow — which is the model{" "}
+        That rhythm is easier when verification, mailbox caps, and owned sending live
+        in one workflow — which is the model agencies and recruiters use with{" "}
         <Link
           href="/"
           className="text-[#0058be] font-medium hover:underline"

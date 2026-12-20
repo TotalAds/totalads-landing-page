@@ -413,9 +413,9 @@ export default function BlogLayout({
                     Ready to own your cold email deliverability?
                   </h3>
                   <p className="text-sm text-[#727785] mb-6 max-w-lg mx-auto">
-                    LeadSnipper gives you mailbox-level daily caps, pacing, Reoon
-                    verification before send (bring your own Reoon key), and
-                    bounce and complaint auto-pause — all in one platform. Explore our{" "}
+                    LeadSnipper is cold email for agencies and recruiters selling
+                    to clients abroad. Verify the list, limit every mailbox, and
+                    pause when bounces climb. Explore our{" "}
                     <Link href="/cold-email-software" className="text-[#0058be] hover:underline">
                       cold email software
                     </Link>.

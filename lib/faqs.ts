@@ -5,6 +5,43 @@ export interface FAQItem {
 
 export const homepageFaqs: FAQItem[] = [
   {
+    question: "Who is LeadSnipper for?",
+    answer:
+      "Agencies and recruiters selling to clients abroad. Recruiters use it for client outreach, not candidate mail. You bring the list, then verify, cap every mailbox, and pause when bounces climb.",
+  },
+  {
+    question: "Can I use the inboxes I already have?",
+    answer:
+      "Yes. LeadSnipper supports Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP accounts.",
+  },
+  {
+    question: "Does LeadSnipper guarantee inbox placement?",
+    answer:
+      "No. Verification, per-mailbox limits and monitoring lower your risk, but no tool can honestly guarantee the inbox.",
+  },
+  {
+    question: "How does it protect sender reputation?",
+    answer:
+      "It flags risky addresses before sending, lets you cap and pace each mailbox, and pauses a campaign when your bounce or complaint limits are reached. The pause stays until you acknowledge it.",
+  },
+  {
+    question: "Does LeadSnipper find leads for me?",
+    answer:
+      "No. You bring your own list as a CSV and LeadSnipper helps you verify and organise it.",
+  },
+  {
+    question: "Can I share campaign reports with clients?",
+    answer:
+      "Yes. You can export PDF campaign reports on eligible plans.",
+  },
+  {
+    question: "Is there a free trial?",
+    answer: "Yes, 14 days, no credit card required.",
+  },
+];
+
+export const productFaqs: FAQItem[] = [
+  {
     question: "Can I use the inboxes I already have?",
     answer:
       "Yes. LeadSnipper supports Google Workspace, Microsoft 365/Outlook, Zoho, and custom SMTP/IMAP sending accounts.",
@@ -37,7 +74,7 @@ export const homepageFaqs: FAQItem[] = [
   {
     question: "Does LeadSnipper support client workspaces or white-label?",
     answer:
-      "LeadSnipper has workspace management, so agencies can keep each client in a separate workspace. It does not offer white-label. LeadSnipper is email only, with no LinkedIn steps.",
+      "LeadSnipper has workspace management, so agencies and recruiters can keep each client in a separate workspace. It does not offer white-label. LeadSnipper is email only, with no LinkedIn steps.",
   },
   {
     question: "Can you help us set up our outbound system?",

@@ -5,50 +5,51 @@ export default function WebAppsService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "Conversion Web Applications — LeadSnipper | Revenue-Engineered Web Experiences",
-        description: "Landing pages, portals, and web apps designed to convert visitors into customers. 40-70% conversion rate improvements through data-driven design.",
+        title: "Inbox Connection Help for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Inbox connection troubleshooting for agencies and recruiters selling to clients abroad: Google Workspace, Microsoft 365, Zoho and SMTP.",
         canonical: "https://leadsnipper.com/services/web-apps",
       }}
-      badge="Web Applications"
-      headline="Beautiful websites don't convert."
-      headlineAccent="Engineered ones do."
-      subtitle="Revenue-engineered web experiences — not just aesthetic ones. Landing pages, portals, and apps designed to convert visitors into customers."
+      badge="Inbox connections"
+      headline="If the inbox will not connect,"
+      headlineAccent="fix that first."
+      subtitle="Inbox connection troubleshooting for agencies and recruiters selling to clients abroad. Then verify the list, limit every mailbox, and pause when bounces climb."
       problem={{
-        heading: "You redesigned your site.",
-        headingAccent: "Conversion didn't change.",
+        heading: "A campaign cannot launch",
+        headingAccent: "on a mailbox that will not connect.",
         body: [
-          "Your website looks great. The designer nailed it. But your conversion rate is still 1.2% and nobody can explain why.",
-          "Pretty doesn't equal profitable. Most web agencies optimize for aesthetics. We optimize for the action you need visitors to take.",
-          "Every pixel, every word, every interaction on your site should move the visitor closer to a conversion. That's what conversion engineering means.",
+          "Google Workspace, Microsoft 365, Zoho or SMTP accounts sometimes fail to connect, or a Microsoft account is blocked.",
+          "Setup help covers inbox connection troubleshooting. LeadSnipper then verifies the list, caps every mailbox, and pauses when bounces climb.",
+          "This is inbox setup, not website or web-app development.",
         ],
       }}
       features={[
-        { icon: "🎨", title: "UX/UI Design", desc: "Data-informed design that balances aesthetics with conversion psychology. Every screen has a purpose." },
-        { icon: "💻", title: "Full-Stack Development", desc: "Next.js, React, and modern web tech. Fast load times, responsive layouts, and SEO built in." },
-        { icon: "🧪", title: "A/B Testing Framework", desc: "Built-in experimentation infrastructure. Test headlines, CTAs, layouts, and pricing displays." },
-        { icon: "⚡", title: "Performance Optimization", desc: "Sub-2-second load times. Core Web Vitals optimized. Speed directly impacts conversion." },
-        { icon: "📊", title: "Analytics Integration", desc: "Event tracking, funnel visualization, and heatmap integration. Know exactly where users drop off." },
-        { icon: "🔍", title: "SEO Architecture", desc: "Technical SEO built into the foundation — meta tags, structured data, sitemap, and crawl optimization." },
+        { icon: "🔗", title: "Connection troubleshooting", desc: "Work through Google Workspace, Microsoft 365, Zoho or SMTP connection issues." },
+        { icon: "🛑", title: "Microsoft account blocks", desc: "Help when a Microsoft account block is stopping a client campaign from sending." },
+        { icon: "📬", title: "Supported inboxes", desc: "Connect the mailboxes you already control. LeadSnipper does not provide a shared sending pool." },
+        { icon: "✅", title: "List verification", desc: "Verify the list with your own Reoon key before launch." },
+        { icon: "📉", title: "Mailbox limits", desc: "Cap every connected mailbox after it is sending." },
+        { icon: "⏸️", title: "Bounce pause", desc: "Pause the campaign when bounces or complaints climb." },
       ]}
       process={[
-        { step: "01", title: "Conversion Audit", desc: "We analyze your current site, identify drop-off points, and map the ideal user journey." },
-        { step: "02", title: "Design & Prototype", desc: "Wireframes and interactive prototypes tested against conversion best practices." },
-        { step: "03", title: "Build & Optimize", desc: "Development with performance and SEO baked in. A/B testing setup from day one." },
-        { step: "04", title: "Launch & Iterate", desc: "Go live with monitoring, then continuous optimization based on real user data." },
+        { step: "01", title: "Name the mailbox", desc: "Tell us which provider and domain the client campaign needs." },
+        { step: "02", title: "Troubleshoot the connection", desc: "Work through login, SMTP/IMAP, or Microsoft account block issues." },
+        { step: "03", title: "Verify and cap", desc: "Once connected, verify the list and set daily limits." },
+        { step: "04", title: "Launch", desc: "Start the campaign with a bounce pause in place." },
       ]}
       results={[
-        "↑ 40–70% conversion rate improvement",
-        "↑ 2x average session duration",
-        "↓ 50% bounce rate reduction",
-        "↑ Sub-2-second page load times",
-        "↑ 90+ Google PageSpeed score",
-        "↑ SEO-ready architecture from day one",
+        "Mailboxes connected",
+        "List verified before send",
+        "Every mailbox capped",
+        "Campaign pauses on bounce spikes",
+        "You send from mailboxes you control",
+        "Email only",
       ]}
       faqs={[
-        { q: "What's the difference between a web app and a website?", a: "A website presents information. A web app lets users take actions — sign up, manage data, interact with features. We build both, but our specialty is conversion-focused experiences." },
-        { q: "Do you redesign existing sites or only build new ones?", a: "Both. We can optimize your existing site's conversion funnel or build from scratch. We'll recommend the right approach after auditing your current setup." },
-        { q: "What CMS do you use?", a: "We typically build with Next.js for maximum performance and flexibility. For content-heavy sites, we integrate headless CMS options like Sanity or Contentful." },
-        { q: "How do you measure conversion improvement?", a: "We set up proper analytics tracking before launch, establish baseline metrics, and run controlled experiments. You see exactly what changed and by how much." },
+        { q: "Do you build websites or web apps?", a: "No. This page covers inbox connection help for LeadSnipper campaigns." },
+        { q: "Which inboxes are supported?", a: "Google Workspace, Microsoft 365/Outlook, Zoho and custom SMTP/IMAP." },
+        { q: "Do you offer Microsoft account block support?", a: "Yes. That is part of setup help when a blocked Microsoft account is stopping sending." },
+        { q: "Do you find leads?", a: "No. You bring your own list." },
       ]}
     />
   );

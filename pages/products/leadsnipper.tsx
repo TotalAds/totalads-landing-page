@@ -19,6 +19,7 @@ import LastUpdated from "@/components/LastUpdated";
 import SpeakableAnswer from "@/components/SpeakableAnswer";
 import CTASection from "@/components/sections/CTASection";
 import FAQSection from "@/components/sections/FAQSection";
+import { productFaqs } from "@/lib/faqs";
 import Footer from "@/components/sections/Footer";
 import SEO from "@/components/SEO";
 import { Navbar } from "@/components/ui/navbar";
@@ -127,7 +128,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "starter",
     name: "Starter",
-    desc: "For founders and small teams doing outbound.",
+    desc: "For a small agency or recruiting desk.",
     mailboxesLabel: "10 sending mailboxes",
     volumeLabel: "10,000 emails / month",
     features: [
@@ -146,7 +147,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "growth",
     name: "Growth",
-    desc: "For agencies and growing sales teams scaling outbound.",
+    desc: "For agencies and recruiters running several clients.",
     mailboxesLabel: "50 sending mailboxes",
     volumeLabel: "100,000 emails / month",
     features: [
@@ -165,7 +166,7 @@ const PRODUCT_PLANS: ProductPlan[] = [
   {
     id: "scale",
     name: "Scale",
-    desc: "For high-volume teams that need dedicated infrastructure.",
+    desc: "For high-volume client outbound.",
     mailboxesLabel: "Unlimited sending mailboxes",
     volumeLabel: "500,000 emails / month",
     features: [
@@ -328,11 +329,11 @@ export default function LeadSnipperProduct() {
             </h1>
             <div className="max-w-2xl mx-auto text-left">
               <SpeakableAnswer>
-                LeadSnipper is email-only cold email software for B2B agencies and
-                outbound teams, built around per-mailbox daily caps, Reoon verification
-                before send, and automatic pause on bounce or complaint spikes.
-                LeadSnipper keeps each client in a separate workspace and starts at
-                $19 (₹999) a month with a 14-day trial.
+                LeadSnipper is cold email software for agencies and recruiters
+                selling to clients abroad. Verify every list, limit every mailbox,
+                and pause a campaign when bounces or complaints climb. LeadSnipper
+                keeps each client in a separate workspace and starts at $19 (₹999)
+                a month with a 14-day trial.
               </SpeakableAnswer>
               <LastUpdated className="mt-4 text-center" />
             </div>
@@ -520,7 +521,7 @@ export default function LeadSnipperProduct() {
       <LeadSnipperPricing />
 
       {/* FAQ */}
-      <FAQSection />
+      <FAQSection faqs={productFaqs} />
 
       {/* CTA */}
       <CTASection />

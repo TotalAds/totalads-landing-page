@@ -91,7 +91,7 @@ export default function ServicePageLayout({
     serviceType: badge,
     audience: {
       "@type": "Audience",
-      audienceType: "B2B founders, sales teams, growth teams, and outbound agencies",
+      audienceType: "agencies and recruiters selling to clients abroad",
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -166,7 +166,11 @@ export default function ServicePageLayout({
               </span>
             </h1>
             <div className="max-w-2xl mx-auto text-left">
-              <SpeakableAnswer>{subtitle}</SpeakableAnswer>
+              <SpeakableAnswer>
+                {subtitle} LeadSnipper is cold email for agencies and recruiters
+                selling to clients abroad: verify the list, limit every mailbox,
+                and pause when bounces climb.
+              </SpeakableAnswer>
               <LastUpdated className="mt-4 text-center" />
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">

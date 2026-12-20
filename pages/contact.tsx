@@ -167,8 +167,9 @@ export default function Contact() {
                 </span>
               </h1>
               <p className="text-body-lg text-[#727785] max-w-2xl mx-auto">
-                Questions about cold email, pricing, or partnerships? Send a
-                message — our team replies within one business day.
+                Questions from agencies and recruiters about cold email, pricing,
+                or partnerships? Send a message — our team replies within one
+                business day.
               </p>
             </motion.div>
           </div>

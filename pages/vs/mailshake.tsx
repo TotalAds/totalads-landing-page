@@ -9,7 +9,7 @@ export default function MailshakeAlternativePage() {
       competitor="Mailshake"
       eyebrow="Mailshake vs LeadSnipper"
       headline="Mailshake vs LeadSnipper"
-      subheadline="Mailshake prices per user and adds a dialer and LinkedIn automation on its Sales Engagement plan. LeadSnipper is email-only, priced per plan rather than per seat, with a separate workspace per client, mailbox caps, pre-send verification and auto-pause."
+      subheadline="Mailshake prices per user and adds a dialer and LinkedIn automation on its Sales Engagement plan. LeadSnipper is email-only cold email for agencies and recruiters selling to clients abroad, priced per plan: verify the list, cap every mailbox, and auto-pause on bounce spikes."
       competitorPrice="From $29/user/mo"
       competitorSummary="Mailshake suits sales teams that want simple sequences, and phone or LinkedIn steps on Sales Engagement. Agencies running many client mailboxes should compare per-user pricing and sending-account limits with a flat plan."
       alternativesLink={{

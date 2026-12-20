@@ -415,9 +415,10 @@ export default function BlogPost3() {
         don&apos;t become blacklists.
       </p>
       <p className="text-[#475569] leading-relaxed">
-        LeadSnipper combines all three into one platform built on AWS SES.
-        Warmup, Reoon verification, and domain health — plus campaign
-        management, analytics, and AI-powered drafting. If you&apos;re tired of
+        LeadSnipper is cold email for agencies and recruiters selling to clients
+        abroad. It does not include a warm-up pool. Daily caps, pacing,
+        Reoon verification before send, and domain health monitoring sit in one
+        platform, with a separate workspace per client. If you&apos;re tired of
         duct-taping 4 tools together and still wondering why your emails land
         in spam,{" "}
         <Link

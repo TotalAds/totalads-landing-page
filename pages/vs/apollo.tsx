@@ -10,7 +10,7 @@ export default function ApolloAlternativePage() {
       eyebrow="Apollo vs LeadSnipper"
       competitorPrice="From $49/seat/mo"
       headline="Apollo vs LeadSnipper for cold email"
-      subheadline="Apollo is a data-first sales platform with contact data and sequences. LeadSnipper is email-only cold email software: you bring your own leads, and it adds a separate workspace per client, mailbox caps, pre-send verification and bounce/complaint auto-pause."
+      subheadline="Apollo is a data-first sales platform with contact data and sequences. LeadSnipper is cold email for agencies and recruiters selling to clients abroad: you bring your own leads, then verify the list, limit every mailbox, and pause when bounces climb."
       competitorSummary="Apollo is strongest when you need a contact database and sequences in one tool. Teams that already have lead data, or agencies sending for several clients, often want a sending tool focused on mailbox limits and list safety."
       competitorBestFor={[
         "Teams that need a contact database and basic email sequences in one tool",

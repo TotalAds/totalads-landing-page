@@ -407,8 +407,8 @@ export default function EmailListCleaning() {
         LeadSnipper makes verification non-negotiable by building Reoon
         verification directly into the lead upload flow. Combined with
         bounce/complaint auto-pause, domain health monitoring, and
-        deliverability pacing, it&apos;s the deliverability stack that protects
-        your campaigns from bounce disasters.{" "}
+        deliverability pacing, it is the stack agencies and recruiters use so
+        client campaigns do not bounce into a burned domain.{" "}
         <Link
           href="https://app.leadsnipper.com/signup?product=leadsnipper"
           className="text-[#3b82f6] font-semibold hover:underline"

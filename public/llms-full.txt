@@ -1,14 +1,14 @@
 # LeadSnipper — Complete Content Reference
 
-> LeadSnipper is email-only cold email software for B2B agencies and small outbound teams: connect your mailboxes, verify leads before send (bring your own Reoon key), set per-mailbox limits, and auto-pause campaigns on bounce or complaint spikes. Agencies get a separate workspace per client. No LinkedIn steps, no white-label, no warm-up feature, no lead database, no free plan (14-day trial). Plans from $19 (₹999) a month.
+> LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Verify every list, limit every mailbox, and pause a campaign when bounces or complaints climb. Connect your mailboxes, keep each client in a separate workspace, and bring your own Reoon key. No LinkedIn steps, no white-label, no warm-up feature, no lead database, no free plan (14-day trial). Plans from $19 (₹999) a month.
 
-Last updated: 2026-11-01
+Last updated: 2026-12-20
 
 ---
 
 ## Product Overview
 
-LeadSnipper is a deliverability-first cold email platform that helps businesses send from mailboxes and domains they control — Google Workspace, Microsoft 365, Zoho or SMTP — with reputation protection, AI-powered personalization, and advanced campaign automation.
+LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Send from mailboxes and domains you control — Google Workspace, Microsoft 365, Zoho or SMTP — then verify the list, limit every mailbox, and pause when bounces climb.
 
 ### Core Capabilities
 
@@ -31,10 +31,10 @@ LeadSnipper is a deliverability-first cold email platform that helps businesses 
 
 ### Who It's For
 
-- B2B founders and operators running founder-led outbound
-- Sales and SDR teams that need safer cold email operations
-- Growth teams that care about deliverability, list quality, and cost control
-- Agencies managing outbound for multiple clients or sending domains
+- Agencies selling to clients abroad
+- Recruiters selling to clients, not candidates
+- Teams that keep each client in a separate workspace
+- Operators who verify lists, cap mailboxes, and pause on bounce or complaint spikes
 
 ---
 
@@ -76,7 +76,7 @@ Managed AWS SES: add-on to any paid plan, ₹4,999 a month.
 
 ## Cold Email Software
 
-LeadSnipper is cold email software for agencies. It automates outreach, verifies leads before send (bring your own Reoon key), paces sending per mailbox, and tracks deliverability. It does not include warm-up.
+LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. It automates outreach, verifies leads before send (bring your own Reoon key), paces sending per mailbox, and pauses campaigns when bounce or complaint rates spike. It does not include warm-up.
 
 Key features:
 - Campaign builder with multi-step follow-up sequences
@@ -337,26 +337,28 @@ A sudden open-rate drop is usually a deliverability warning:
 
 ## Cold Email by Industry
 
+These pages are for agencies and recruiters selling to clients abroad. LeadSnipper is not positioned as software for the industry itself as the buyer.
+
 ### Cold Email for SaaS
-Challenges: Long sales cycles, multiple ICPs, high-volume outreach risks. Solution: Separate domains per ICP, verify every lead, ramp over 2-4 weeks, keep daily volume under 50 per domain until established.
+Agencies and recruiters selling to SaaS clients: separate workspace per client, verify every lead, cap mailboxes, pause when bounces climb.
 
 ### Cold Email for B2B Startups
-Challenges: One domain mistake kills all company email, limited budget. Solution: Buy separate outreach domains, start with 10-20 emails/day, verify every lead, track reply rates by ICP.
+Agencies and recruiters selling to startup clients: verify scraped lists, keep daily volume modest, pause on bounce spikes.
 
 ### Cold Email for Agencies
 Challenges: Multi-client domain management, keeping one client's mistakes away from another. Solution: A separate LeadSnipper workspace per client, separate domains per client, PDF reports, verify all client lists before launch. Growth includes 50 mailboxes and 10 custom domains; Scale has unlimited of both. White-label is not offered.
 
 ### Cold Email for Recruiters
-Challenges: High-volume triggers spam filters, stale LinkedIn exports. Solution: Verify candidate emails, role-specific subjects, rotate 2-3 sending domains.
+Recruiters selling to clients, not candidates. Verify hiring-manager lists, cap each mailbox, pause when bounces climb.
 
 ### Cold Email for Consultants
-Challenges: Limited budget, personal brand depends on inbox placement. Solution: Send from personal domain, keep volume modest (20-40/day), genuine personalization.
+Agencies and recruiters selling to consulting firms: verify small high-value lists, cap mailboxes, pause when bounces climb.
 
 ### Cold Email for Healthcare
-Challenges: HIPAA considerations, aggressive spam filtering. Solution: Never include PHI, verify against role-based emails, professional tone, ramp over 3-4 weeks.
+Agencies and recruiters selling to healthcare clients: never include PHI, verify business emails, pause when bounces climb.
 
 ### Cold Email for Fintech
-Challenges: Compliance requirements, stricter spam filtering. Solution: Dedicated outreach domain, avoid financial claims, verify all contacts, monitor complaint rates.
+Agencies and recruiters selling to fintech clients: dedicated outreach domain per client, verify role-based lists, pause on complaint spikes.
 
 ### Cold Email for Real Estate
 Challenges: Outdated property owner lists, compliance. Solution: Verify property owner emails, local domain names, low initial volume, clear opt-out.
@@ -402,7 +404,7 @@ The Scale plan includes a developer REST API, custom webhooks and continuous Goo
 
 ## Company
 
-Founded in 2024 by Rehan Qureshi after 5 years in startup environments. LeadSnipper is building AI-powered growth infrastructure for modern B2B businesses.
+Founded in 2024 by Rehan Qureshi after 5 years in startup environments. LeadSnipper builds cold email software for agencies and recruiters selling to clients abroad.
 
 Contact: rehan@leadsnipper.com
 Website: https://leadsnipper.com

@@ -283,8 +283,9 @@ export default function SavingsCalculatorPage() {
               </span>
             </h1>
             <p className="text-body-lg text-[#424754] mt-6 max-w-2xl mx-auto">
-              Enter your monthly email volume, pick your current tool, and see
-              exactly how much you save with LeadSnipper — in seconds.
+              For agencies and recruiters selling to clients abroad. Enter your
+              monthly email volume, pick your current tool, and see how much you
+              save with LeadSnipper.
             </p>
           </motion.div>
         </div>

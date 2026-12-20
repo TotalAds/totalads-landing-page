@@ -7,8 +7,8 @@ export default function ColdEmailSoftwarePage() {
     <FeatureLandingPage
       pageKey="coldEmailSoftware"
       eyebrow="Cold Email Software"
-      headline="Cold email software that sends 10,000+ emails without hitting spam"
-      subheadline="LeadSnipper is email-only cold email software for agencies and small outbound teams. Connect your mailboxes, keep each client in a separate workspace, verify every lead, pace sending safely and auto-pause on bounce or complaint spikes."
+      headline="Cold email software for agencies and recruiters"
+      subheadline="LeadSnipper is cold email software for agencies and recruiters selling to clients abroad. Connect your mailboxes, keep each client in a separate workspace, verify every lead, limit every mailbox and pause when bounces climb."
       problemTitle="Most domain damage comes from three avoidable mistakes"
       problemDescription="Unverified lists, mailboxes pushed past safe daily volumes, and campaigns that keep sending through a bounce spike. LeadSnipper is built to stop all three, with clear flat pricing."
       outcomes={[
@@ -61,7 +61,7 @@ export default function ColdEmailSoftwarePage() {
         {
           question: "What is the best cold email software in 2026?",
           answer:
-            "It depends on your priority. For email-only agencies on a budget that want separate client workspaces, mailbox caps, verification before send and auto-pause, LeadSnipper is a strong choice from $19 (₹999) a month. Instantly is a simple start with warm-up included, and lemlist or Reply.io suit LinkedIn-heavy teams. See our comparison of 9 tools.",
+            "It depends on your priority. For agencies and recruiters selling to clients abroad that want separate client workspaces, mailbox caps, verification before send and auto-pause, LeadSnipper is a strong choice from $19 (₹999) a month. Instantly is a simple start with warm-up included, and lemlist or Reply.io suit LinkedIn-heavy teams. See our comparison of 9 tools.",
         },
         {
           question: "Can I send bulk cold email without getting blacklisted?",

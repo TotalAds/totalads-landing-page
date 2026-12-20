@@ -5,50 +5,51 @@ export default function AIAutomationService() {
   return (
     <ServicePageLayout
       seo={{
-        title: "AI Automation Services — LeadSnipper | Custom AI Agents for B2B Growth",
-        description: "Custom AI agents that handle lead qualification, data enrichment, follow-up scheduling, and CRM automation. Save 15-20 hours per week with intelligent automation.",
+        title: "Sending Safeguards Setup for Agencies and Recruiters | LeadSnipper",
+        description:
+          "Set mailbox caps, sending delays, list verification and bounce pauses for agencies and recruiters selling to clients abroad.",
         canonical: "https://leadsnipper.com/services/ai-automation",
       }}
-      badge="AI Automation"
-      headline="Your team is brilliant."
-      headlineAccent="They shouldn't do robotic work."
-      subtitle="Custom AI agents that handle repetitive operations — lead qualification, data enrichment, follow-up scheduling — 24/7 without human intervention."
+      badge="Sending safeguards"
+      headline="Automate the pause."
+      headlineAccent="Keep the mailbox in check."
+      subtitle="LeadSnipper caps every mailbox, verifies the list, and pauses a campaign when bounces climb. Setup help for agencies and recruiters selling to clients abroad."
       problem={{
-        heading: "Your team spends 60% of their time",
-        headingAccent: "on work a machine should do.",
+        heading: "A campaign that keeps sending",
+        headingAccent: "after bounces climb is the risk.",
         body: [
-          "Data entry. Lead scoring by gut feel. Copy-pasting between tabs. Following up on cold threads that went nowhere.",
-          "Meanwhile, your best reps — the ones who can actually close — are buried in admin. They're not selling. They're surviving.",
-          "AI automation isn't about replacing your team. It's about removing the friction that keeps them from doing what they're best at.",
+          "Manual sending makes it easy to miss a bad list or a mailbox that is already over its daily cap.",
+          "LeadSnipper enforces mailbox-level daily limits, sending delays, sender rotation, and an automatic pause when bounce or complaint thresholds are reached.",
+          "This is campaign safeguards, not custom AI agents, lead scoring, or CRM automation.",
         ],
       }}
       features={[
-        { icon: "🤖", title: "Custom AI Workflows", desc: "Purpose-built automation tailored to your exact sales process. Not templates — real workflows designed around how your team operates." },
-        { icon: "🔗", title: "Stack Integration", desc: "Connects to your CRM, email, Slack, and data sources. No rip-and-replace. Works with what you already have." },
-        { icon: "📊", title: "Monitoring Dashboard", desc: "Real-time visibility into every automated process. Know exactly what's running, what's stuck, and what needs attention." },
-        { icon: "🧠", title: "Lead Qualification AI", desc: "Auto-score inbound and outbound leads using your ICP criteria. Route hot leads to reps instantly, nurture the rest." },
-        { icon: "📝", title: "Data Enrichment", desc: "Automatically enrich contact records with company data, social profiles, technographics, and intent signals." },
-        { icon: "⚡", title: "Follow-up Scheduling", desc: "AI determines optimal follow-up timing based on engagement patterns. Never miss a warm window again." },
+        { icon: "📉", title: "Daily caps", desc: "Set a daily limit on every mailbox so one inbox does not carry a client's whole campaign." },
+        { icon: "⏱️", title: "Sending delays", desc: "Pace sends so a connected mailbox does not fire the whole list at once." },
+        { icon: "✅", title: "Verification before send", desc: "Reoon checks run with your own Reoon key. Invalid and risky addresses stay out of a live campaign." },
+        { icon: "⏸️", title: "Automatic pause", desc: "A campaign pauses when bounce or complaint limits are reached, and stays paused until you acknowledge it." },
+        { icon: "🔁", title: "Sender rotation", desc: "Spread a campaign across connected mailboxes instead of burning one inbox." },
+        { icon: "🗂️", title: "Client workspaces", desc: "Keep each client's campaigns separate. Email only, with no white-label." },
       ]}
       process={[
-        { step: "01", title: "Audit", desc: "We map your current workflows to identify the highest-impact automation opportunities." },
-        { step: "02", title: "Design", desc: "Custom AI agents designed around your specific data, tools, and team structure." },
-        { step: "03", title: "Build", desc: "We build, test, and integrate the automation into your live environment." },
-        { step: "04", title: "Optimize", desc: "Weekly reviews to tune performance, add new triggers, and expand coverage." },
+        { step: "01", title: "Connect mailboxes", desc: "Connect the Google Workspace, Microsoft 365, Zoho or SMTP accounts you already use." },
+        { step: "02", title: "Verify the list", desc: "Run Reoon verification with your own Reoon key before launch." },
+        { step: "03", title: "Set caps and pause limits", desc: "Choose daily limits, delays, and bounce or complaint thresholds." },
+        { step: "04", title: "Launch", desc: "Start the campaign. If bounces climb, the campaign pauses until you acknowledge it." },
       ]}
       results={[
-        "↓ 15–20 hours saved per week per rep",
-        "↑ 3x team throughput without new hires",
-        "↓ 90% reduction in manual data entry",
-        "↑ 40% faster lead response time",
-        "↓ Zero dropped follow-ups",
-        "↑ Consistent qualification across all leads",
+        "Every mailbox capped",
+        "List verified before send",
+        "Campaign pauses on bounce spikes",
+        "No warm-up pool",
+        "Email only",
+        "You bring your own leads",
       ]}
       faqs={[
-        { q: "What tools do the AI agents integrate with?", a: "We integrate with any tool that has an API — HubSpot, Salesforce, Pipedrive, Slack, Google Workspace, Notion, and custom databases. If it has an API, we can connect to it." },
-        { q: "How long does implementation take?", a: "Most automations go live within 2-3 weeks. Complex multi-system integrations may take 4-6 weeks." },
-        { q: "Will this break our existing workflows?", a: "No. We build alongside your current process and run in parallel before switching over. Zero disruption." },
-        { q: "What happens if an AI agent makes a mistake?", a: "Every agent has guardrails, approval gates for high-impact actions, and rollback capabilities. You stay in control." },
+        { q: "Do you build custom AI agents?", a: "No. LeadSnipper includes an AI email writer for drafts. Sending safeguards are caps, verification and auto-pause." },
+        { q: "Does LeadSnipper include warm-up?", a: "No. It uses mailbox caps, pacing, verification and a bounce pause instead of a warm-up pool." },
+        { q: "Do you find leads?", a: "No. You bring your own list." },
+        { q: "Does this guarantee inbox placement?", a: "No. Safeguards lower risk. No tool can honestly guarantee the inbox." },
       ]}
     />
   );
