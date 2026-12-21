@@ -123,7 +123,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-[#727785] leading-relaxed max-w-[220px] mb-6">
-              Cold email for agencies and recruiters selling to clients abroad.
+              Cold email and sending health for agencies selling abroad.
             </p>
             <div className="flex gap-3">
               {/* Social media links with SEO best practices:

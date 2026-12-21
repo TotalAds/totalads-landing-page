@@ -1,80 +1,17 @@
 "use client";
 
-import {
-  BarChart3,
-  BriefcaseBusiness,
-  Building2,
-  ChevronDown,
-  Code2,
-  Cog,
-  Globe,
-  Mail,
-  Menu,
-  ShieldCheck,
-  Sparkles,
-  Target,
-  Wrench,
-  X,
-} from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 
 import LeadsnipperRounded from "@/asset/leadsnipper.svg";
+import { OverflowSiteNav } from "@/components/ui/OverflowSiteNav";
 import { TryNowLink } from "@/components/ui/TryNowLink";
-
-const coldEmailItems = [
-  {
-    label: "Cold Email Software",
-    desc: "Full platform with verification & pacing",
-    href: "/cold-email-software",
-    icon: <Mail className="w-4.5 h-4.5" />,
-  },
-  {
-    label: "Email Deliverability",
-    desc: "Monitor SPF, DKIM, DMARC & health",
-    href: "/email-deliverability",
-    icon: <ShieldCheck className="w-4.5 h-4.5" />,
-  },
-  {
-    label: "Cold Email Infrastructure",
-    desc: "Domains, mailboxes & managed SES",
-    href: "/cold-email-infrastructure",
-    icon: <Building2 className="w-4.5 h-4.5" />,
-  },
-  {
-    label: "AI Email Generator",
-    desc: "AI-powered cold email writing",
-    href: "/ai-cold-email-generator",
-    icon: <Sparkles className="w-4.5 h-4.5" />,
-  },
-];
-
-const serviceItems = [
-  { label: "Campaign setup", icon: <Target className="w-4 h-4" />, href: "/services/lead-generation" },
-  { label: "Sending safeguards", icon: <ShieldCheck className="w-4 h-4" />, href: "/services/ai-automation" },
-  { label: "Client workspaces", icon: <Building2 className="w-4 h-4" />, href: "/services/crm-automation" },
-  { label: "Domain setup", icon: <Globe className="w-4 h-4" />, href: "/services/custom-software" },
-  { label: "Workspace mailboxes", icon: <Mail className="w-4 h-4" />, href: "/services/mvp-development" },
-  { label: "Inbox connections", icon: <Wrench className="w-4 h-4" />, href: "/services/web-apps" },
-  { label: "Domain health", icon: <BarChart3 className="w-4 h-4" />, href: "/services/analytics" },
-  { label: "Microsoft accounts", icon: <Cog className="w-4 h-4" />, href: "/services/ai-seo" },
-  { label: "Setup walkthrough", icon: <Code2 className="w-4 h-4" />, href: "/services/consulting" },
-];
-
-const moreItems = [
-  { label: "Blog", href: "/blog" },
-  { label: "Services", href: "/services" },
-  { label: "Cost Calculator", href: "/savings-calculator" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
-];
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [coldEmailOpen, setColdEmailOpen] = useState(false);
-  const [moreOpen, setMoreOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -86,20 +23,20 @@ const Navbar = () => {
 
   return (
     <div
-      className="fixed top-0 left-0 right-0 flex justify-center w-full py-4 px-4 z-50 transition-all duration-500"
+      className="fixed top-0 left-0 right-0 z-50 flex w-full justify-center px-4 py-4 transition-all duration-500"
       style={{ background: "transparent" }}
     >
       <div
-        className={`flex w-full max-w-5xl items-center justify-between rounded-3xl bg-white/80 px-4 py-3 backdrop-blur-md relative z-10 transition-all duration-500 sm:px-6 ${
+        className={`relative z-10 flex w-full items-center justify-between rounded-3xl bg-white/80 px-4 py-3 backdrop-blur-md transition-all duration-500 sm:px-6 ${
           scrolled
             ? "border border-[#c2c6d6]/40 shadow-lg"
             : "border border-[#c2c6d6]/20 shadow-md"
         }`}
+        style={{ maxWidth: 1160 }}
       >
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
+        <Link href="/" className="flex shrink-0 items-center gap-2">
           <motion.div
-            className="w-8 h-8"
+            className="h-8 w-8"
             whileHover={{ rotate: 8 }}
             transition={{ duration: 0.2 }}
           >
@@ -114,118 +51,11 @@ const Navbar = () => {
           </span>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-1">
-          <Link
-            href="/pricing"
-            className="inline-flex items-center px-3 py-2 text-sm font-heading font-semibold text-[#424754] hover:text-[#131b2e] transition-colors rounded-lg hover:bg-[#f2f3ff]"
-          >
-            Pricing
-          </Link>
-
-          {/* Cold Email Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setColdEmailOpen(true)}
-            onMouseLeave={() => setColdEmailOpen(false)}
-          >
-            <button className="inline-flex items-center gap-1 px-3 py-2 text-sm font-heading font-semibold text-[#424754] hover:text-[#131b2e] transition-colors rounded-lg hover:bg-[#f2f3ff]">
-              Cold Email
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${coldEmailOpen ? "rotate-180" : ""}`}
-              />
-            </button>
-            <AnimatePresence>
-              {coldEmailOpen && (
-                <motion.div
-                  className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[380px] z-50"
-                  initial={{ opacity: 0, y: -4 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -4 }}
-                  transition={{ duration: 0.15 }}
-                >
-                  <div className="rounded-2xl border border-[#c2c6d6]/30 bg-white shadow-xl p-3">
-                    <p className="px-3 py-1.5 text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest">
-                      Cold Email Platform
-                    </p>
-                    {coldEmailItems.map((item) => (
-                      <Link
-                        key={item.label}
-                        href={item.href}
-                        className="flex items-start gap-3 rounded-xl px-3 py-3 hover:bg-[#f2f3ff] transition-colors"
-                      >
-                        <span className="mt-0.5 text-[#424754]">{item.icon}</span>
-                        <div className="flex-1">
-                          <span className="text-sm font-heading font-semibold text-[#131b2e]">
-                            {item.label}
-                          </span>
-                          <p className="text-xs text-[#727785] mt-0.5">
-                            {item.desc}
-                          </p>
-                        </div>
-                      </Link>
-                    ))}
-                    <div className="mt-2 pt-2 border-t border-[#c2c6d6]/20 px-3">
-                      <p className="text-[10px] font-mono text-[#727785] uppercase tracking-widest mb-2">
-                        Alternatives
-                      </p>
-                      <div className="flex flex-wrap gap-2">
-                        {["vs Instantly", "vs Smartlead", "vs Apollo", "vs Lemlist", "vs Mailshake"].map((label) => (
-                          <Link
-                            key={label}
-                            href={`/vs/${label.replace("vs ", "").toLowerCase()}`}
-                            className="text-xs text-[#0058be] hover:underline"
-                          >
-                            {label}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-
-          {/* More Dropdown (Blog, Services, About, Contact) */}
-          <div
-            className="relative"
-            onMouseEnter={() => setMoreOpen(true)}
-            onMouseLeave={() => setMoreOpen(false)}
-          >
-            <button className="inline-flex items-center gap-1 px-3 py-2 text-sm font-heading font-semibold text-[#424754] hover:text-[#131b2e] transition-colors rounded-lg hover:bg-[#f2f3ff]">
-              More
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${moreOpen ? "rotate-180" : ""}`}
-              />
-            </button>
-            <AnimatePresence>
-              {moreOpen && (
-                <motion.div
-                  className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[180px] z-50"
-                  initial={{ opacity: 0, y: -4 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -4 }}
-                  transition={{ duration: 0.15 }}
-                >
-                  <div className="rounded-2xl border border-[#c2c6d6]/30 bg-white shadow-xl p-2">
-                    {moreItems.map((item) => (
-                      <Link
-                        key={item.label}
-                        href={item.href}
-                        className="block rounded-xl px-4 py-2.5 text-sm font-heading font-medium text-[#424754] hover:text-[#131b2e] hover:bg-[#f2f3ff] transition-colors"
-                      >
-                        {item.label}
-                      </Link>
-                    ))}
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
+        <nav className="mx-4 hidden min-w-0 flex-1 items-center md:flex">
+          <OverflowSiteNav variant="site" />
         </nav>
 
-        <div className="hidden md:flex items-center">
+        <div className="hidden items-center md:flex">
           <TryNowLink />
         </div>
 
@@ -242,109 +72,61 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            className="fixed inset-0 bg-white z-50 pt-6 px-6 md:hidden overflow-y-auto"
+            className="fixed inset-0 z-50 overflow-y-auto bg-white px-6 pt-6 md:hidden"
             initial={{ opacity: 0, x: "100%" }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
             transition={{ type: "spring", damping: 25, stiffness: 300 }}
           >
-            <div className="flex justify-between items-center mb-8">
-              <Link href="/" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
+            <div className="mb-8 flex items-center justify-between">
+              <Link
+                href="/"
+                className="flex items-center gap-2"
+                onClick={() => setIsOpen(false)}
+              >
                 <Image
                   src={LeadsnipperRounded}
                   alt="LeadSnipper logo"
                   className="h-8 w-8"
                 />
-                <span className="font-heading font-bold text-[15px] text-[#131b2e]">
+                <span className="font-heading text-[15px] font-bold text-[#131b2e]">
                   Lead<span className="text-[#0058be]">Snipper</span>
                 </span>
               </Link>
-              <motion.button onClick={() => setIsOpen(false)} whileTap={{ scale: 0.9 }}>
+              <motion.button
+                onClick={() => setIsOpen(false)}
+                whileTap={{ scale: 0.9 }}
+              >
                 <X className="h-6 w-6 text-[#131b2e]" />
               </motion.button>
             </div>
 
-            <div className="flex flex-col gap-1">
+            <OverflowSiteNav
+              variant="site"
+              mobileOpen
+              onNavigate={() => setIsOpen(false)}
+            />
+
+            <div className="mt-6 flex flex-col gap-3">
               <Link
-                href="/pricing"
-                className="px-3 py-2.5 text-sm font-heading font-semibold text-[#131b2e]"
+                href="https://app.leadsnipper.com/signup?product=leadsnipper"
+                className="btn-primary w-full rounded-full text-center"
                 onClick={() => setIsOpen(false)}
               >
-                Pricing
+                Try LeadSnipper free →
               </Link>
-
-              {/* Cold Email Section */}
-              <p className="text-[10px] font-mono font-medium text-[#727785] uppercase tracking-widest px-3 pt-4 pb-2">
-                Cold Email
-              </p>
-              {coldEmailItems.map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-[#f2f3ff] transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  <span className="text-[#424754]">{item.icon}</span>
-                  <span className="text-sm font-heading font-semibold text-[#131b2e]">
-                    {item.label}
-                  </span>
-                </Link>
-              ))}
-              <div className="px-3 py-2">
-                <p className="text-[10px] font-mono text-[#727785] uppercase tracking-widest mb-2">
-                  Alternatives
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {["Instantly", "Smartlead", "Apollo", "Lemlist", "Mailshake"].map((name) => (
-                    <Link
-                      key={name}
-                      href={`/vs/${name.toLowerCase()}`}
-                      className="text-xs text-[#0058be] hover:underline"
-                      onClick={() => setIsOpen(false)}
-                    >
-                      vs {name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-
-              {/* More Links */}
-              <div className="border-t border-[#c2c6d6]/20 mt-4 pt-4">
-                {moreItems.map((item) => (
-                  <Link
-                    key={item.label}
-                    href={item.href}
-                    className="block px-3 py-2.5 text-sm font-heading font-semibold text-[#131b2e]"
-                    onClick={() => setIsOpen(false)}
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </div>
-
-              {/* CTA */}
-              <div className="mt-6 flex flex-col gap-3">
-                <Link
-                  href="https://app.leadsnipper.com/signup?product=leadsnipper"
-                  className="btn-primary w-full text-center rounded-full"
-                  onClick={() => setIsOpen(false)}
-                >
-                  Try LeadSnipper free →
-                </Link>
-                <Link
-                  href="https://cal.com/heyrehan/30min"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-ghost w-full text-center rounded-full"
-                  onClick={() => setIsOpen(false)}
-                >
-                  Book a call →
-                </Link>
-              </div>
+              <Link
+                href="https://cal.com/heyrehan/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost w-full rounded-full text-center"
+                onClick={() => setIsOpen(false)}
+              >
+                Book a call →
+              </Link>
             </div>
           </motion.div>
         )}

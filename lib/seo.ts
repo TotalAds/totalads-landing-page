@@ -8,10 +8,10 @@ export const seoConfig = {
       : "http://localhost:3001",
 
   defaultTitle:
-    "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
+    "LeadSnipper | Cold email and sending health for Indian agencies",
   titleTemplate: "%s | LeadSnipper",
   defaultDescription:
-    "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
+    "Reach US, UK and UAE prospects with personalized cold email. Built for Indian web development, SEO and marketing agencies. Monitor sending health and follow up.",
 
   defaultOpenGraph: {
     type: "website",
@@ -103,24 +103,24 @@ export interface PageConfig {
 export const pageConfigs: Record<string, PageConfig> = {
   home: {
     title:
-      "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
+      "LeadSnipper | Cold email and sending health for Indian agencies",
     description:
-      "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
+      "Reach US, UK and UAE prospects with personalized cold email. Built for Indian web development, SEO and marketing agencies. Monitor sending health and follow up.",
     keywords:
-      "cold email software for agencies, cold email for recruiters, client cold email, mailbox sending limits, email verification, campaign safeguards, bounce monitoring, cold email sequences, Google Workspace cold email, Microsoft 365 cold email",
+      "cold email software for agencies, Indian web development agencies, SEO agency outreach, email marketing agencies, mailbox sending limits, email verification, campaign safeguards, bounce monitoring, cold email sequences, Google Workspace cold email, Microsoft 365 cold email",
     canonical: "https://leadsnipper.com",
     openGraph: {
       title:
-        "LeadSnipper | Cold email for agencies and recruiters, with domain protection",
+        "LeadSnipper | Cold email and sending health for Indian agencies",
       description:
-        "Verify leads, limit every mailbox and auto-pause risky campaigns. Cold email for agencies and recruiters selling to clients abroad. 14-day free trial.",
+        "Reach US, UK and UAE prospects with personalized cold email. Built for Indian web development, SEO and marketing agencies. Monitor sending health and follow up.",
       url: "https://leadsnipper.com",
       images: [
         {
           url: "https://leadsnipper.com/og-home.jpg",
           width: 1200,
           height: 630,
-          alt: "LeadSnipper — cold email for agencies and recruiters, with domain protection",
+          alt: "LeadSnipper — cold email for Indian agencies selling abroad",
         },
       ],
     },

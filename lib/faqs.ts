@@ -5,9 +5,17 @@ export interface FAQItem {
 
 export const homepageFaqs: FAQItem[] = [
   {
+    question: "Can I use LeadSnipper alongside LinkedIn outreach?",
+    answer: "Yes. Keep prospect research and LinkedIn conversations on LinkedIn. Import your qualified business contacts and use LeadSnipper for the email sequence. It does not send LinkedIn messages.",
+  },
+  {
+    question: "Can I monitor campaigns running in other cold email tools?",
+    answer: "Monitoring covers connected sending accounts and campaigns running in LeadSnipper. It does not track campaigns inside Instantly or Smartlead.",
+  },
+  {
     question: "Who is LeadSnipper for?",
     answer:
-      "Agencies and recruiters selling to clients abroad. Recruiters use it for client outreach, not candidate mail. You bring the list, then verify, cap every mailbox, and pause when bounces climb.",
+      "Indian web development, SEO and marketing agencies use these workflows to pitch overseas buyers or manage email outreach for clients.",
   },
   {
     question: "Can I use the inboxes I already have?",
@@ -27,7 +35,7 @@ export const homepageFaqs: FAQItem[] = [
   {
     question: "Does LeadSnipper find leads for me?",
     answer:
-      "No. You bring your own list as a CSV and LeadSnipper helps you verify and organise it.",
+      "Bring your own prospect list in CSV or Excel format. LeadSnipper helps you verify addresses, personalize your emails and manage follow-ups.",
   },
   {
     question: "Can I share campaign reports with clients?",

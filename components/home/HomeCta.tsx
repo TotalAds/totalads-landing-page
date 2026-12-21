@@ -8,12 +8,14 @@ export function HomeCta() {
     <section className="bg-[#f2f3ff] py-16 sm:py-[88px]">
       <div className="mx-auto max-w-[1040px] px-5 text-center sm:px-6">
         <h2 className="mx-auto max-w-2xl font-heading text-[clamp(30px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.03em] text-[#131b2e]">
-          Send your next client campaign with a{" "}
-          <span className="font-display italic text-[#0058be]">safety net.</span>
+          Who will you{" "}
+          <span className="font-display italic text-[#0058be]">
+            pitch first?
+          </span>
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-base leading-[1.6] text-[#424754]">
-          For agencies and recruiters selling to clients abroad. Verify the
-          list, limit every mailbox, and pause when bounces climb.
+          Bring a shortlist of overseas prospects. Connect your inbox and
+          schedule your first personalized follow-up.
         </p>
         <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
           <Link href={TRIAL_URL} className="btn-primary min-h-12">

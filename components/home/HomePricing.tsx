@@ -18,7 +18,7 @@ const plans = [
   {
     id: "starter" as const,
     name: "Starter",
-    description: "Small agency or recruiting desk.",
+    description: "For your first overseas outreach campaign.",
     limits: ["10 sending mailboxes", "10,000 emails / month"],
     cta: "Get Started",
     href: TRIAL_URL,
@@ -27,7 +27,7 @@ const plans = [
   {
     id: "growth" as const,
     name: "Growth",
-    description: "Agencies and recruiters with several clients.",
+    description: "For teams splitting sends across inboxes.",
     limits: ["50 sending mailboxes", "100,000 emails / month"],
     cta: "Choose Growth",
     href: TRIAL_URL,
@@ -36,7 +36,7 @@ const plans = [
   {
     id: "scale" as const,
     name: "Scale",
-    description: "High-volume client outbound.",
+    description: "For client campaigns with Sheets sync and PDF reports.",
     limits: ["Unlimited sending mailboxes", "500,000 emails / month"],
     cta: "Talk to Sales",
     href: "/contact",
@@ -59,7 +59,7 @@ export function HomePricing() {
           </span>
         </h2>
         <p className="mt-4 text-base leading-[1.6] text-[#424754]">
-          14-day free trial on every plan. No credit card required.
+          Try LeadSnipper free for 14 days. No credit card required.
         </p>
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">

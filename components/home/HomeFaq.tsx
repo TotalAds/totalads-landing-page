@@ -10,9 +10,9 @@ export function HomeFaq() {
       <div className="mx-auto max-w-[1040px] px-5 sm:px-6">
         <SectionLabel>FAQ</SectionLabel>
         <h2 className="mt-4 max-w-2xl font-heading text-[clamp(30px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.03em] text-[#131b2e]">
-          Got questions?{" "}
+          Before your first{" "}
           <span className="font-display italic text-[#0058be]">
-            Real answers.
+            campaign
           </span>
         </h2>
         <div className="mt-10 max-w-3xl divide-y divide-[#c2c6d6]/50 border-y border-[#c2c6d6]/50">

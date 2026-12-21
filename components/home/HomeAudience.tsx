@@ -1,87 +1,91 @@
-import { Briefcase, Building2 } from "lucide-react";
-import React from "react";
+import { useState } from "react";
+import { Code2, Search, Megaphone, Mail, ArrowRight } from "lucide-react";
+import { TRIAL_URL } from "@/lib/homeLinks";
+import s from "./Agency.module.css";
 
-import { SectionLabel } from "@/components/home/SectionLabel";
+const pitches = [
+  {
+    icon: Code2,
+    type: "Web development",
+    market: "US",
+    title: "Pitch a specific website fix.",
+    copy: "Look for a booking form that’s hard to use on mobile. Add your observation to the prospect’s row and offer a quick walkthrough before asking for a redesign project.",
+    subject: "Mobile bookings at Pine Street",
+    email:
+      "Hi Maya, I tried your booking page on my phone and the keyboard covered the date picker. I sketched a simpler layout. Would you like me to send it over?",
+    follow:
+      "If Maya wants the sketch, send it with a link to a similar project and suggest a 15-minute review.",
+  },
+  {
+    icon: Search,
+    type: "SEO",
+    market: "UK",
+    title: "Show a missed search opportunity.",
+    copy: "Pick retailers with overlapping category pages. Include the exact search term in your email and offer a small audit they can use.",
+    subject: "Two pages for the same search",
+    email:
+      "Hi Sam, I noticed both your collection page and your buying guide target “oak dining tables”. Would it help if I shared a quick plan for giving each page a different job?",
+    follow:
+      "Send the audit, then offer to walk through the highest-priority change on a call.",
+  },
+  {
+    icon: Megaphone,
+    type: "Marketing",
+    market: "UAE",
+    title: "Take a LinkedIn conversation further.",
+    copy: "Already running LinkedIn or cold email campaigns? Bring the contacts you’ve qualified into LeadSnipper and follow up by email with a relevant offer.",
+    subject: "Your Dubai launch campaign",
+    email:
+      "Hi Noor, you mentioned on LinkedIn that you’re opening a second location in Dubai. I put together two ideas for turning launch posts into email enquiries. Can I send them across?",
+    follow:
+      "Share the ideas and ask who manages the launch. Keep LinkedIn messages on LinkedIn and coordinate email follow-ups here.",
+  },
+];
 
 export function HomeAudience() {
+  const [index, setIndex] = useState(0);
+  const pitch = pitches[index];
   return (
-    <section className="bg-white py-16 sm:py-20">
-      <div className="mx-auto max-w-[1040px] px-5 sm:px-6">
-        <SectionLabel>Who it&apos;s for</SectionLabel>
-        <h2 className="mt-4 max-w-2xl font-heading text-[clamp(30px,4vw,42px)] font-bold leading-[1.1] tracking-[-0.03em] text-[#131b2e]">
-          Built for agencies and recruiters that sell to{" "}
-          <span className="font-display italic text-[#0058be]">
-            clients abroad.
-          </span>
-        </h2>
-
-        <div className="mt-10 grid gap-5 md:grid-cols-2">
-          <article className="flex flex-col justify-between rounded-2xl border border-[#c2c6d6]/60 bg-[#f2f3ff] p-6">
+    <div className={s.tint}>
+      <section className={s.section} id="agencies">
+        <div className={s.label}>Agency use cases</div>
+        <h2>What would you send?</h2>
+        <div
+          role="group"
+          aria-label="Choose an agency specialty"
+          className={s.types}
+        >
+          {pitches.map(({ icon: Icon, type }, i) => (
+            <button
+              key={type}
+              aria-pressed={index === i}
+              onClick={() => setIndex(i)}
+            >
+              <Icon size={18} />
+              {type}
+            </button>
+          ))}
+        </div>
+        <div className={s.example} aria-live="polite">
+          <div>
+            <h3>{pitch.title}</h3>
+            <p>{pitch.copy}</p>
+            <a href={TRIAL_URL}>
+              Build your sequence <ArrowRight size={18} />
+            </a>
+          </div>
+          <article>
             <div>
-              <div className="mb-5 flex items-center justify-between gap-3">
-                <div className="flex items-center gap-2.5">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#d9e2ff] text-[#0058be]">
-                    <Building2 className="h-5 w-5" />
-                  </span>
-                  <h3 className="font-heading text-xl font-bold text-[#131b2e]">
-                    Agencies
-                  </h3>
-                </div>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-[#727785]">
-                  Workspaces
-                </span>
-              </div>
-              <ul className="mb-5 flex flex-wrap gap-2">
-                {["Client A", "Client B", "Client C"].map((client) => (
-                  <li
-                    key={client}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-[#c2c6d6]/50 bg-white px-3 py-1.5 font-mono text-xs font-semibold text-[#131b2e]"
-                  >
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#0058be]" />
-                    {client}
-                  </li>
-                ))}
-              </ul>
+              <Mail size={17} /> Example email · {pitch.market}
             </div>
-            <p className="text-sm leading-relaxed text-[#424754]">
-              Separate client mailboxes, lists, and permissions. CSV, Google
-              Sheets, and API sync on supported plans.
-            </p>
-          </article>
-
-          <article className="flex flex-col justify-between rounded-2xl border border-[#c2c6d6]/60 bg-[#f2f3ff] p-6">
-            <div>
-              <div className="mb-5 flex items-center justify-between gap-3">
-                <div className="flex items-center gap-2.5">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#d9e2ff] text-[#0058be]">
-                    <Briefcase className="h-5 w-5" />
-                  </span>
-                  <h3 className="font-heading text-xl font-bold text-[#131b2e]">
-                    Recruiters
-                  </h3>
-                </div>
-                <span className="rounded-full bg-[#d9e2ff] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#0058be]">
-                  clients, not candidates
-                </span>
-              </div>
-              <ul className="mb-5 flex flex-wrap gap-2">
-                {["{{role}}", "{{company}}", "Follow-ups"].map((chip) => (
-                  <li
-                    key={chip}
-                    className="rounded-lg border border-[#c2c6d6]/50 bg-white px-3 py-1.5 font-mono text-xs text-[#131b2e]"
-                  >
-                    {chip}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <p className="text-sm leading-relaxed text-[#424754]">
-              Upload open roles as a CSV and automate client outreach, so your
-              time goes to replies.
+            <h4>{pitch.subject}</h4>
+            <p>{pitch.email}</p>
+            <p>
+              <b>Next step</b> · {pitch.follow}
             </p>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 }
