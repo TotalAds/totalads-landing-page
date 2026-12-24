@@ -122,7 +122,7 @@ export const pricingFaqs: FAQItem[] = [
   {
     question: "Is there a LeadSnipper lifetime deal?",
     answer:
-      "Yes. LeadSnipper is on AppSumo as a one-time purchase: Starter $39 (10,000 emails a month), Growth $79 (50,000 emails a month) and Scale $159 (150,000 emails a month), with AppSumo's 60-day refund window.",
+      "Yes. LeadSnipper is on AppSumo as a one-time purchase: Starter $49 (10,000 emails a month), Growth $99 (50,000 emails a month) and Scale $199 (150,000 emails a month), with AppSumo's 60-day refund window.",
   },
   {
     question: "What does Managed AWS SES cost?",

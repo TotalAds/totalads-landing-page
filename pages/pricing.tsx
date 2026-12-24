@@ -5,6 +5,7 @@ import { X } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 
+import AppSumoDealSection from "@/components/sections/AppSumoDealSection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/sections/Footer";
 import SEO from "@/components/SEO";
@@ -116,7 +117,7 @@ const MANAGED_SES = {
 };
 
 // Visible "Last updated" date for the pricing facts below. Bump when prices or plan limits change.
-const PRICING_LAST_UPDATED = { iso: "2026-11-01", label: "1 November 2026" };
+const PRICING_LAST_UPDATED = { iso: "2026-12-24", label: "24 December 2026" };
 
 // Key facts table. Values mirror PRODUCT_PLANS, lib/currency.ts PLANS and the AppSumo section.
 const KEY_FACTS: Array<{ label: string; value: string }> = [
@@ -125,7 +126,7 @@ const KEY_FACTS: Array<{ label: string; value: string }> = [
   { label: "Scale", value: "$119 (₹5,999) / month · unlimited sending mailboxes · unlimited custom domains · 500,000 emails / month" },
   { label: "Free plan", value: "No" },
   { label: "Trial", value: "14 days · 1,000 emails · 2 mailboxes · 1 custom domain · no card" },
-  { label: "Lifetime deal", value: "AppSumo: $39 / $79 / $159 one-time, 60-day refund window" },
+  { label: "Lifetime deal", value: "AppSumo: $49 / $99 / $199 one-time, 60-day refund window" },
   { label: "Channels", value: "Email only (no LinkedIn steps)" },
   { label: "Client workspaces", value: "Workspace management: a separate workspace per client" },
   { label: "White-label", value: "Not offered" },
@@ -389,6 +390,8 @@ export default function PricingPage() {
             </motion.div>
           </div>
         </section>
+
+      <AppSumoDealSection />
 
       {/* FAQ (mirrors the FAQPage JSON-LD above) */}
       <FAQSection

@@ -7,14 +7,22 @@ import React from "react";
 
 import { APPSUMO_DEAL_URL } from "@/lib/launchLinks";
 
-const SHARED_FEATURES = [
+const PLAN_FEATURES = [
   "Continuous Google Sheets sync",
   "Multi-sender volume split",
   "PDF export reporting",
   "Custom webhooks",
-  "Reoon verification (BYO account)",
-  "Multi-step sequences + Spintax",
-  "InboxGuardrail + deliverability auto-pause",
+  "Priority support",
+];
+
+const INCLUDED_IN_ALL = [
+  "Reoon verification integration (BYO account)",
+  "Multi-step sequences + Spintax personalization",
+  "ESP Matching",
+  "Mailbox health monitoring",
+  "Unified inbox",
+  "Unsubscribe management",
+  "InboxGuardrail + deliverability auto-pause guardrails",
   "Real-time analytics",
 ];
 
@@ -30,37 +38,37 @@ const PLANS: AppsumoPlan[] = [
   {
     id: "starter",
     name: "Starter",
-    price: 39,
+    price: 49,
     highlighted: false,
     quotas: [
-      "10,000 emails/month",
-      "5 connected senders",
-      "5 connected domains",
-      "1 workspace",
+      "10,000 emails/month sending quota",
+      "5 Connected mailboxes",
+      "5 Connected domains",
+      "1 Client workspace",
     ],
   },
   {
     id: "growth",
     name: "Growth",
-    price: 79,
+    price: 99,
     highlighted: true,
     quotas: [
-      "50,000 emails/month",
-      "20 connected senders",
-      "15 connected domains",
-      "3 workspaces",
+      "50,000 emails/month sending quota",
+      "20 Connected mailboxes",
+      "15 Connected domains",
+      "3 Client workspaces",
     ],
   },
   {
     id: "scale",
     name: "Scale",
-    price: 159,
+    price: 199,
     highlighted: false,
     quotas: [
-      "150,000 emails/month",
-      "Unlimited senders",
-      "Unlimited domains",
-      "10 workspaces",
+      "150,000 emails/month sending quota",
+      "Unlimited Connected mailboxes",
+      "Unlimited Connected domains",
+      "10 Client workspaces",
     ],
   },
 ];
@@ -133,7 +141,7 @@ export default function AppSumoDealSection() {
             >
               {plan.highlighted && (
                 <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-[#ffcc00] px-3 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wide text-[#131b2e]">
-                  Best value
+                  Most popular
                 </span>
               )}
 
@@ -165,7 +173,7 @@ export default function AppSumoDealSection() {
               </ul>
 
               <ul className="mt-5 flex-1 space-y-2">
-                {SHARED_FEATURES.map((feature) => (
+                {PLAN_FEATURES.map((feature) => (
                   <li
                     key={feature}
                     className="flex items-start gap-2 text-[13px] leading-snug text-white/60"
@@ -195,8 +203,28 @@ export default function AppSumoDealSection() {
           ))}
         </div>
 
+        <div className="mt-10 rounded-2xl border border-white/10 bg-white/[0.04] p-6 sm:p-7">
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#ffcc00]">
+            Included in all plans
+          </p>
+          <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
+            {INCLUDED_IN_ALL.map((feature) => (
+              <li
+                key={feature}
+                className="flex items-start gap-2 text-sm text-white/80"
+              >
+                <Check
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[#ffcc00]"
+                  strokeWidth={2.5}
+                />
+                {feature}
+              </li>
+            ))}
+          </ul>
+        </div>
+
         <p className="mt-8 text-center text-[12px] text-white/45">
-          AppSumo Radar · 60-day refund · Plans from $39 to Scale at $159
+          AppSumo Radar · 60-day refund · Plans from $49 to Scale at $199
         </p>
       </div>
     </section>
