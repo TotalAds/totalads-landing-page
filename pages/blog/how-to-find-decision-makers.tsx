@@ -1,0 +1,57 @@
+import Link from "next/link";
+import React from "react";
+
+import BlogLayout from "@/components/BlogLayout";
+import { getBlogPost } from "@/lib/blog";
+
+const post = getBlogPost("how-to-find-decision-makers")!;
+
+export default function PostHowToFindDecisionMakers() {
+  return (
+    <BlogLayout post={post}>
+      <p className="text-lg text-[#475569] leading-relaxed mb-8">Here&apos;s how to find decision makers at a company: start with the problem your service solves and identify the role responsible for it. Then confirm the person&apos;s current position on the company website or a professional profile. Sending every email to the founder is tempting, but it only works well when the company is small.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Here&apos;s a hypothetical case. An Indore agency sells conversion rate optimization to ecommerce brands. At a six-person candle shop, the founder probably approves everything. At a brand with 150 employees, the head of ecommerce may own the website, a marketing director may control the budget, and the founder may never see either person&apos;s queue.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Who to email at a company: match the problem to a role</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Before searching for names, write down three roles for your offer: the person who feels the problem, the person who can approve spending, and a fallback. Sometimes it&apos;s the same person.</p>
+      <div className="overflow-x-auto mb-8"><table className="w-full text-sm border border-[#e2e8f0] rounded-xl"><thead className="bg-[#f8fafc]"><tr><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">What you sell</th><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">Small business</th><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">Larger company</th></tr></thead><tbody><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Website redesign</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Owner or founder</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Head of marketing or digital director</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">SEO</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Owner or marketing manager</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">SEO lead, head of growth or CMO</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Paid ads</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Founder</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Performance marketing manager or VP marketing</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">App or software development</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Founder or technical cofounder</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">CTO, VP engineering or head of product</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Lead generation</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Business owner</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">VP sales or head of business development</td></tr></tbody></table></div>
+      <p className="text-[#475569] leading-relaxed mb-4">Use this as a starting point. Titles are messy. One company&apos;s &quot;marketing manager&quot; runs the entire department, while another&apos;s has a manager and a director above them.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">How to find decision makers using public sources</h2>
+      <h3 className="text-xl font-semibold text-[#1e293b] mt-8 mb-3">Start with the company&apos;s own website</h3>
+      <p className="text-[#475569] leading-relaxed mb-4">Check About, Team, Leadership and Contact pages. For professional services, look at the specialist pages too. A UK law firm&apos;s website usually lists its partners by practice area. If a hypothetical Jaipur SEO shop wants to pitch family-law SEO, the partner leading family law is a better contact than the managing partner who handles corporate disputes.</p>
+      <h3 className="text-xl font-semibold text-[#1e293b] mt-8 mb-3">Check official registers</h3>
+      <p className="text-[#475569] leading-relaxed mb-4">For UK companies, <a href="https://find-and-update.company-information.service.gov.uk/" target="_blank" rel="noopener noreferrer" className="text-[#0058be] font-medium hover:underline">Companies House</a> shows registered officers, including directors. That&apos;s useful when a small company&apos;s website only gives a first name. A registered director isn&apos;t always the person choosing marketing suppliers, though, so treat the register as confirmation that the person exists in a leadership role.</p>
+      <h3 className="text-xl font-semibold text-[#1e293b] mt-8 mb-3">Use LinkedIn to confirm the current role</h3>
+      <p className="text-[#475569] leading-relaxed mb-4">Search the company and filter people by department or title. Open the profile and check that the current experience matches the company. People change jobs and leave old details in databases, and an email addressed to someone who left six months ago won&apos;t get you far.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">If you&apos;re building a large list, a contact database like Apollo can save time here. Still spot-check a sample by hand before trusting the whole export.</p>
+      <h3 className="text-xl font-semibold text-[#1e293b] mt-8 mb-3">Read job posts for clues about reporting lines</h3>
+      <p className="text-[#475569] leading-relaxed mb-4">A vacancy often says who the new hire reports to. For example, a job ad might read &quot;the content executive will report to the head of content&quot;. That single line tells you how the team is organized. It can also show that a department exists even when the website&apos;s team page is years out of date.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Decision maker job titles can mislead you</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Don&apos;t assume the most senior title is the best one. If you&apos;re pitching a $1,500 monthly social media package to a mid-sized company, the CEO may consider it too small to think about. The social media manager knows the problem, and the marketing director can sign it off.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">There&apos;s a trade-off with lower titles too. A junior executive might love your idea and still be unable to buy it. If you start with someone junior, ask early who else would be involved in choosing an agency.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">For franchises and multi-location businesses, check whether marketing happens locally or at headquarters. A clinic manager may want a new website but have no permission to change the group&apos;s template.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">What to do with info@ and sales@ addresses</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">I&apos;d use a generic inbox only when there&apos;s no named contact, or when you&apos;re happy to ask for a referral. Some small businesses genuinely run everything through info@, especially local clinics and trades. In that case, address the email to the owner by name if you know it.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Don&apos;t guess email patterns and send to five variations hoping one lands. Those guesses bounce, and bounces hurt your sending reputation. Use a data source you trust and read up on <Link href="/blog/email-list-cleaning-why-verification-prevents-bounce-disasters" className="text-[#0058be] font-medium hover:underline">why email list cleaning matters</Link> before sending.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Ask for the right person when you&apos;re unsure</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">A short referral request is better than pretending you&apos;re certain. Here&apos;s a template:</p>
+      <pre className="bg-[#0f172a] text-[#e2e8f0] text-sm rounded-xl p-4 overflow-x-auto mb-6"><code>{`Subject: Who handles your website?
+
+Hi Sarah,
+
+I noticed patients booking with your Austin clinic still need to call during office hours. We build online booking websites for dental practices.
+
+Are you the right person to ask about this, or does someone else look after the website?
+
+Thanks,
+Amit`}</code></pre>
+      <p className="text-[#475569] leading-relaxed mb-4">Notice that the email still explains the reason for writing. If Sarah forwards it, the next person gets the context without needing a separate introduction. You can find more ways to phrase the ask in our guide to <Link href="/blog/cold-email-cta" className="text-[#0058be] font-medium hover:underline">cold email CTAs</Link>.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">When to contact a second person</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">If your first contact hasn&apos;t replied after the full sequence, you can try one other relevant person. Wait a little, and write a fresh email based on that person&apos;s role. Don&apos;t say &quot;as I mentioned to your colleague&quot; in a passive-aggressive way.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Keep a record at company level. If one person says no, or asks you not to contact the company, stop contacting everyone there. If one person books a meeting, pause the others immediately. Two colleagues receiving competing sequences makes your agency look disorganized.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">My own checklist before adding a contact:</p>
+      <ul className="list-disc pl-6 space-y-2 text-[#475569] leading-relaxed mb-6"><li>The person currently works at the company.</li><li>Their role connects to the problem I&apos;m offering to solve.</li><li>They can either approve the purchase or directly influence it.</li><li>The business controls this decision at the location I&apos;m emailing.</li><li>Nobody at this company is already in an active campaign.</li></ul>
+      <p className="text-[#475569] leading-relaxed mb-4">If you only send a few dozen emails a week, doing this by hand is fine. For bigger lists, apply the same checks to a sample from each segment and fix any pattern of wrong titles before continuing.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Once you&apos;ve confirmed who to contact, LeadSnipper can run the email side from your existing Google Workspace, Microsoft 365, Zoho or SMTP inboxes. Replies from those inboxes appear in one unified inbox, which helps when a prospect introduces you to a colleague. It won&apos;t look up decision makers or contact details for you. If you already have your list, <Link href="/pricing" className="text-[#0058be] font-medium hover:underline">see our pricing</Link> to compare plans, or learn more about our <Link href="/cold-email-software" className="text-[#0058be] font-medium hover:underline">cold email software</Link>.</p>
+    </BlogLayout>
+  );
+}

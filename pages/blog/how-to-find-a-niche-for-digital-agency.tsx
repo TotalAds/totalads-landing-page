@@ -1,0 +1,70 @@
+import Link from "next/link";
+import React from "react";
+
+import BlogLayout from "@/components/BlogLayout";
+import { getBlogPost } from "@/lib/blog";
+
+const post = getBlogPost("how-to-find-a-niche-for-digital-agency")!;
+
+export default function PostHowToFindANicheForDigitalAgency() {
+  return (
+    <BlogLayout post={post}>
+      <p className="text-lg text-[#475569] leading-relaxed mb-8">Open your agency&apos;s homepage and delete the logo. Now, could a stranger tell it apart from the next ten agencies? To find a niche for your digital agency, list the clients you already understand, narrow the list to buyers with a repeating problem you can solve, and test your best option with a small cold email campaign. &quot;Web development&quot; is a service; &quot;booking websites for independent physiotherapy clinics&quot; is a niche.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">There&apos;s a bonus if you&apos;re an Indian agency selling to clients in the US, UK, UAE or Australia: research gets faster. Learn one industry properly and you can reuse what you know in every email.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Start with evidence from your own work</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">You don&apos;t need a famous client to choose a niche. Look at projects completed by your agency, freelance work, and tasks your team has handled in previous jobs. Keep confidential details private, but note the patterns.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Write down for each project:</p>
+      <ul className="list-disc pl-6 space-y-2 text-[#475569] leading-relaxed mb-6"><li>The client&apos;s industry and country</li><li>The person who approved the work</li><li>The problem that made them hire someone</li><li>What your team delivered</li><li>Which parts went smoothly and which caused delays</li><li>Whether the client needed further work afterwards</li></ul>
+      <p className="text-[#475569] leading-relaxed mb-4">If you have no client history, use sample projects or your team&apos;s technical background. A developer who has built inventory tools may understand distributors better than restaurants.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Choose how to define the niche</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">There are several ways to narrow an agency&apos;s market. Pick the one that makes your offer easiest to explain.</p>
+      <div className="overflow-x-auto mb-8"><table className="w-full text-sm border border-[#e2e8f0] rounded-xl"><thead className="bg-[#f8fafc]"><tr><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">Niche type</th><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">Example</th><th className="text-left p-3 font-semibold text-[#1e293b] border-b border-[#e2e8f0]">When it works well</th></tr></thead><tbody><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Industry</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Websites for independent dental clinics</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Clients in that industry share customer journeys</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Platform</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Shopify store fixes for growing homeware brands</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Your team knows one technology deeply</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Customer stage</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">First marketing website for funded B2B startups</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">The buyer&apos;s needs change at a recognisable moment</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Problem</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Fixing slow checkout flows for online retailers</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">You can spot the problem from outside the company</td></tr><tr><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Partner channel</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Overflow design for UK marketing agencies</td><td className="p-3 align-top text-[#475569] border-b border-[#f1f5f9]">Other agencies need extra capacity</td></tr></tbody></table></div>
+      <p className="text-[#475569] leading-relaxed mb-4">Avoid combining too many filters at the beginning. &quot;WordPress redesigns for left-handed dentists in northern Scotland&quot; may leave you with too few companies to contact. Start with an industry plus a problem, then add a country for each campaign.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Score your shortlist</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Choose three candidate niches and score each from 1 to 5 on the following questions. These scores are your own working notes, not market statistics.</p>
+      <ol className="list-decimal pl-6 space-y-2 text-[#475569] leading-relaxed mb-6"><li><strong className="text-[#1e293b]">Delivery fit:</strong> Can your current team deliver the work without hiring?</li><li><strong className="text-[#1e293b]">Visible pain:</strong> Can you identify a relevant problem by looking at the prospect&apos;s website, job ads or public pages?</li><li><strong className="text-[#1e293b]">Reachability:</strong> Can you find the businesses and the people who make decisions?</li><li><strong className="text-[#1e293b]">Buying ability:</strong> Does this type of customer already pay for similar services?</li><li><strong className="text-[#1e293b]">Access to proof:</strong> Do you have a sample, a relevant project or direct knowledge to show?</li><li><strong className="text-[#1e293b]">Repeat work:</strong> Could the first project lead to maintenance or another phase?</li></ol>
+      <p className="text-[#475569] leading-relaxed mb-4">Add the scores and investigate the top two. If a niche scores low on reachability, check whether that is because you searched poorly or because those businesses rarely publish contact details.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Check that the market exists</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Try to build a list of 30 suitable companies for each of your top candidates. Treat 30 as a practical research exercise. Use company directories, industry associations and search results, and record each company&apos;s website.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">While doing this, note the language these businesses use about themselves. Do clinics talk about &quot;patient enquiries&quot; or &quot;appointments&quot;? Do distributors talk about &quot;dealers&quot; or &quot;wholesale buyers&quot;? Use their vocabulary later in your emails.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Also note disqualifiers. A clinic chain may have an internal development team and a head office that controls every website. A business that redesigned its site last month is unlikely to want another redesign now.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Write a positioning statement</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Use this structure:</p>
+      <blockquote className="border-l-4 border-[#0058be] bg-[#f0f6ff] p-4 rounded-r-xl text-[#334155] mb-6">We help [customer type] solve [specific problem] by [specific deliverable]. We usually start with [small first project].</blockquote>
+      <p className="text-[#475569] leading-relaxed mb-4">Compare these two versions:</p>
+      <blockquote className="border-l-4 border-[#0058be] bg-[#f0f6ff] p-4 rounded-r-xl text-[#334155] mb-6">We are a full-service digital agency delivering innovative solutions for businesses worldwide.</blockquote>
+      <blockquote className="border-l-4 border-[#0058be] bg-[#f0f6ff] p-4 rounded-r-xl text-[#334155] mb-6">We help independent physiotherapy clinics make online appointment booking easier. We start with a fixed-scope review and redesign of their main booking page.</blockquote>
+      <p className="text-[#475569] leading-relaxed mb-4">The second statement tells the reader whether to continue. It also tells your team which prospects to reject.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Test the niche with cold email</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Write one email for the chosen niche and personalise the observation for each company.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Treat your first niche as a test, not a lifetime commitment. If a small campaign gets no useful conversations, I&apos;d review the offer and the list before deciding the whole industry is wrong.</p>
+      <pre className="bg-[#0f172a] text-[#e2e8f0] text-sm rounded-xl p-4 overflow-x-auto mb-6"><code>{`Subject: New patient booking at [Clinic]
+
+Hi [First name],
+
+I tried to book a first appointment through [Clinic]'s website on my phone. The booking page asks new patients to choose a practitioner before explaining which service to select.
+
+I'm [Name] from [Agency] in India. We redesign appointment pages for independent physiotherapy clinics. I noticed a straightforward way to put the service choice first.
+
+Would you like me to send a short outline?
+
+[Name]
+[Agency] | [postal address]
+If you'd prefer no further emails, reply and let me know.`}</code></pre>
+      <p className="text-[#475569] leading-relaxed mb-4">If you test two niches, keep the offer format and follow-up pattern similar so the comparison is fair. Don&apos;t test two niches and four completely different offers in the same small batch.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Track these outcomes separately:</p>
+      <ul className="list-disc pl-6 space-y-2 text-[#475569] leading-relaxed mb-6"><li>Positive replies asking for more information</li><li>Referrals to another person at the company</li><li>Objections explaining why the offer doesn&apos;t fit</li><li>Unsubscribes and negative replies</li><li>Meetings held and proposals requested</li></ul>
+      <p className="text-[#475569] leading-relaxed mb-4">Read the actual replies. If several prospects say the problem exists but an internal team handles it, the niche may still be valid while your target company size is wrong. If nobody understands what you offer, rewrite the positioning before abandoning the niche. For more on opening conversations, see <Link href="/blog/how-to-get-us-clients-from-india-cold-email" className="text-[#0058be] font-medium hover:underline">how to get US clients from India</Link>.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Decide whether to keep, adjust or drop it</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">At the end of the test, keep the niche if relevant buyers engaged and you can deliver what they asked for. Adjust it if the buyers are right but the entry offer is too large or unclear. Drop it if you struggled to find prospects, couldn&apos;t see a real problem, or received consistent feedback that the problem doesn&apos;t matter.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">You can continue existing work outside the niche while you decide. Update your website&apos;s main service page once the niche has shown promise, rather than rebuilding your whole brand on day one.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">A worked example of choosing between niches</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">Imagine a small Indian design studio comparing two options: booking pages for physiotherapy clinics and packaging design for new food brands. This example is hypothetical.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">For the clinics, the studio can visit public websites and see how appointments work. It can also identify the practice manager or owner in some cases. For food brands, packaging problems may be harder to judge from a distance, and new brands may not have launched publicly yet.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">The studio chooses clinics for its first test, not because clinics are universally better, but because it can find evidence and write a relevant email. The food-brand idea stays on its list for a later test.</p>
+      <p className="text-[#475569] leading-relaxed mb-4">Before you announce your niche, check your own website too. Google&apos;s <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener noreferrer" className="text-[#0058be] font-medium hover:underline">guidance on helpful, reliable, people-first content</a> asks whether a site has a clear purpose and whether content demonstrates first-hand expertise. A focused service page can show that expertise through specific explanations and samples, rather than repeating the industry name in every heading.</p>
+      <h2 className="text-2xl font-bold text-[#1e293b] mt-10 mb-4">Run separate tests cleanly</h2>
+      <p className="text-[#475569] leading-relaxed mb-4">LeadSnipper supports CSV and Excel import, personalised campaigns and campaign analytics, so you can run each niche as its own campaign from your business inbox. Explore our <Link href="/cold-email-software" className="text-[#0058be] font-medium hover:underline">cold email software</Link> or <a href="https://app.leadsnipper.com/signup?product=leadsnipper" target="_blank" rel="noopener noreferrer" className="text-[#0058be] font-medium hover:underline">start a 14-day free trial</a> without a card.</p>
+    </BlogLayout>
+  );
+}
